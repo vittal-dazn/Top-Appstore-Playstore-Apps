@@ -3,7 +3,7 @@
   "name": "France",
   "flag": "🇫🇷",
   "category": "Sports",
-  "generatedAt": "2026-12-23T13:18:45.623Z",
+  "generatedAt": "2026-12-24T13:28:19.012Z",
   "ios": [
     {
       "rank": 1,
@@ -34,15 +34,33 @@
     },
     {
       "rank": 4,
+      "name": "DAZN : Sports en Direct",
+      "developer": "DAZN Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/69/44/436944ba-2947-31e5-b718-8bcb702a3565/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/dazn-sports-en-direct/id1129523589?uo=2"
+    },
+    {
+      "rank": 5,
       "name": "Sorare Snatch : Fantasy Game",
       "developer": "Sorare",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/9f/1e/f39f1e04-3153-e4e8-ddd3-954e1d75bc7c/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8e/c1/12/8ec112a4-036e-e493-5f0b-7fd32deaf601/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
       "url": "https://apps.apple.com/fr/app/sorare-snatch-fantasy-game/id6760656221?uo=2"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "name": "FightAlarm App",
+      "developer": "Manafluence",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/33/60/7d336060-79c8-87c5-518c-d0c5def72a4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/fightalarm-app/id6744586291?uo=2"
+    },
+    {
+      "rank": 7,
       "name": "Unibet Paris Sportifs & Poker",
       "developer": "FDJ ONLINE BETTING AND GAMING FRANCE",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/f3/7a/98f37a5c-cd50-3558-dd6e-e692d832293c/AppIconProd-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
@@ -51,7 +69,7 @@
       "url": "https://apps.apple.com/fr/app/unibet-paris-sportifs-poker/id360945239?uo=2"
     },
     {
-      "rank": 6,
+      "rank": 8,
       "name": "Parions Sport",
       "developer": "La Française des jeux",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/a6/ec/06a6ec5c-1ea5-93d4-8b06-253027b78a71/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -60,31 +78,13 @@
       "url": "https://apps.apple.com/fr/app/parions-sport/id496184783?uo=2"
     },
     {
-      "rank": 7,
+      "rank": 9,
       "name": "Slopes: Ski & Snowboard",
       "developer": "Breakpoint Studio LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3a/fc/9e/3afc9ebb-5252-2bb0-33b6-a34a63e39062/AppIcon-release-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/43/cc/e843ccff-d9ca-e877-6b24-dad18cec5191/AppIcon-release-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
       "url": "https://apps.apple.com/fr/app/slopes-ski-snowboard/id643351983?uo=2"
-    },
-    {
-      "rank": 8,
-      "name": "Paradiski YUGE",
-      "developer": "Paradiski",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/58/c1/0558c115-29a3-9174-e52a-28d9c004487d/AppIcon-paradisKi-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/paradiski-yuge/id488526088?uo=2"
-    },
-    {
-      "rank": 9,
-      "name": "Flashscore: Résultats & Actu",
-      "developer": "Livesport s.r.o.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/91/a0/9991a080-f0d3-2104-d82f-36c80307b39c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/flashscore-r%C3%A9sultats-actu/id766443283?uo=2"
     },
     {
       "rank": 10,
@@ -97,24 +97,33 @@
     },
     {
       "rank": 11,
-      "name": "DAZN : Sports en Direct",
-      "developer": "DAZN Limited",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/69/44/436944ba-2947-31e5-b718-8bcb702a3565/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
-      "rating": 4.5,
+      "name": "ZEturf Paris hippiques - Turf",
+      "developer": "FDJ ONLINE BETTING AND GAMING FRANCE",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/72/f4/5972f482-c968-87a1-d48d-edc303b67c2b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/dazn-sports-en-direct/id1129523589?uo=2"
+      "url": "https://apps.apple.com/fr/app/zeturf-paris-hippiques-turf/id1516592235?uo=2"
     },
     {
       "rank": 12,
-      "name": "Skiif : GPS Ski & Plan Pistes",
-      "developer": "SKIIF",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/2b/b5/a72bb50f-ab58-b8b2-576b-3ed905c14362/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.3,
+      "name": "Paradiski YUGE",
+      "developer": "Paradiski",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/58/c1/0558c115-29a3-9174-e52a-28d9c004487d/AppIcon-paradisKi-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/skiif-gps-ski-plan-pistes/id6472262099?uo=2"
+      "url": "https://apps.apple.com/fr/app/paradiski-yuge/id488526088?uo=2"
     },
     {
       "rank": 13,
+      "name": "Redo TV",
+      "developer": "Blairad Barretter",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c6/6f/87/c66f8760-4aad-3007-82c7-f3ff4fe89c7f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 0,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/redo-tv/id6847360324?uo=2"
+    },
+    {
+      "rank": 14,
       "name": "PMU PLAY - Turf, Sport & Poker",
       "developer": "PMU",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/95/54/39955476-687f-e267-df6b-cb6d07d0c008/AppIcon-online-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
@@ -123,49 +132,40 @@
       "url": "https://apps.apple.com/fr/app/pmu-play-turf-sport-poker/id369344998?uo=2"
     },
     {
-      "rank": 14,
-      "name": "FightAlarm App",
-      "developer": "Manafluence",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7d/33/60/7d336060-79c8-87c5-518c-d0c5def72a4c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/fightalarm-app/id6744586291?uo=2"
-    },
-    {
       "rank": 15,
-      "name": "Sorare Fantasy Sports",
-      "developer": "Sorare",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/9f/25/3f9f257c-2cef-e610-6c65-58f8904da05f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.7,
+      "name": "Flashscore: Résultats & Actu",
+      "developer": "Livesport s.r.o.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/91/a0/9991a080-f0d3-2104-d82f-36c80307b39c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/sorare-fantasy-sports/id1591453776?uo=2"
+      "url": "https://apps.apple.com/fr/app/flashscore-r%C3%A9sultats-actu/id766443283?uo=2"
     },
     {
       "rank": 16,
-      "name": "Hyper - Ton coach sportif",
-      "developer": "HYPER REAL",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/1c/e7/7e1ce7e3-198a-3a05-43f1-c233603a3c9c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "name": "Skiif : GPS Ski & Plan Pistes",
+      "developer": "SKIIF",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a7/2b/b5/a72bb50f-ab58-b8b2-576b-3ed905c14362/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.3,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/hyper-ton-coach-sportif/id6741516200?uo=2"
+      "url": "https://apps.apple.com/fr/app/skiif-gps-ski-plan-pistes/id6472262099?uo=2"
     },
     {
       "rank": 17,
-      "name": "myFFF | Équipes & Compétitions",
-      "developer": "Fédération Française de Football",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/1b/4e/1c1b4e65-3c4f-a30e-f640-5c51333ce38c/AppIcon-Production-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/myfff-%C3%A9quipes-comp%C3%A9titions/id1442552191?uo=2"
-    },
-    {
-      "rank": 18,
       "name": "HryFine",
       "developer": "Shenzhen United Power Technology Co., Ltd.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ec/6c/63ec6ccc-40de-e53b-4f92-ca43ffcf8a22/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
       "rating": 3.1,
       "price": "Free",
       "url": "https://apps.apple.com/fr/app/hryfine/id1447215452?uo=2"
+    },
+    {
+      "rank": 18,
+      "name": "Sorare Fantasy Sports",
+      "developer": "Sorare",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/9f/25/3f9f257c-2cef-e610-6c65-58f8904da05f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/sorare-fantasy-sports/id1591453776?uo=2"
     },
     {
       "rank": 19,
@@ -187,6 +187,24 @@
     },
     {
       "rank": 21,
+      "name": "Leets: Rencontre sportive",
+      "developer": "Leets",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/dc/06/37dc0680-7703-cc31-8e05-e4a95c9d5ae9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/leets-rencontre-sportive/id1670010494?uo=2"
+    },
+    {
+      "rank": 22,
+      "name": "Hyper - Ton coach sportif",
+      "developer": "HYPER REAL",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/05/45/7405454b-ce91-810a-343f-55db1c5f9251/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/hyper-ton-coach-sportif/id6741516200?uo=2"
+    },
+    {
+      "rank": 23,
       "name": "Ten'Up",
       "developer": "Fédération Française de Tennis",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/93/49/c6/9349c6f6-2779-1462-b75e-8c7ccec9ca55/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
@@ -195,43 +213,7 @@
       "url": "https://apps.apple.com/fr/app/tenup/id1457871907?uo=2"
     },
     {
-      "rank": 22,
-      "name": "Padel Now: Calendrier, Tournoi",
-      "developer": "Padel Now",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/b5/de/6ab5de38-409a-d831-2a67-911096373a1d/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/padel-now-calendrier-tournoi/id6762254003?uo=2"
-    },
-    {
-      "rank": 23,
-      "name": "Trouve Ton Padel",
-      "developer": "Trouve Ton Padel",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/aa/75/deaa7530-62b0-36fb-d9ce-73dcce35070b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/trouve-ton-padel/id6760960335?uo=2"
-    },
-    {
       "rank": 24,
-      "name": "Betclic Turf - Paris Hippiques",
-      "developer": "Betclic Everest Group",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/8a/eb/5d8aeb6e-af01-2a7b-852a-670d6c242a78/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/betclic-turf-paris-hippiques/id492666519?uo=2"
-    },
-    {
-      "rank": 25,
-      "name": "Lefri9i App",
-      "developer": "CLUB AFRICAIN MOBILE",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/b3/aa/0fb3aa46-0037-e4e8-c371-ebc38adcc90f/app-icon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/lefri9i-app/id6813932938?uo=2"
-    },
-    {
-      "rank": 26,
       "name": "Playtomic - Play padel",
       "developer": "Playtomic S.L.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/97/76/41977651-c6d9-ee35-b8f8-62fc949bc999/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
@@ -240,25 +222,25 @@
       "url": "https://apps.apple.com/fr/app/playtomic-play-padel/id1242321076?uo=2"
     },
     {
-      "rank": 27,
-      "name": "Leets: Rencontre sportive",
-      "developer": "Leets",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e0/06/42/e006429c-9e1c-abc1-c7f0-83ca0c9b9d13/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/leets-rencontre-sportive/id1670010494?uo=2"
-    },
-    {
-      "rank": 28,
-      "name": "PMU+ - Turf",
-      "developer": "PMU",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/05/4c/c5054c4f-9aa7-551a-b528-7b7b0e236d55/AppIcon-offline-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rank": 25,
+      "name": "Betclic Turf - Paris Hippiques",
+      "developer": "Betclic Everest Group",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5d/8a/eb/5d8aeb6e-af01-2a7b-852a-670d6c242a78/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
       "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/pmu-turf/id719630042?uo=2"
+      "url": "https://apps.apple.com/fr/app/betclic-turf-paris-hippiques/id492666519?uo=2"
     },
     {
-      "rank": 29,
+      "rank": 26,
+      "name": "myFFF | Équipes & Compétitions",
+      "developer": "Fédération Française de Football",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/1b/4e/1c1b4e65-3c4f-a30e-f640-5c51333ce38c/AppIcon-Production-0-0-1x_U007ephone-0-0-0-1-0-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/myfff-%C3%A9quipes-comp%C3%A9titions/id1442552191?uo=2"
+    },
+    {
+      "rank": 27,
       "name": "Spash",
       "developer": "NGTV",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2f/d7/d7/2fd7d708-84c5-eb5c-c4f5-445a0180d1a5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
@@ -267,13 +249,31 @@
       "url": "https://apps.apple.com/fr/app/spash/id6737913386?uo=2"
     },
     {
-      "rank": 30,
-      "name": "Sofascore: Scores en direct",
-      "developer": "Sofascore",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/73/a8/61/73a86147-c24d-9e44-b993-60ad7c16ac55/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 28,
+      "name": "Le Mans Tickets",
+      "developer": "SecuTix",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/df/5d/f3df5d20-c8f7-706c-a8f6-cfe0f0e006d5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "rating": 2.9,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/sofascore-scores-en-direct/id1176147574?uo=2"
+      "url": "https://apps.apple.com/fr/app/le-mans-tickets/id6446310591?uo=2"
+    },
+    {
+      "rank": 29,
+      "name": "bwin Paris Sportifs en Ligne",
+      "developer": "bwin.party entertainment Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/0e/92/8b0e92bd-6c0e-d61d-d8d1-44515eebac05/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/bwin-paris-sportifs-en-ligne/id958883778?uo=2"
+    },
+    {
+      "rank": 30,
+      "name": "PMU+ - Turf",
+      "developer": "PMU",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c5/05/4c/c5054c4f-9aa7-551a-b528-7b7b0e236d55/AppIcon-offline-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/pmu-turf/id719630042?uo=2"
     },
     {
       "rank": 31,
@@ -286,60 +286,15 @@
     },
     {
       "rank": 32,
-      "name": "L’ÉQUIPE - actu, score, match",
-      "developer": "L'Equipe 24/24",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/b4/3c/efb43c61-7fef-654c-ce77-975d907cf6e8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.6,
+      "name": "Padel Now: Calendrier, Tournoi",
+      "developer": "Padel Now",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/b5/de/6ab5de38-409a-d831-2a67-911096373a1d/AppIcon-0-1x_U007ephone-0-11-0-85-220-0.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/l%C3%A9quipe-actu-score-match/id318133983?uo=2"
+      "url": "https://apps.apple.com/fr/app/padel-now-calendrier-tournoi/id6762254003?uo=2"
     },
     {
       "rank": 33,
-      "name": "Arkose+",
-      "developer": "SocialBoulder",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f6/4d/61/f64d614e-b13b-167c-d990-825bf9ef6b4c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/arkose/id6737196244?uo=2"
-    },
-    {
-      "rank": 34,
-      "name": "PlinaRide",
-      "developer": "Garikoitz Gonzalez Motagoiticoa",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1f/cb/591fcbc7-a796-20dd-06c8-953c0c1d2016/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/plinaride/id6771676992?uo=2"
-    },
-    {
-      "rank": 35,
-      "name": "SportEasy - Gestion d’équipe",
-      "developer": "SportEasy",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/e1/08/02e10838-efcc-de7e-1afe-a3ec26f956d2/AppIcon-Prod-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/sporteasy-gestion-d%C3%A9quipe/id599931266?uo=2"
-    },
-    {
-      "rank": 36,
-      "name": "France Rugby",
-      "developer": "Fédération Française de Rugby",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/77/f6/e877f6d7-0eb8-0ecb-9f29-8002d0759651/MainAppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/france-rugby/id6794318485?uo=2"
-    },
-    {
-      "rank": 37,
-      "name": "Whympr | Ski, Rando, Grimpe",
-      "developer": "Whympr (Chamonix-Mont-Blanc)",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/b5/85/d8b585e4-e70f-d4d5-e35d-a1b42215743d/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/whympr-ski-rando-grimpe/id1131231365?uo=2"
-    },
-    {
-      "rank": 38,
       "name": "DartsOn: Compteur Fléchettes",
       "developer": "RSApps Nordics",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8f/73/0c/8f730cf5-cb16-8d21-281b-bed730ff872d/app-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
@@ -348,295 +303,79 @@
       "url": "https://apps.apple.com/fr/app/dartson-compteur-fl%C3%A9chettes/id6749278824?uo=2"
     },
     {
-      "rank": 39,
-      "name": "bwin Paris Sportifs en Ligne",
-      "developer": "bwin.party entertainment Limited",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/0e/92/8b0e92bd-6c0e-d61d-d8d1-44515eebac05/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/bwin-paris-sportifs-en-ligne/id958883778?uo=2"
-    },
-    {
-      "rank": 40,
-      "name": "Saint Lary",
-      "developer": "Altiservice",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/a1/91/14a191a6-d0fd-31e2-79b5-f153ae4e38b7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/saint-lary/id952200830?uo=2"
-    },
-    {
-      "rank": 41,
-      "name": "HeitzFit 4",
-      "developer": "HI DEVELOPPEMENT",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/06/3d/a4063d7f-1ab2-4312-bd0a-56761792aa5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
-      "rating": 1.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/heitzfit-4/id1570796326?uo=2"
-    },
-    {
-      "rank": 42,
-      "name": "N’PY : ski pyrénées",
-      "developer": "N'PY RESA",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/83/3e/ab833e97-2834-2f29-5142-587bb98c5e75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/npy-ski-pyr%C3%A9n%C3%A9es/id782019197?uo=2"
-    },
-    {
-      "rank": 43,
-      "name": "Le Mans Tickets",
-      "developer": "SecuTix",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f3/df/5d/f3df5d20-c8f7-706c-a8f6-cfe0f0e006d5/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "rating": 2.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/le-mans-tickets/id6446310591?uo=2"
-    },
-    {
-      "rank": 44,
-      "name": "Match en Direct - Live Score",
-      "developer": "MatchEnDirect.fr",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/d1/bd/1ed1bdd4-41d1-1271-d5bf-d04a72e0506b/Match_En_Direct_-_AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/match-en-direct-live-score/id370406465?uo=2"
-    },
-    {
-      "rank": 45,
-      "name": "Poteau : foot à 5 et padel",
-      "developer": "Krank SAS",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/31/4f/86314f34-21ba-a4d9-7a1b-0236239e8436/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/poteau-foot-%C3%A0-5-et-padel/id1664764947?uo=2"
-    },
-    {
-      "rank": 46,
-      "name": "433 | The Home Of Football",
-      "developer": "433 BV",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/a0/d1/99a0d11a-bf55-a44f-5583-94022adeedb4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/433-the-home-of-football/id1601630546?uo=2"
-    },
-    {
-      "rank": 47,
-      "name": "ZEturf Paris hippiques - Turf",
-      "developer": "FDJ ONLINE BETTING AND GAMING FRANCE",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/72/f4/5972f482-c968-87a1-d48d-edc303b67c2b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/zeturf-paris-hippiques-turf/id1516592235?uo=2"
-    },
-    {
-      "rank": 48,
-      "name": "Foot Factory",
-      "developer": "Foot Factory",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/17/41/1e174140-e7b8-3291-6224-c7fcfd76d5b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 34,
+      "name": "Trouve Ton Padel",
+      "developer": "Trouve Ton Padel",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/15/d2/64/15d26432-19e9-e1bb-0711-a6e992dd57cf/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 4.9,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/foot-factory/id6744173972?uo=2"
+      "url": "https://apps.apple.com/fr/app/trouve-ton-padel/id6760960335?uo=2"
     },
     {
-      "rank": 49,
+      "rank": 35,
+      "name": "Sofascore: Scores en direct",
+      "developer": "Sofascore",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/97/cc/7097cc1a-ff65-7e81-c6ce-0ec206baa18a/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/sofascore-scores-en-direct/id1176147574?uo=2"
+    },
+    {
+      "rank": 36,
+      "name": "PlinaRide",
+      "developer": "Garikoitz Gonzalez Motagoiticoa",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/1f/cb/591fcbc7-a796-20dd-06c8-953c0c1d2016/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/plinaride/id6771676992?uo=2"
+    },
+    {
+      "rank": 37,
       "name": "GranDarts",
       "developer": "Luxza",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/2c/f6/fb2cf6ce-c4a1-a87a-cc95-55b968f0a690/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 3.8,
+      "rating": 3.7,
       "price": "Free",
       "url": "https://apps.apple.com/fr/app/grandarts/id6743786735?uo=2"
     },
     {
-      "rank": 50,
-      "name": "Winter Mate",
-      "developer": "Mathys FORNASIER",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/a3/07/fba30789-34f1-6d87-dfe0-1ff75c86d94e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/winter-mate/id6752944989?uo=2"
-    },
-    {
-      "rank": 51,
-      "name": "Chassexam",
-      "developer": "Fédération Nationale des Chasseurs",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/4f/d9/4a4fd97d-b8f3-0ed5-3bc4-b51f4d268e8b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/chassexam/id6758837802?uo=2"
-    },
-    {
-      "rank": 52,
-      "name": "MyUrban",
-      "developer": "UrbanFootball",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/5a/5e/195a5edf-5402-ffbf-39c6-0eac0d7d65fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/myurban/id1550182639?uo=2"
-    },
-    {
-      "rank": 53,
-      "name": "Val d'Isère Ski",
-      "developer": "Val d'Isère Téléphériques",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/47/98/7f47981b-b5ad-8050-136b-5c2abc8b5ba0/AppIcon-valIsere-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/val-dis%C3%A8re-ski/id1491762257?uo=2"
-    },
-    {
-      "rank": 54,
-      "name": "Ma licence FFPJP",
-      "developer": "Fédération Française de Pétanque et Jeu Provençal",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/61/90/42619037-a37f-b5e4-6538-d48d6e321a6c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 1,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/ma-licence-ffpjp/id6762202847?uo=2"
-    },
-    {
-      "rank": 55,
-      "name": "Anybuddy : Padel, Tennis, Club",
-      "developer": "Anybuddy",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/13/06/48130607-1e8c-f7af-7635-dc0c16d4863d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/anybuddy-padel-tennis-club/id1159088112?uo=2"
-    },
-    {
-      "rank": 56,
-      "name": "Pronosoft",
-      "developer": "FGS France",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/ad/1b/6cad1b9c-c526-d94a-02fe-ea235541732a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.png",
+      "rank": 38,
+      "name": "L’ÉQUIPE - actu, score, match",
+      "developer": "L'Equipe 24/24",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/af/0e/16/af0e1656-7429-6885-4371-621c6427b945/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
       "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/pronosoft/id578959132?uo=2"
+      "url": "https://apps.apple.com/fr/app/l%C3%A9quipe-actu-score-match/id318133983?uo=2"
     },
     {
-      "rank": 57,
-      "name": "BOMAYE : MMA & Boxe",
-      "developer": "Bomaye App",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/18/5d/86185dde-11e1-7d29-e8f6-a73002bcb7af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rank": 39,
+      "name": "Ama .",
+      "developer": "AZEOO",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/29/e8/a2/29e8a2bd-4a9f-2b44-5704-46011ea5701d/AppIcon-Ama-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 5,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/bomaye-mma-boxe/id6830733404?uo=2"
+      "url": "https://apps.apple.com/fr/app/ama/id6766329465?uo=2"
     },
     {
-      "rank": 58,
-      "name": "4PADEL - Ça joue",
-      "developer": "Le Five",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/31/a4/2031a4aa-435b-39cf-d24a-897823203bb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 40,
+      "name": "Whympr | Ski, Rando, Grimpe",
+      "developer": "Whympr (Chamonix-Mont-Blanc)",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/b5/85/d8b585e4-e70f-d4d5-e35d-a1b42215743d/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/4padel-%C3%A7a-joue/id6754981294?uo=2"
+      "url": "https://apps.apple.com/fr/app/whympr-ski-rando-grimpe/id1131231365?uo=2"
     },
     {
-      "rank": 59,
-      "name": "DartCounter",
-      "developer": "DartCounter",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/9a/7a/869a7a2b-e013-bd30-4b1a-73dac7b5dad3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 41,
+      "name": "Arkose+",
+      "developer": "SocialBoulder",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/51/a3/83/51a3838c-771f-4e63-b325-ba46d24e4cc8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.2,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/dartcounter/id999533915?uo=2"
+      "url": "https://apps.apple.com/fr/app/arkose/id6737196244?uo=2"
     },
     {
-      "rank": 60,
-      "name": "BeSoccer: Résultats du Foot",
-      "developer": "BESOCCER",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/f9/43/def94312-a947-7ee8-01c1-8f384ec05445/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/besoccer-r%C3%A9sultats-du-foot/id550928207?uo=2"
-    },
-    {
-      "rank": 61,
-      "name": "Fiilin",
-      "developer": "mickael leban",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/ce/cb/cccecb1c-2f6c-3c18-3091-2614f3a0b0fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/fiilin/id6471849764?uo=2"
-    },
-    {
-      "rank": 62,
-      "name": "LE FIVE - Ça joue!",
-      "developer": "Le Five",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/56/17/8d/56178dac-d8de-5a2b-8151-e5b62fc8a44c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
-      "rating": 2.5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/le-five-%C3%A7a-joue/id1567238464?uo=2"
-    },
-    {
-      "rank": 63,
-      "name": "Betsson Paris Sportifs & Poker",
-      "developer": "Betsson France",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/ca/90/1bca902c-f52a-0bcc-55c4-42967ee15fe4/AppIcon-Betsson-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 2.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/betsson-paris-sportifs-poker/id6463237718?uo=2"
-    },
-    {
-      "rank": 64,
-      "name": "FotMob - Foot en direct",
-      "developer": "FotMob AS",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/d3/82/07d3822b-3f27-cb04-2a16-c707ee99581e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/fotmob-foot-en-direct/id488575683?uo=2"
-    },
-    {
-      "rank": 65,
-      "name": "180Score Prédictions Foot IA",
-      "developer": "4GROW",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/b5/d8/ffb5d879-52f7-b437-ebff-a8f7e31c0ed5/Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.1,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/180score-pr%C3%A9dictions-foot-ia/id6478534279?uo=2"
-    },
-    {
-      "rank": 66,
-      "name": "FUTBIN FC 27 Evolutions & More",
-      "developer": "Better Collective",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/6c/d7/c46cd7cd-2b13-2aef-cc3d-41e4a64e6506/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/futbin-fc-27-evolutions-more/id1080465358?uo=2"
-    },
-    {
-      "rank": 67,
-      "name": "Chamrousse",
-      "developer": "Office du Tourisme de Chamrousse",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/1f/5b/f51f5bba-c874-6494-b00d-3dc646c3776c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/chamrousse/id1268647513?uo=2"
-    },
-    {
-      "rank": 68,
-      "name": "PISTA : Joue plus au padel",
-      "developer": "Pista",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/82/70/228270ce-7f12-4a3f-6942-c463e1c243cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/pista-joue-plus-au-padel/id6754045866?uo=2"
-    },
-    {
-      "rank": 69,
-      "name": "Vert Marine",
-      "developer": "HI DEVELOPPEMENT",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/27/47/fb274728-cf90-d446-c5e5-c2630a2692ee/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 2.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/vert-marine/id6593686153?uo=2"
-    },
-    {
-      "rank": 70,
-      "name": "OlyBet: Paris Sportifs",
-      "developer": "FP OPERATEUR",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/06/6f/47066fc8-3f83-4d1f-0dfc-2471ac697a7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 3.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/olybet-paris-sportifs/id6477542737?uo=2"
-    },
-    {
-      "rank": 71,
+      "rank": 42,
       "name": "NBA : Scores live & Calendrier",
       "developer": "NBA MEDIA VENTURES, LLC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/fc/95/c0fc955a-7b8f-b4e8-02ec-97ee8a4b0b32/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -645,52 +384,16 @@
       "url": "https://apps.apple.com/fr/app/nba-scores-live-calendrier/id484672289?uo=2"
     },
     {
-      "rank": 72,
-      "name": "MY ONE",
-      "developer": "ONE FITNESS CLUB",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/30/9f/70309fdf-8def-e992-2085-54faf07e314b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
+      "rank": 43,
+      "name": "Poteau : foot à 5 et padel",
+      "developer": "Krank SAS",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/31/4f/86314f34-21ba-a4d9-7a1b-0236239e8436/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/my-one/id1339713162?uo=2"
+      "url": "https://apps.apple.com/fr/app/poteau-foot-%C3%A0-5-et-padel/id1664764947?uo=2"
     },
     {
-      "rank": 73,
-      "name": "TREKI : Trek & Randonnée",
-      "developer": "Jean Chateau",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/97/e6/72/97e6723a-9f0b-e3dc-8d1b-8186729cc752/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/treki-trek-randonn%C3%A9e/id6830640194?uo=2"
-    },
-    {
-      "rank": 74,
-      "name": "UFT - tournoi & match de foot",
-      "developer": "Universal-Football",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/29/e0/2429e0b8-6d87-d248-29e9-e836dea4dd56/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/uft-tournoi-match-de-foot/id1548286956?uo=2"
-    },
-    {
-      "rank": 75,
-      "name": "Stade Français Paris",
-      "developer": "Stade Francais Paris",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/62/f4/ba62f4d9-8952-7f39-a289-daea3883ee7c/MainAppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 3.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/stade-fran%C3%A7ais-paris/id1311697491?uo=2"
-    },
-    {
-      "rank": 76,
-      "name": "JOY by l'Appart Fitness",
-      "developer": "L'APPART DIGITAL",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/b4/29/67b42946-fe71-4c8f-001d-94e2b9da70c5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.1,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/joy-by-lappart-fitness/id1609220466?uo=2"
-    },
-    {
-      "rank": 77,
+      "rank": 44,
       "name": "ICE JUNIOR",
       "developer": "ICE SA",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/73/38/7e733896-5601-5f4a-66b6-a062d1519eec/AppIcon-0-0-1x_U007emarketing-0-6-0-0-85-220.png/100x100bb.png",
@@ -699,88 +402,205 @@
       "url": "https://apps.apple.com/fr/app/ice-junior/id6446422861?uo=2"
     },
     {
-      "rank": 78,
-      "name": "Déclika",
-      "developer": "AREZKI OSMANI",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/68/19/206819c2-bb33-9652-6d3a-f10613d2eb7f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 2,
+      "rank": 45,
+      "name": "Match en Direct - Live Score",
+      "developer": "MatchEnDirect.fr",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/d1/bd/1ed1bdd4-41d1-1271-d5bf-d04a72e0506b/Match_En_Direct_-_AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/d%C3%A9clika/id6834529019?uo=2"
+      "url": "https://apps.apple.com/fr/app/match-en-direct-live-score/id370406465?uo=2"
     },
     {
-      "rank": 79,
-      "name": "SSI App – Carnet de Plongée",
-      "developer": "HEAD Watersports GmbH",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/85/c1/54/85c154f7-b6d4-f28b-082b-d805ca9ab76f/AppIcon-0-0-1x_U007epad-0-1-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/ssi-app-carnet-de-plong%C3%A9e/id1249389209?uo=2"
-    },
-    {
-      "rank": 80,
-      "name": "TeamPulse - Gestion d'équipe",
-      "developer": "TeamPulse",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/28/fe/7828febb-d1dd-9edd-0e5b-5ba684595d19/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "rank": 46,
+      "name": "N’PY : ski pyrénées",
+      "developer": "N'PY RESA",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/83/3e/ab833e97-2834-2f29-5142-587bb98c5e75/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/teampulse-gestion-d%C3%A9quipe/id1281004043?uo=2"
+      "url": "https://apps.apple.com/fr/app/npy-ski-pyr%C3%A9n%C3%A9es/id782019197?uo=2"
     },
     {
-      "rank": 81,
+      "rank": 47,
+      "name": "SportEasy - Gestion d’équipe",
+      "developer": "SportEasy",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/e1/08/02e10838-efcc-de7e-1afe-a3ec26f956d2/AppIcon-Prod-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/sporteasy-gestion-d%C3%A9quipe/id599931266?uo=2"
+    },
+    {
+      "rank": 48,
+      "name": "HeitzFit 4",
+      "developer": "HI DEVELOPPEMENT",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/06/3d/a4063d7f-1ab2-4312-bd0a-56761792aa5c/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "rating": 1.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/heitzfit-4/id1570796326?uo=2"
+    },
+    {
+      "rank": 49,
+      "name": "Sam Tennis: Classement & Stats",
+      "developer": "Guillaume Coudreuse",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/70/94/2770943d-ed0b-1c31-4c72-f23f1e4f8507/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/sam-tennis-classement-stats/id6756404248?uo=2"
+    },
+    {
+      "rank": 50,
+      "name": "France Rugby",
+      "developer": "Fédération Française de Rugby",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/77/f6/e877f6d7-0eb8-0ecb-9f29-8002d0759651/MainAppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.2,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/france-rugby/id6794318485?uo=2"
+    },
+    {
+      "rank": 51,
+      "name": "Val d'Isère Ski",
+      "developer": "Val d'Isère Téléphériques",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7f/47/98/7f47981b-b5ad-8050-136b-5c2abc8b5ba0/AppIcon-valIsere-1x_U007emarketing-0-11-0-85-220-0.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/val-dis%C3%A8re-ski/id1491762257?uo=2"
+    },
+    {
+      "rank": 52,
+      "name": "OlyBet: Paris Sportifs",
+      "developer": "FP OPERATEUR",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/47/06/6f/47066fc8-3f83-4d1f-0dfc-2471ac697a7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 3.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/olybet-paris-sportifs/id6477542737?uo=2"
+    },
+    {
+      "rank": 53,
+      "name": "Winter Mate",
+      "developer": "Mathys FORNASIER",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/a3/07/fba30789-34f1-6d87-dfe0-1ff75c86d94e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/winter-mate/id6752944989?uo=2"
+    },
+    {
+      "rank": 54,
       "name": "Dart80- Compteur Fléchettes",
       "developer": "Charaf-Eddine Lbaiz",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/e2/e6/dee2e693-4905-c67a-9520-1a0acc91e7b4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 0,
+      "rating": 5,
       "price": "Free",
       "url": "https://apps.apple.com/fr/app/dart80-compteur-fl%C3%A9chettes/id6811365079?uo=2"
     },
     {
-      "rank": 82,
-      "name": "Spond",
-      "developer": "SPOND AS",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/c0/95/9bc09524-8a8f-1303-cfe4-6da22f278506/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rank": 55,
+      "name": "Betsson Paris Sportifs & Poker",
+      "developer": "Betsson France",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/ca/90/1bca902c-f52a-0bcc-55c4-42967ee15fe4/AppIcon-Betsson-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 2.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/betsson-paris-sportifs-poker/id6463237718?uo=2"
+    },
+    {
+      "rank": 56,
+      "name": "180Score Prédictions Foot IA",
+      "developer": "4GROW",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ff/b5/d8/ffb5d879-52f7-b437-ebff-a8f7e31c0ed5/Icon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.1,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/180score-pr%C3%A9dictions-foot-ia/id6478534279?uo=2"
+    },
+    {
+      "rank": 57,
+      "name": "DartCounter",
+      "developer": "DartCounter",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4d/73/17/4d731796-fc0d-8b5e-cdd1-0febf5170fda/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/spond/id755596884?uo=2"
+      "url": "https://apps.apple.com/fr/app/dartcounter/id999533915?uo=2"
     },
     {
-      "rank": 83,
-      "name": "FUT.GG - FC 27 Evos & Prices",
-      "developer": "FutGG",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/bf/2a/a7bf2a85-fa12-3e18-840c-c85b3381d50c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "rank": 58,
+      "name": "Chassexam",
+      "developer": "Fédération Nationale des Chasseurs",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/4f/d9/4a4fd97d-b8f3-0ed5-3bc4-b51f4d268e8b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 3.7,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/fut-gg-fc-27-evos-prices/id6470957382?uo=2"
+      "url": "https://apps.apple.com/fr/app/chassexam/id6758837802?uo=2"
     },
     {
-      "rank": 84,
-      "name": "Mon5Majeur",
-      "developer": "MON5MAJEUR",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/52/f5/c852f52a-a9d7-c3dd-7c20-1363c174d9f9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "rank": 59,
+      "name": "LE FIVE - Ça joue!",
+      "developer": "Le Five",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple122/v4/56/17/8d/56178dac-d8de-5a2b-8151-e5b62fc8a44c/AppIcon-0-0-1x_U007emarketing-0-0-0-7-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/100x100bb.png",
+      "rating": 2.5,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/mon5majeur/id6753639666?uo=2"
+      "url": "https://apps.apple.com/fr/app/le-five-%C3%A7a-joue/id1567238464?uo=2"
     },
     {
-      "rank": 85,
-      "name": "Sport Manager Elite (SME)",
-      "developer": "Sport Manager Elite",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/4b/ce/944bce6d-4c7e-006e-1acd-a0a44c79b590/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "rank": 60,
+      "name": "433 | The Home Of Football",
+      "developer": "433 BV",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/a0/d1/99a0d11a-bf55-a44f-5583-94022adeedb4/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/sport-manager-elite-sme/id6763645462?uo=2"
+      "url": "https://apps.apple.com/fr/app/433-the-home-of-football/id1601630546?uo=2"
     },
     {
-      "rank": 86,
-      "name": "Dartsmind",
-      "developer": "Zaglab Limited",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/89/57/a689579b-1ca9-c5c9-618e-9adaf8b03a52/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rank": 61,
+      "name": "FUTBIN FC 27 Evolutions & More",
+      "developer": "Better Collective",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/6c/d7/c46cd7cd-2b13-2aef-cc3d-41e4a64e6506/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/futbin-fc-27-evolutions-more/id1080465358?uo=2"
+    },
+    {
+      "rank": 62,
+      "name": "MyUrban",
+      "developer": "UrbanFootball",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/5a/5e/195a5edf-5402-ffbf-39c6-0eac0d7d65fe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/dartsmind/id1018594473?uo=2"
+      "url": "https://apps.apple.com/fr/app/myurban/id1550182639?uo=2"
     },
     {
-      "rank": 87,
+      "rank": 63,
+      "name": "Pronosoft",
+      "developer": "FGS France",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/ad/1b/6cad1b9c-c526-d94a-02fe-ea235541732a/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/pronosoft/id578959132?uo=2"
+    },
+    {
+      "rank": 64,
+      "name": "Anybuddy : Padel, Tennis, Club",
+      "developer": "Anybuddy",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/48/13/06/48130607-1e8c-f7af-7635-dc0c16d4863d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/anybuddy-padel-tennis-club/id1159088112?uo=2"
+    },
+    {
+      "rank": 65,
+      "name": "Saint Lary",
+      "developer": "Altiservice",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/14/a1/91/14a191a6-d0fd-31e2-79b5-f153ae4e38b7/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/saint-lary/id952200830?uo=2"
+    },
+    {
+      "rank": 66,
+      "name": "BeSoccer: Résultats du Foot",
+      "developer": "BESOCCER",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/de/f9/43/def94312-a947-7ee8-01c1-8f384ec05445/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/besoccer-r%C3%A9sultats-du-foot/id550928207?uo=2"
+    },
+    {
+      "rank": 67,
       "name": "DAZN Bet Sportsbetting",
       "developer": "SCGO LIMITED",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/38/27/74/382774e7-bb09-c5d9-c781-85d2050bacd1/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
@@ -789,16 +609,61 @@
       "url": "https://apps.apple.com/fr/app/dazn-bet-sportsbetting/id6757076374?uo=2"
     },
     {
-      "rank": 88,
-      "name": "PSG Officiel",
-      "developer": "PSG",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/eb/6b/99eb6b5f-7160-cd14-e9cb-8e4e09346951/AppIcon-uat-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 68,
+      "name": "Ma licence FFPJP",
+      "developer": "Fédération Française de Pétanque et Jeu Provençal",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/42/61/90/42619037-a37f-b5e4-6538-d48d6e321a6c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 1,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/psg-officiel/id515968212?uo=2"
+      "url": "https://apps.apple.com/fr/app/ma-licence-ffpjp/id6762202847?uo=2"
     },
     {
-      "rank": 89,
+      "rank": 69,
+      "name": "Fiilin",
+      "developer": "mickael leban",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/ce/cb/cccecb1c-2f6c-3c18-3091-2614f3a0b0fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/fiilin/id6471849764?uo=2"
+    },
+    {
+      "rank": 70,
+      "name": "FUT.GG - FC 27 Evos & Prices",
+      "developer": "FutGG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/bf/2a/a7bf2a85-fa12-3e18-840c-c85b3381d50c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/fut-gg-fc-27-evos-prices/id6470957382?uo=2"
+    },
+    {
+      "rank": 71,
+      "name": "4PADEL - Ça joue",
+      "developer": "Le Five",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/20/31/a4/2031a4aa-435b-39cf-d24a-897823203bb5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/4padel-%C3%A7a-joue/id6754981294?uo=2"
+    },
+    {
+      "rank": 72,
+      "name": "Lefri9i App",
+      "developer": "CLUB AFRICAIN MOBILE",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0f/b3/aa/0fb3aa46-0037-e4e8-c371-ebc38adcc90f/app-icon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/lefri9i-app/id6813932938?uo=2"
+    },
+    {
+      "rank": 73,
+      "name": "Vert Marine",
+      "developer": "HI DEVELOPPEMENT",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fb/27/47/fb274728-cf90-d446-c5e5-c2630a2692ee/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 2.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/vert-marine/id6593686153?uo=2"
+    },
+    {
+      "rank": 74,
       "name": "OM (Officiel)",
       "developer": "OM Medias",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/b0/5a/d4b05a59-6bbc-2f75-b54c-9cdc3367bcfe/MainAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -807,88 +672,151 @@
       "url": "https://apps.apple.com/fr/app/om-officiel/id346179130?uo=2"
     },
     {
-      "rank": 90,
-      "name": "SportCorico",
-      "developer": "Sideapps",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6e/aa/1f/6eaa1f13-a342-cd56-6fd1-c95d5581d165/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 75,
+      "name": "Foot Factory",
+      "developer": "Foot Factory",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1e/17/41/1e174140-e7b8-3291-6224-c7fcfd76d5b5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/foot-factory/id6744173972?uo=2"
+    },
+    {
+      "rank": 76,
+      "name": "Déclika",
+      "developer": "AREZKI OSMANI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/20/68/19/206819c2-bb33-9652-6d3a-f10613d2eb7f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 2,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/d%C3%A9clika/id6834529019?uo=2"
+    },
+    {
+      "rank": 77,
+      "name": "PISTA : Joue plus au padel",
+      "developer": "Pista",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/82/70/228270ce-7f12-4a3f-6942-c463e1c243cd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/pista-joue-plus-au-padel/id6754045866?uo=2"
+    },
+    {
+      "rank": 78,
+      "name": "FotMob - Foot en direct",
+      "developer": "FotMob AS",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/d3/82/07d3822b-3f27-cb04-2a16-c707ee99581e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/fotmob-foot-en-direct/id488575683?uo=2"
+    },
+    {
+      "rank": 79,
+      "name": "Chamrousse",
+      "developer": "Office du Tourisme de Chamrousse",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f5/1f/5b/f51f5bba-c874-6494-b00d-3dc646c3776c/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/sportcorico/id1622205781?uo=2"
+      "url": "https://apps.apple.com/fr/app/chamrousse/id1268647513?uo=2"
+    },
+    {
+      "rank": 80,
+      "name": "Stade Français Paris",
+      "developer": "Stade Francais Paris",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/62/f4/ba62f4d9-8952-7f39-a289-daea3883ee7c/MainAppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 3.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/stade-fran%C3%A7ais-paris/id1311697491?uo=2"
+    },
+    {
+      "rank": 81,
+      "name": "Dartsmind",
+      "developer": "Zaglab Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a6/89/57/a689579b-1ca9-c5c9-618e-9adaf8b03a52/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/dartsmind/id1018594473?uo=2"
+    },
+    {
+      "rank": 82,
+      "name": "Pyrénées Chrono",
+      "developer": "Pyrenees Chrono",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1f/d5/a2/1fd5a2b0-42c8-64d4-1ff5-ac59e5e58031/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/pyr%C3%A9n%C3%A9es-chrono/id6785842489?uo=2"
+    },
+    {
+      "rank": 83,
+      "name": "Spond",
+      "developer": "SPOND AS",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/c0/95/9bc09524-8a8f-1303-cfe4-6da22f278506/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/spond/id755596884?uo=2"
+    },
+    {
+      "rank": 84,
+      "name": "MY ONE",
+      "developer": "ONE FITNESS CLUB",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/30/9f/70309fdf-8def-e992-2085-54faf07e314b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/my-one/id1339713162?uo=2"
+    },
+    {
+      "rank": 85,
+      "name": "JOY by l'Appart Fitness",
+      "developer": "L'APPART DIGITAL",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/67/b4/29/67b42946-fe71-4c8f-001d-94e2b9da70c5/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.1,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/joy-by-lappart-fitness/id1609220466?uo=2"
+    },
+    {
+      "rank": 86,
+      "name": "Sport Manager Elite (SME)",
+      "developer": "Sport Manager Elite",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/94/4b/ce/944bce6d-4c7e-006e-1acd-a0a44c79b590/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/sport-manager-elite-sme/id6763645462?uo=2"
+    },
+    {
+      "rank": 87,
+      "name": "UFT - tournoi & match de foot",
+      "developer": "Universal-Football",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/29/e0/2429e0b8-6d87-d248-29e9-e836dea4dd56/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/uft-tournoi-match-de-foot/id1548286956?uo=2"
+    },
+    {
+      "rank": 88,
+      "name": "RMC Sport – Live TV, Replay",
+      "developer": "SFR",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/67/2e/6c/672e6c40-99c7-615a-df73-7e36884e08ef/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 3.5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/rmc-sport-live-tv-replay/id1112438268?uo=2"
+    },
+    {
+      "rank": 89,
+      "name": "E-TUBE PROJECT Cyclist",
+      "developer": "SHIMANO.INC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b7/2e/d3/b72ed3f3-fba9-1ce3-3a03-879e3ce8f699/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "rating": 2,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/e-tube-project-cyclist/id1176407871?uo=2"
+    },
+    {
+      "rank": 90,
+      "name": "TROT | La super-app du cheval",
+      "developer": "Just Tech It",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/e9/e5/94e9e568-9689-77fd-6c3a-3dfbf71670d4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/trot-la-super-app-du-cheval/id6739306464?uo=2"
     },
     {
       "rank": 91,
-      "name": "HYROX Races Season 26/27",
-      "developer": "Mika timing",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/41/79/21/417921be-a5aa-367b-3b73-82d9aa64b6c4/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 0,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/hyrox-races-season-26-27/id6502047751?uo=2"
-    },
-    {
-      "rank": 92,
-      "name": "Resawod",
-      "developer": "Nubapp",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9b/bf/9d/9bbf9d61-fc72-a515-3a2a-72846de38609/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/resawod/id925337499?uo=2"
-    },
-    {
-      "rank": 93,
-      "name": "Rematch - Vidéos sport amateur",
-      "developer": "LA PASSE VIDEO",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c7/ef/ac/c7efac4a-7810-dd77-61f2-d6d7f535c7de/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/rematch-vid%C3%A9os-sport-amateur/id1413806555?uo=2"
-    },
-    {
-      "rank": 94,
-      "name": "Footsider - Détection Football",
-      "developer": "Footsider",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0c/4c/f3/0c4cf35b-7034-f0af-2cd9-01e761cc970a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/footsider-d%C3%A9tection-football/id1613550775?uo=2"
-    },
-    {
-      "rank": 95,
-      "name": "FFBB - BasketBall",
-      "developer": "FFBB",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/aa/e1/a5/aae1a5cf-c793-31bd-1fe0-c5d63e2d1349/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/ffbb-basketball/id602620044?uo=2"
-    },
-    {
-      "rank": 96,
-      "name": "Grandvalira Resorts",
-      "developer": "Grandvalira",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/83/d3/ed83d308-5a6c-8904-05f2-b489d49cfea1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/grandvalira-resorts/id777328587?uo=2"
-    },
-    {
-      "rank": 97,
-      "name": "SkiMap : plan des pistes 3D",
-      "developer": "Stolen Orbit LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/59/dd/b259ddbe-f223-3f33-f384-1640e4fd4db0/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/skimap-plan-des-pistes-3d/id6755932390?uo=2"
-    },
-    {
-      "rank": 98,
-      "name": "IFREQ Football - Game Changer!",
-      "developer": "IFREQ SRL",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2d/c8/6d/2dc86d80-3e43-9642-c835-388c6641dec0/AppIcon-0-0-1x_U007emarketing-0-11-0-P3-85-220.png/100x100bb.png",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://apps.apple.com/fr/app/ifreq-football-game-changer/id6478778817?uo=2"
-    },
-    {
-      "rank": 99,
       "name": "Autodarts: Darts Scorer",
       "developer": "Autodarts GmbH",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/9f/79/d19f7963-6c21-d8d8-bb0c-5182614ed19b/PlayIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
@@ -897,13 +825,85 @@
       "url": "https://apps.apple.com/fr/app/autodarts-darts-scorer/id6759263107?uo=2"
     },
     {
-      "rank": 100,
-      "name": "LiveScore : Scores en direct",
-      "developer": "LiveScore Ltd.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d1/19/1c/d1191c45-f689-7e25-70a2-8e6641adaefe/LiveScore-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rank": 92,
+      "name": "Grandvalira Resorts",
+      "developer": "Grandvalira",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/83/d3/ed83d308-5a6c-8904-05f2-b489d49cfea1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/grandvalira-resorts/id777328587?uo=2"
+    },
+    {
+      "rank": 93,
+      "name": "Mon5Majeur",
+      "developer": "MON5MAJEUR",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c8/52/f5/c852f52a-a9d7-c3dd-7c20-1363c174d9f9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/mon5majeur/id6753639666?uo=2"
+    },
+    {
+      "rank": 94,
+      "name": "Ticket FFHandball",
+      "developer": "FEDERATION FRANCAISE DE HANDBALL",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ef/e1/f7/efe1f7ed-a44f-3184-99de-2a8d6e57cb64/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 3,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/ticket-ffhandball/id6751275551?uo=2"
+    },
+    {
+      "rank": 95,
+      "name": "TeamPulse - Gestion d'équipe",
+      "developer": "TeamPulse",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/28/fe/7828febb-d1dd-9edd-0e5b-5ba684595d19/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/fr/app/livescore-scores-en-direct/id356928178?uo=2"
+      "url": "https://apps.apple.com/fr/app/teampulse-gestion-d%C3%A9quipe/id1281004043?uo=2"
+    },
+    {
+      "rank": 96,
+      "name": "UFC",
+      "developer": "UFC® - The Ultimate Fighting Championship®",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6c/e3/45/6ce345f6-0d79-db6e-867a-06370e49720b/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/ufc/id534568162?uo=2"
+    },
+    {
+      "rank": 97,
+      "name": "ASICS",
+      "developer": "ASICS Corporation",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/ce/9b/81ce9b7e-f368-79b7-6635-2bf2df695c19/AppIcon-production-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 0,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/asics/id6736470866?uo=2"
+    },
+    {
+      "rank": 98,
+      "name": "PSG Officiel",
+      "developer": "PSG",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/eb/6b/99eb6b5f-7160-cd14-e9cb-8e4e09346951/AppIcon-uat-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/psg-officiel/id515968212?uo=2"
+    },
+    {
+      "rank": 99,
+      "name": "BOMAYE : MMA & Boxe",
+      "developer": "Bomaye App",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/86/18/5d/86185dde-11e1-7d29-e8f6-a73002bcb7af/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 5,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/bomaye-mma-boxe/id6830733404?uo=2"
+    },
+    {
+      "rank": 100,
+      "name": "Klikego",
+      "developer": "DOMAINE DU NET",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ee/17/a7/ee17a717-6a5a-ccb3-cb87-d3f9b3c7a6fa/AppIcon-0-0-1x_U007epad-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/fr/app/klikego/id1638723263?uo=2"
     }
   ],
   "android": [
@@ -954,15 +954,6 @@
     },
     {
       "rank": 6,
-      "name": "DAZN - Watch Live Sports",
-      "developer": "DAZN",
-      "icon": "https://play-lh.googleusercontent.com/2m6bTc0_zIgzimPNQo_ZfZkhGHEjBXJIPbIs3_wliCXm4VTNkLW31yMMUqmB7Vpn51Fed62sUv91YtC1kRcZAQ",
-      "rating": 3.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.dazn"
-    },
-    {
-      "rank": 7,
       "name": "bet365 - Sports Betting",
       "developer": "Hillside Technology Limited",
       "icon": "https://play-lh.googleusercontent.com/W1juccJTcn30T6zKrrKF2OI-EtBVKHy6mvk0hvOTA1Pqs6MSy7NxNkl_SmYNAGtEgPJgpCqg68eeMTlOkZgP0w",
@@ -971,7 +962,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.bet365Wrapper.Bet365_Application"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "PMU PLAY - Turf, Sport & Poker",
       "developer": "PMU",
       "icon": "https://play-lh.googleusercontent.com/iPH4mC7sYEvh8IqrOxUeeyLyBqQb_tgALgnKIk80qvswIyCKUZy7Cbcek7LjUh9oiWmjqqbDLV_n75wX4o23bw",
@@ -980,25 +971,16 @@
       "url": "https://play.google.com/store/apps/details?id=fr.pmu.hippique"
     },
     {
+      "rank": 8,
+      "name": "DAZN - Watch Live Sports",
+      "developer": "DAZN",
+      "icon": "https://play-lh.googleusercontent.com/2m6bTc0_zIgzimPNQo_ZfZkhGHEjBXJIPbIs3_wliCXm4VTNkLW31yMMUqmB7Vpn51Fed62sUv91YtC1kRcZAQ",
+      "rating": 3.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.dazn"
+    },
+    {
       "rank": 9,
-      "name": "Parions Sport",
-      "developer": "FDJ",
-      "icon": "https://play-lh.googleusercontent.com/iI5J7IQtht6f4AEesY73wjcQ5oOOVGLR19uYjrcZk9w4DNCeq_yB7gW7hoHyuela0Zn8XrW4n6DvbpCGic19-OQ",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.fdj.parionssport"
-    },
-    {
-      "rank": 10,
-      "name": "Darts Assistant: Scoring App",
-      "developer": "Yosyp Hameliak",
-      "icon": "https://play-lh.googleusercontent.com/5-ixUGV-0URwx7c0EYVdrGDUJJCWHyj-8F8MndL5z6Ohm0U5sSrSkOekVUaRGk-jqp8KYbpn_pHU4Xrccwlf",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.gamelikeapps.dartsAssistant"
-    },
-    {
-      "rank": 11,
       "name": "Unibet Paris Sportifs & Poker",
       "developer": "FDJ ONLINE BETTING AND GAMING FRANCE",
       "icon": "https://play-lh.googleusercontent.com/d0-bN8hvq3NqODvfm8YLyxCjpZe64WiJNQ9Y9ok_e4RRgk5uXGOstL-QTludydduolwl9gLkkNBUGVq-m4BsNQ",
@@ -1007,25 +989,34 @@
       "url": "https://play.google.com/store/apps/details?id=fr.fdj.enligne"
     },
     {
-      "rank": 12,
-      "name": "myFFF | Équipes & Compétitions",
-      "developer": "Fédération Française de Football",
-      "icon": "https://play-lh.googleusercontent.com/j8Y-ZmWR6BaI1QYR6NgOW5TqN2g3F3ZpGbZgEqWlCEbIy1k9NmIE6qSBY7h8kCcm2tOFvuF19thQrsxQxQegQg",
-      "rating": 4.6,
+      "rank": 10,
+      "name": "Parions Sport",
+      "developer": "FDJ",
+      "icon": "https://play-lh.googleusercontent.com/iI5J7IQtht6f4AEesY73wjcQ5oOOVGLR19uYjrcZk9w4DNCeq_yB7gW7hoHyuela0Zn8XrW4n6DvbpCGic19-OQ",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fr.fff.joueur"
+      "url": "https://play.google.com/store/apps/details?id=com.fdj.parionssport"
+    },
+    {
+      "rank": 11,
+      "name": "LastSpot",
+      "developer": "LastSpot",
+      "icon": "https://play-lh.googleusercontent.com/RmN7Px09BkuxncYEliPMj7TK7_E2biBC19Zz21snaiylWBUj7VTo2i_dDOoXJr7TeR8YNFXq4aeYz2q6ukoLkms",
+      "rating": null,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=fit.lastspot.app"
+    },
+    {
+      "rank": 12,
+      "name": "Darts Assistant: Scoring App",
+      "developer": "Yosyp Hameliak",
+      "icon": "https://play-lh.googleusercontent.com/5-ixUGV-0URwx7c0EYVdrGDUJJCWHyj-8F8MndL5z6Ohm0U5sSrSkOekVUaRGk-jqp8KYbpn_pHU4Xrccwlf",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.gamelikeapps.dartsAssistant"
     },
     {
       "rank": 13,
-      "name": "Live Football Scores & Results",
-      "developer": "Media Tech Studioz",
-      "icon": "https://play-lh.googleusercontent.com/gpjOUGYB2ewFILeOxVm1vh8MAInl3PcyakQj7j9M0eVjIHrsLW-btJv57AE_4ypPhTMgmGM1H3Uv8lWSjDmM",
-      "rating": 3.9,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.live.score.football.app"
-    },
-    {
-      "rank": 14,
       "name": "Leets: Rencontre sportive",
       "developer": "Leets",
       "icon": "https://play-lh.googleusercontent.com/ztTdnfbm17o7ujZcUsu7g2lKpjFhWV0fUnNGMrNgs2f6FTL-6-lDL_1u1KnuUiP0_x5HKX4i0x-cV4OJv568",
@@ -1034,13 +1025,22 @@
       "url": "https://play.google.com/store/apps/details?id=com.edofo.Leets"
     },
     {
-      "rank": 15,
-      "name": "beIN SPORTS",
-      "developer": "beIN MEDIA GROUP",
-      "icon": "https://play-lh.googleusercontent.com/zFPHigI8l5v42ToIW88GatyY49SC4ohu_8lJcIFIz2GGqevVeSsNS41K_EARp1oJcYOwrSgQmiFq0JrhbbmqFw",
-      "rating": 4.4,
+      "rank": 14,
+      "name": "Live Football Scores & Results",
+      "developer": "Media Tech Studioz",
+      "icon": "https://play-lh.googleusercontent.com/gpjOUGYB2ewFILeOxVm1vh8MAInl3PcyakQj7j9M0eVjIHrsLW-btJv57AE_4ypPhTMgmGM1H3Uv8lWSjDmM",
+      "rating": 3.9,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.beinsports.andcontent"
+      "url": "https://play.google.com/store/apps/details?id=com.live.score.football.app"
+    },
+    {
+      "rank": 15,
+      "name": "myFFF | Équipes & Compétitions",
+      "developer": "Fédération Française de Football",
+      "icon": "https://play-lh.googleusercontent.com/j8Y-ZmWR6BaI1QYR6NgOW5TqN2g3F3ZpGbZgEqWlCEbIy1k9NmIE6qSBY7h8kCcm2tOFvuF19thQrsxQxQegQg",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=fr.fff.joueur"
     },
     {
       "rank": 16,
@@ -1062,33 +1062,6 @@
     },
     {
       "rank": 18,
-      "name": "TCG Card Scanner TCG Collector",
-      "developer": "Identifier Studio",
-      "icon": "https://play-lh.googleusercontent.com/fPuQ5s_o7IHYQswNGQyzypx1hoP8MmM4OO6SLqB17Z2cgP71PCFBF8irayFo84IXlqFwVRLuLFySJEDzRuDCdw",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.ai.tcg.card.scanner.collector.identifier.value.tracker.price.shop"
-    },
-    {
-      "rank": 19,
-      "name": "Match en Direct - Live Score",
-      "developer": "Match en Direct",
-      "icon": "https://play-lh.googleusercontent.com/v627M5Nmolc7XfLsnlAhwVWeUWcF3fsJhdYmIsfA9tl5MKAdHPT7n7HcWe-lydosXnbLNoIktKuVqRHPUnKI",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.activaweb.matchendirect"
-    },
-    {
-      "rank": 20,
-      "name": "YACINE TV",
-      "developer": "Yacine.tv ENTR",
-      "icon": "https://play-lh.googleusercontent.com/jMSuli5m-TjN2oJRIyj1DW3MF0pm9MoCQ59GmWXu5Eg5cZnipn6lc6lM94-lJv9axkPf1cjrvbXNEEAQFuixKg",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yacinetvapps.sportlive"
-    },
-    {
-      "rank": 21,
       "name": "Easy Darts Scorer - Scoreboard",
       "developer": "simpleappforyou",
       "icon": "https://play-lh.googleusercontent.com/AfvX1D7le5giMwWxEHXzLMlQ2Pmu0Jl3UxZ6mgy9QD3_5YIzkgJJYdC9SVZYGSf1kC9CoBo3n6GvwXUTzqQJ",
@@ -1097,7 +1070,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.simpleappforyou.easydartscorer"
     },
     {
-      "rank": 22,
+      "rank": 19,
+      "name": "TCG Card Scanner TCG Collector",
+      "developer": "Identifier Studio",
+      "icon": "https://play-lh.googleusercontent.com/fPuQ5s_o7IHYQswNGQyzypx1hoP8MmM4OO6SLqB17Z2cgP71PCFBF8irayFo84IXlqFwVRLuLFySJEDzRuDCdw",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.ai.tcg.card.scanner.collector.identifier.value.tracker.price.shop"
+    },
+    {
+      "rank": 20,
       "name": "Padel Now – Clubs & Tournois",
       "developer": "Padel Now",
       "icon": "https://play-lh.googleusercontent.com/3N2G_pZJaiUPtCL6VvWrWCuFMfHtoo5WzfwBygrzRsks2SzigWVChdNsVFQbZuXXaZyU_Gvyde25phcbV3kXXi8",
@@ -1106,34 +1088,16 @@
       "url": "https://play.google.com/store/apps/details?id=co.padelnow.app"
     },
     {
-      "rank": 23,
-      "name": "RMC Sport News, foot & rugby",
-      "developer": "NextInteractive",
-      "icon": "https://play-lh.googleusercontent.com/lh-lJwbwmtQJU9GuIhhWrrXrmQDhy1nqe0_H10lB3ijyeD-8uZdHrfGvkfL3YC9uDErxSQ9Pn0hz3YB95_L6Tf0",
-      "rating": 3.7,
+      "rank": 21,
+      "name": "Match en Direct - Live Score",
+      "developer": "Match en Direct",
+      "icon": "https://play-lh.googleusercontent.com/v627M5Nmolc7XfLsnlAhwVWeUWcF3fsJhdYmIsfA9tl5MKAdHPT7n7HcWe-lydosXnbLNoIktKuVqRHPUnKI",
+      "rating": 4.2,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.nextradiotv.rmcsport"
+      "url": "https://play.google.com/store/apps/details?id=com.activaweb.matchendirect"
     },
     {
-      "rank": 24,
-      "name": "LastSpot",
-      "developer": "LastSpot",
-      "icon": "https://play-lh.googleusercontent.com/RmN7Px09BkuxncYEliPMj7TK7_E2biBC19Zz21snaiylWBUj7VTo2i_dDOoXJr7TeR8YNFXq4aeYz2q6ukoLkms",
-      "rating": null,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fit.lastspot.app"
-    },
-    {
-      "rank": 25,
-      "name": "PMU+ - Turf",
-      "developer": "PMU",
-      "icon": "https://play-lh.googleusercontent.com/PFYRNGOt3WbAhXEY7onufVThAs6RPmEz5WLx7Pa7HGv9WMQr6OKv5o6Pdx1yoeTXNvoZNiP5kTbYIl_B5y7T5g",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fr.pmu.mypmu"
-    },
-    {
-      "rank": 26,
+      "rank": 22,
       "name": "Decathlon Hub",
       "developer": "Decathlon",
       "icon": "https://play-lh.googleusercontent.com/SXl643QKDFD8IwhWj67mBvXlcmmOh_OHXTRAnN7JuPw7ZAUb-4n_A0vvZ7MbeF2MemVEwRNx43f37asIfv8e",
@@ -1142,25 +1106,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.decathlon.connectedhub"
     },
     {
-      "rank": 27,
-      "name": "Live Football Score & Match",
-      "developer": "VISUALFLOW LAB",
-      "icon": "https://play-lh.googleusercontent.com/hFqkZHJXd4aZ8nONLyr4UfdL8tWjgGfgg5BrdapjMTCTOlScQHkuh2UWSge4EWRz7Rzl6oeuN5lmGnYDFbfm6A",
-      "rating": 3.8,
+      "rank": 23,
+      "name": "PMU+ - Turf",
+      "developer": "PMU",
+      "icon": "https://play-lh.googleusercontent.com/PFYRNGOt3WbAhXEY7onufVThAs6RPmEz5WLx7Pa7HGv9WMQr6OKv5o6Pdx1yoeTXNvoZNiP5kTbYIl_B5y7T5g",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.footballstream.matchlivescore"
+      "url": "https://play.google.com/store/apps/details?id=fr.pmu.mypmu"
     },
     {
-      "rank": 28,
-      "name": "Sofascore: Live Sports Scores",
-      "developer": "Sofascore",
-      "icon": "https://play-lh.googleusercontent.com/V5evYzdmAVEFl9Gy9fh4-XTIb_mPnMPzNdV8rhDyZ31yftOncktYxWnI5xbX4QlAnoCd1fcBvGTzGJU_MxtY",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.sofascore.results"
-    },
-    {
-      "rank": 29,
+      "rank": 24,
       "name": "Arkose+",
       "developer": "SocialBoulder",
       "icon": "https://play-lh.googleusercontent.com/VZEEbsFyW38Fe6MuzKTOBHs6cg_w-DIg7MHir-ZHsPSUN7_DXMMtvK_cALFNMwRdENmdFT5PXys2OHCQDvwToQ",
@@ -1169,7 +1124,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.arkoseplus.twa"
     },
     {
-      "rank": 30,
+      "rank": 25,
       "name": "ZEturf Paris hippiques - Turf",
       "developer": "FDJ ONLINE BETTING AND GAMING FRANCE",
       "icon": "https://play-lh.googleusercontent.com/cQ8M-ZLpfHQRwvz3TZzvFLyo9O4acTZ4XTxz443iwTfIHrYkqeF5djIhX2h00OkLXFytVPE-JwVOXKgjzIra",
@@ -1178,7 +1133,43 @@
       "url": "https://play.google.com/store/apps/details?id=fr.zeturf.zeturf"
     },
     {
-      "rank": 31,
+      "rank": 26,
+      "name": "YACINE TV",
+      "developer": "Yacine.tv ENTR",
+      "icon": "https://play-lh.googleusercontent.com/jMSuli5m-TjN2oJRIyj1DW3MF0pm9MoCQ59GmWXu5Eg5cZnipn6lc6lM94-lJv9axkPf1cjrvbXNEEAQFuixKg",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.yacinetvapps.sportlive"
+    },
+    {
+      "rank": 27,
+      "name": "Keepcool",
+      "developer": "DG Developpement",
+      "icon": "https://play-lh.googleusercontent.com/mE9T0-215aiiTER0e01Xu8kLWBAlhmdsyyygpbnOf5IAUXhkz_Gt6DsfwfPnpXrC_tDVxTD9b_I8ZvAg1PMf1qI",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=fr.keepcool.memberapp"
+    },
+    {
+      "rank": 28,
+      "name": "beIN SPORTS",
+      "developer": "beIN MEDIA GROUP",
+      "icon": "https://play-lh.googleusercontent.com/zFPHigI8l5v42ToIW88GatyY49SC4ohu_8lJcIFIz2GGqevVeSsNS41K_EARp1oJcYOwrSgQmiFq0JrhbbmqFw",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.beinsports.andcontent"
+    },
+    {
+      "rank": 29,
+      "name": "Sofascore: Live Sports Scores",
+      "developer": "Sofascore",
+      "icon": "https://play-lh.googleusercontent.com/V5evYzdmAVEFl9Gy9fh4-XTIb_mPnMPzNdV8rhDyZ31yftOncktYxWnI5xbX4QlAnoCd1fcBvGTzGJU_MxtY",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.sofascore.results"
+    },
+    {
+      "rank": 30,
       "name": "Betclic Turf - Paris Hippiques",
       "developer": "Betclic Developer",
       "icon": "https://play-lh.googleusercontent.com/0RmFfzwnzH9JOtBHYPMNqARhdu7LYRGgwWXBbFJKPLb-pKqRx02xL4LKQ7IIaHWkj-bxZfWlfQv4HGi99IfiPA",
@@ -1187,7 +1178,7 @@
       "url": "https://play.google.com/store/apps/details?id=turf.android.betclic.fr"
     },
     {
-      "rank": 32,
+      "rank": 31,
       "name": "Pronosoft",
       "developer": "FGS France",
       "icon": "https://play-lh.googleusercontent.com/AvmHVHZMXtp5syPMc-T4VOxoWJPlM-K3as89aDoy7yveJQmP-xavRC-0L4jgQniyng7eldBExyIe7CavFFDTpas",
@@ -1196,7 +1187,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.pronosoft.livescore"
     },
     {
-      "rank": 33,
+      "rank": 32,
       "name": "Ten'Up",
       "developer": "FEDERATION FRANCAISE DE TENNIS",
       "icon": "https://play-lh.googleusercontent.com/U7Kr7OJDzcIvQHyHkeeHyuDJ26tDydad8y7Oq0R3IB7CT0TTP-13FvSHG80ZbriFfESJ30917nneMZvV72T-Wg",
@@ -1205,13 +1196,22 @@
       "url": "https://play.google.com/store/apps/details?id=com.fft.tenup"
     },
     {
-      "rank": 34,
-      "name": "Keepcool",
-      "developer": "DG Developpement",
-      "icon": "https://play-lh.googleusercontent.com/mE9T0-215aiiTER0e01Xu8kLWBAlhmdsyyygpbnOf5IAUXhkz_Gt6DsfwfPnpXrC_tDVxTD9b_I8ZvAg1PMf1qI",
-      "rating": 3.7,
+      "rank": 33,
+      "name": "Live Football Score & Match",
+      "developer": "VISUALFLOW LAB",
+      "icon": "https://play-lh.googleusercontent.com/hFqkZHJXd4aZ8nONLyr4UfdL8tWjgGfgg5BrdapjMTCTOlScQHkuh2UWSge4EWRz7Rzl6oeuN5lmGnYDFbfm6A",
+      "rating": 3.8,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fr.keepcool.memberapp"
+      "url": "https://play.google.com/store/apps/details?id=com.footballstream.matchlivescore"
+    },
+    {
+      "rank": 34,
+      "name": "DoWeat",
+      "developer": "BIGWILL",
+      "icon": "https://play-lh.googleusercontent.com/WB0EGCvFX8fhMZVieBuZcXSYuMfBMoeywZE3XXjx530L83PSgTLw9lYPCCI_aFKMP8yQ3PZSHckObWtcOvJb",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=fr.bigwill.doweat2"
     },
     {
       "rank": 35,
@@ -1224,33 +1224,6 @@
     },
     {
       "rank": 36,
-      "name": "France Rugby",
-      "developer": "Fédération Française de Rugby",
-      "icon": "https://play-lh.googleusercontent.com/2fGo57rSGlSmpcOxV4ZVoKPMYCXIX7kOquKmukXHtm9sO_VzMBIwRhxVLDgYiGdGGdqEzsvVYFVVFtgbeZgT2b4",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bfansports.ffrugby.prod"
-    },
-    {
-      "rank": 37,
-      "name": "BeSoccer: Soccer Live Score",
-      "developer": "BeSoccer apps",
-      "icon": "https://play-lh.googleusercontent.com/fClhuAHQj9QNrtJfE3XL_qjkMQrAUJQ8PCnYYmDPJ5kEvVOrqX7Yj3m9zW5at26bTiAaJHlxXr1a4tiULdJi",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.resultadosfutbol.mobile"
-    },
-    {
-      "rank": 38,
-      "name": "Football Live Scores: AI Stats",
-      "developer": "JoyNest Studio",
-      "icon": "https://play-lh.googleusercontent.com/A-bKsE56ZQFBpUEM6x3oXCMkC4A9FWx2xgaBn-S5etsQ-ZnmB0pHtCQd-drHiGLTRxu9pAA8iRc5cTk0J7hb",
-      "rating": 3.9,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.tm.live.soccer.scores"
-    },
-    {
-      "rank": 39,
       "name": "SportEasy - Team management",
       "developer": "SportEasy",
       "icon": "https://play-lh.googleusercontent.com/qzY2RaGLzJW0N_NlGaJZapuWFDkSn0m0Ya9sbtJATB1iRCYQKqfFLpEv-mWkNiGZH3AbZ6ooaPNjLOudmNMjiQ",
@@ -1259,25 +1232,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.sporteasy.android"
     },
     {
-      "rank": 40,
-      "name": "FotMob - Soccer Live Scores",
-      "developer": "FotMob AS",
-      "icon": "https://play-lh.googleusercontent.com/uA97ujyyS5PtfLsJviTN7tW1vcSQgRoN_wM0IMEO3tzn_JUAJGGMv66YxSzPF5uiP2Ysjh_F9YZzknOwKrSS",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.mobilefootie.wc2010"
-    },
-    {
-      "rank": 41,
-      "name": "Yacine TV",
-      "developer": "Yacine TV LLC",
-      "icon": "https://play-lh.googleusercontent.com/zBstrz6Sf5bERmayFezyqYejCuzMJ9fcNGjZGRFFq5oohMNwlJT6Uf5zFDiBfUN1GoZOSLSAGcgP16gCOH-xcw",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yacinetvllc.yacinetv.livescores"
-    },
-    {
-      "rank": 42,
+      "rank": 37,
       "name": "Darts Counter",
       "developer": "Appaya",
       "icon": "https://play-lh.googleusercontent.com/YYJMnyY19OYmYf9kH2VREb6yo6UTCiOt3W6qcYq0hiYINNpyWDs6jLFdVj2crD744NDtWSZ55azpJyd_Xd6n",
@@ -1286,43 +1241,34 @@
       "url": "https://play.google.com/store/apps/details?id=com.dartscorer.app"
     },
     {
-      "rank": 43,
-      "name": "DoWeat",
-      "developer": "BIGWILL",
-      "icon": "https://play-lh.googleusercontent.com/WB0EGCvFX8fhMZVieBuZcXSYuMfBMoeywZE3XXjx530L83PSgTLw9lYPCCI_aFKMP8yQ3PZSHckObWtcOvJb",
-      "rating": 4.6,
+      "rank": 38,
+      "name": "France Rugby",
+      "developer": "Fédération Française de Rugby",
+      "icon": "https://play-lh.googleusercontent.com/2fGo57rSGlSmpcOxV4ZVoKPMYCXIX7kOquKmukXHtm9sO_VzMBIwRhxVLDgYiGdGGdqEzsvVYFVVFtgbeZgT2b4",
+      "rating": 4.3,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fr.bigwill.doweat2"
+      "url": "https://play.google.com/store/apps/details?id=com.bfansports.ffrugby.prod"
     },
     {
-      "rank": 44,
-      "name": "SC Esport",
-      "developer": "SC Esport",
-      "icon": "https://play-lh.googleusercontent.com/2iEKO6Yfqu0f_XzO11LfzuFk3ktJwrmNlgPJcpdgO2TN6DjTWd9gbb2RJrk28hMUeFW_ZGJvFgNw_obRhPD2wQ",
-      "rating": 4.8,
+      "rank": 39,
+      "name": "Football Live Scores: AI Stats",
+      "developer": "JoyNest Studio",
+      "icon": "https://play-lh.googleusercontent.com/A-bKsE56ZQFBpUEM6x3oXCMkC4A9FWx2xgaBn-S5etsQ-ZnmB0pHtCQd-drHiGLTRxu9pAA8iRc5cTk0J7hb",
+      "rating": 3.8,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.scesport.mobile"
+      "url": "https://play.google.com/store/apps/details?id=com.tm.live.soccer.scores"
     },
     {
-      "rank": 45,
-      "name": "Whympr - Ski, Climb, Hike",
-      "developer": "WHYMPR",
-      "icon": "https://play-lh.googleusercontent.com/8a8vERgx5MCWBQ0p5pLyd5QMJ41PRJNltg5xpvv8VJn7QzJusNguohuCvE2vLTHmkClmQ1J17T584afbu7j05Q",
-      "rating": 4.7,
+      "rank": 40,
+      "name": "BeSoccer: Soccer Live Score",
+      "developer": "BeSoccer apps",
+      "icon": "https://play-lh.googleusercontent.com/fClhuAHQj9QNrtJfE3XL_qjkMQrAUJQ8PCnYYmDPJ5kEvVOrqX7Yj3m9zW5at26bTiAaJHlxXr1a4tiULdJi",
+      "rating": 4.2,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.whympr.w"
+      "url": "https://play.google.com/store/apps/details?id=com.resultadosfutbol.mobile"
     },
     {
-      "rank": 46,
-      "name": "Slopes: Ski & Snowboard",
-      "developer": "Breakpoint Studio LLC",
-      "icon": "https://play-lh.googleusercontent.com/DeEfQ2t1MT_FKQQERWNi5nxQrqKTHJDGIhmC6WK6qK_k2jvxtnTK_T-LeqnfXYfeb-Ym8xyYBWtUj45hmJFn",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.consumedbycode.slopes"
-    },
-    {
-      "rank": 47,
+      "rank": 41,
       "name": "Football Live Score Tracker",
       "developer": "SPIRITUAL CAPITAL INC",
       "icon": "https://play-lh.googleusercontent.com/mgAelgfbRjwltQxMzoOaY97en9V7jCUQc40ytKZrqJnfzPmswixDReirj3DcXkmIwaBwdIuQl93C8iCNnDeLuA",
@@ -1331,16 +1277,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.livescore.football.match.results.updates"
     },
     {
-      "rank": 48,
-      "name": "Stade Français Paris",
-      "developer": "Stade Français Paris",
-      "icon": "https://play-lh.googleusercontent.com/8CC3zXDDyUwOKVDSsQ3KQWF4CAtSsr25VJbTymSEC4sEBLY-B2fnO2TIi9Uw3WZiKJKjVFsWaVpixXysrHUSpoc",
-      "rating": 3.2,
+      "rank": 42,
+      "name": "Slopes: Ski & Snowboard",
+      "developer": "Breakpoint Studio LLC",
+      "icon": "https://play-lh.googleusercontent.com/DeEfQ2t1MT_FKQQERWNi5nxQrqKTHJDGIhmC6WK6qK_k2jvxtnTK_T-LeqnfXYfeb-Ym8xyYBWtUj45hmJFn",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bfansports.stadefrancais.prod"
+      "url": "https://play.google.com/store/apps/details?id=com.consumedbycode.slopes"
     },
     {
-      "rank": 49,
+      "rank": 43,
       "name": "NBA: Live Games & Scores",
       "developer": "NBA Properties, Inc.",
       "icon": "https://play-lh.googleusercontent.com/7XOkKce3M81tCiWdcOYd1U59bhBtN81bv_eH7QLhFIYqA7n4PlDaYvrhAbAfpAU0DHFnAvaT7RhIsmtQwUFAJFg",
@@ -1349,16 +1295,43 @@
       "url": "https://play.google.com/store/apps/details?id=com.nbaimd.gametime.nba2011"
     },
     {
-      "rank": 50,
-      "name": "FFBB",
-      "developer": "Federation Française de BasketBall",
-      "icon": "https://play-lh.googleusercontent.com/YjOxmIo0X4yhPjN4a8m-zOGVuZmsQXcGbaaindY4vIf3f6dSrxkV9WvdmzZ9Evec0UZ5bKo9JsA0dU9aTNTiUQ",
-      "rating": 3.3,
+      "rank": 44,
+      "name": "RMC Sport News, foot & rugby",
+      "developer": "NextInteractive",
+      "icon": "https://play-lh.googleusercontent.com/lh-lJwbwmtQJU9GuIhhWrrXrmQDhy1nqe0_H10lB3ijyeD-8uZdHrfGvkfL3YC9uDErxSQ9Pn0hz3YB95_L6Tf0",
+      "rating": 3.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.ffbb.ffbb"
+      "url": "https://play.google.com/store/apps/details?id=com.nextradiotv.rmcsport"
     },
     {
-      "rank": 51,
+      "rank": 45,
+      "name": "FotMob - Soccer Live Scores",
+      "developer": "FotMob AS",
+      "icon": "https://play-lh.googleusercontent.com/uA97ujyyS5PtfLsJviTN7tW1vcSQgRoN_wM0IMEO3tzn_JUAJGGMv66YxSzPF5uiP2Ysjh_F9YZzknOwKrSS",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.mobilefootie.wc2010"
+    },
+    {
+      "rank": 46,
+      "name": "Whympr - Ski, Climb, Hike",
+      "developer": "WHYMPR",
+      "icon": "https://play-lh.googleusercontent.com/8a8vERgx5MCWBQ0p5pLyd5QMJ41PRJNltg5xpvv8VJn7QzJusNguohuCvE2vLTHmkClmQ1J17T584afbu7j05Q",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.whympr.w"
+    },
+    {
+      "rank": 47,
+      "name": "DartCounter",
+      "developer": "DartCounter",
+      "icon": "https://play-lh.googleusercontent.com/O25HgG32Q-8j8o59h94ruko17nVt7AgS7byY8DYb2GYoSJ9IPHhHGkiflY25tgomhVio0b_4JYdJ_2RCuuRN",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.dartcounter.mobile"
+    },
+    {
+      "rank": 48,
       "name": "Equidia",
       "developer": "Equidia",
       "icon": "https://play-lh.googleusercontent.com/ouFpStJKtqWgUMR18Y6eAqAYxxMYoWbDiwDRK8kqx_aLdNwfRuEEF4f5vYDBLEiQychAlyiWjI064e3plbbv",
@@ -1367,22 +1340,49 @@
       "url": "https://play.google.com/store/apps/details?id=com.equidia.android"
     },
     {
-      "rank": 52,
-      "name": "Drama Live – دراما لايف",
-      "developer": "123QDS_Devs",
-      "icon": "https://play-lh.googleusercontent.com/X1canCT_mcEBNs5GifDQjceNpE3zOEdRMIrYzubDcZDRt1IdNPmvQsGQan9FtEzh_V5yqfXdAX1rvnFbKTo6pQ",
-      "rating": 4.6,
+      "rank": 49,
+      "name": "DartsOn: Darts Scoreboard",
+      "developer": "RSApps Nordics",
+      "icon": "https://play-lh.googleusercontent.com/kcTsFFn2AbE99rxV94xVl1AXrVPB5c5T0Fy54y5Wc4llGRvoOvEkgQY9_fo9X0An4p01nF7TK4lyJGzVi5ybDg",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.Threedramalive.qanawatikora"
+      "url": "https://play.google.com/store/apps/details?id=eu.rsapps.darts"
+    },
+    {
+      "rank": 50,
+      "name": "SC Esport",
+      "developer": "SC Esport",
+      "icon": "https://play-lh.googleusercontent.com/2iEKO6Yfqu0f_XzO11LfzuFk3ktJwrmNlgPJcpdgO2TN6DjTWd9gbb2RJrk28hMUeFW_ZGJvFgNw_obRhPD2wQ",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.scesport.mobile"
+    },
+    {
+      "rank": 51,
+      "name": "Yacine TV",
+      "developer": "Yacine TV LLC",
+      "icon": "https://play-lh.googleusercontent.com/zBstrz6Sf5bERmayFezyqYejCuzMJ9fcNGjZGRFFq5oohMNwlJT6Uf5zFDiBfUN1GoZOSLSAGcgP16gCOH-xcw",
+      "rating": 4.2,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.yacinetvllc.yacinetv.livescores"
+    },
+    {
+      "rank": 52,
+      "name": "Saint Lary",
+      "developer": "Agence WebSenso",
+      "icon": "https://play-lh.googleusercontent.com/FPUE9PCU97VQUZMixYptXGs9lebNZjROas9arqykZFgk0LNWga6w0bkU-mUzw9jj4Es-NTfe_AkJN7IeXpEJ",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.saintlary"
     },
     {
       "rank": 53,
-      "name": "Live Score: Football Result",
-      "developer": "Monkey AI Studio",
-      "icon": "https://play-lh.googleusercontent.com/anDdBq6bQ5ONj6PoJqTTep3b3kcpmy3uWWWyhL8CWvq3NS6L8IPn5_JwRQFgpXAo__3lJ2z35FNwBtktww0-",
-      "rating": 4.4,
+      "name": "FFBB",
+      "developer": "Federation Française de BasketBall",
+      "icon": "https://play-lh.googleusercontent.com/YjOxmIo0X4yhPjN4a8m-zOGVuZmsQXcGbaaindY4vIf3f6dSrxkV9WvdmzZ9Evec0UZ5bKo9JsA0dU9aTNTiUQ",
+      "rating": 3.3,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=live.score.football.result.live"
+      "url": "https://play.google.com/store/apps/details?id=com.ffbb.ffbb"
     },
     {
       "rank": 54,
@@ -1395,69 +1395,6 @@
     },
     {
       "rank": 55,
-      "name": "DartCounter",
-      "developer": "DartCounter",
-      "icon": "https://play-lh.googleusercontent.com/O25HgG32Q-8j8o59h94ruko17nVt7AgS7byY8DYb2GYoSJ9IPHhHGkiflY25tgomhVio0b_4JYdJ_2RCuuRN",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.dartcounter.mobile"
-    },
-    {
-      "rank": 56,
-      "name": "Saint Lary",
-      "developer": "Agence WebSenso",
-      "icon": "https://play-lh.googleusercontent.com/FPUE9PCU97VQUZMixYptXGs9lebNZjROas9arqykZFgk0LNWga6w0bkU-mUzw9jj4Es-NTfe_AkJN7IeXpEJ",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.saintlary"
-    },
-    {
-      "rank": 57,
-      "name": "Espace Diamant",
-      "developer": "Lumiplan Montagne",
-      "icon": "https://play-lh.googleusercontent.com/enHtYeC0mb9AtC9i3H337-WdBvcQCEKfUog4C99Y76iT3AJo7riSwrsEmKIb15uEKQ25LRuWsLEn6Ufm9BuvU9Q",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.EspaceDiamant"
-    },
-    {
-      "rank": 58,
-      "name": "RMC Sport – Live TV, Replay",
-      "developer": "SFR",
-      "icon": "https://play-lh.googleusercontent.com/z7JZVOtoqSDQgOGRiGaKViSYloUigm1CzPQ8VIlcCNtyEt5f3uFtSDauxyEV75WuhhQssgr3ccAInAqKKJAk",
-      "rating": 3.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.sfr.android.sfrsport"
-    },
-    {
-      "rank": 59,
-      "name": "DartsOn: Darts Scoreboard",
-      "developer": "RSApps Nordics",
-      "icon": "https://play-lh.googleusercontent.com/kcTsFFn2AbE99rxV94xVl1AXrVPB5c5T0Fy54y5Wc4llGRvoOvEkgQY9_fo9X0An4p01nF7TK4lyJGzVi5ybDg",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=eu.rsapps.darts"
-    },
-    {
-      "rank": 60,
-      "name": "Playtomic - Padel & pickleball",
-      "developer": "Playtomic S.L.",
-      "icon": "https://play-lh.googleusercontent.com/Rf3JqI4-qL0ij9c_KKndvL5mWAiJn_SCWzEDNlQ9Ug64ODYJeMG5lm3kvZtg1X0KQXw5x6r_hLc9QJSpGWKjOQ",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.playtomic"
-    },
-    {
-      "rank": 61,
-      "name": "Alpe d'Huez",
-      "developer": "SATA Group",
-      "icon": "https://play-lh.googleusercontent.com/79YnjodupmlPR6HAYcOlM4NTKMSMtz3-WLebGDVYB3dlM__MdqIKDRdXLxQU1-P4vOJti9hreEBciqXaG3Fc85E",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.alpedhuez"
-    },
-    {
-      "rank": 62,
       "name": "Darteer: Automatic Dart Scorer",
       "developer": "Darteer.ai",
       "icon": "https://play-lh.googleusercontent.com/4ltjQvrgRFZoh2FBDLPwen23Owskz-zc-Vcb5Cfv8yFWhsoCyVzYlt96bEqBs406zGebxS3qlK_qRLLIwT1BpA",
@@ -1466,16 +1403,52 @@
       "url": "https://play.google.com/store/apps/details?id=ai.darteer.darteer"
     },
     {
-      "rank": 63,
-      "name": "Les 2 Alpes",
+      "rank": 56,
+      "name": "Espace Diamant",
       "developer": "Lumiplan Montagne",
-      "icon": "https://play-lh.googleusercontent.com/0_mNPt6oBTQuZnnr5rzE2_QaB_Lvt6V3D9oqPloP6mN88aKPljePdCJa10zy-1VHg0IU56wsQSXyoNLrYUTpLA",
+      "icon": "https://play-lh.googleusercontent.com/enHtYeC0mb9AtC9i3H337-WdBvcQCEKfUog4C99Y76iT3AJo7riSwrsEmKIb15uEKQ25LRuWsLEn6Ufm9BuvU9Q",
       "rating": 4.3,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.LesDeuxAlpes"
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.EspaceDiamant"
     },
     {
-      "rank": 64,
+      "rank": 57,
+      "name": "Playtomic - Padel & pickleball",
+      "developer": "Playtomic S.L.",
+      "icon": "https://play-lh.googleusercontent.com/Rf3JqI4-qL0ij9c_KKndvL5mWAiJn_SCWzEDNlQ9Ug64ODYJeMG5lm3kvZtg1X0KQXw5x6r_hLc9QJSpGWKjOQ",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.playtomic"
+    },
+    {
+      "rank": 58,
+      "name": "Drama Live – دراما لايف",
+      "developer": "123QDS_Devs",
+      "icon": "https://play-lh.googleusercontent.com/X1canCT_mcEBNs5GifDQjceNpE3zOEdRMIrYzubDcZDRt1IdNPmvQsGQan9FtEzh_V5yqfXdAX1rvnFbKTo6pQ",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.Threedramalive.qanawatikora"
+    },
+    {
+      "rank": 59,
+      "name": "Fight Alarm",
+      "developer": "Blaž Golob",
+      "icon": "https://play-lh.googleusercontent.com/AwnhnsH5PKzpX-1dT9M7VEDQkTg8YUjGX6ZW1QO8FbgYTJjm6OWvr15Iq7V0MjWiLyDifURP5itE0YXxyT2z",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bgdev.ufcalarm"
+    },
+    {
+      "rank": 60,
+      "name": "Live Score: Football Result",
+      "developer": "Monkey AI Studio",
+      "icon": "https://play-lh.googleusercontent.com/anDdBq6bQ5ONj6PoJqTTep3b3kcpmy3uWWWyhL8CWvq3NS6L8IPn5_JwRQFgpXAo__3lJ2z35FNwBtktww0-",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=live.score.football.result.live"
+    },
+    {
+      "rank": 61,
       "name": "Trouve Ton Padel",
       "developer": "Remi Fouqou",
       "icon": "https://play-lh.googleusercontent.com/4-Ptigp6B0wCJGmk6gwFYi8Z8UT72m0Vm1QvrIKRFa0ky5Ji9bR8Mgxm6lU2cIhJABOKFIoxgD5f1GTHqu2V",
@@ -1484,43 +1457,7 @@
       "url": "https://play.google.com/store/apps/details?id=fr.trouvetonpadel.app"
     },
     {
-      "rank": 65,
-      "name": "Grity - Sport & fitness",
-      "developer": "G&G SAS",
-      "icon": "https://play-lh.googleusercontent.com/YS8btJAzAwacPxxL_e2u4u6E658ZYjXT4Ri2qL0aifybGUmaGiIOdN7oQboKuCvWU2Y9PoeL-F4MW4HHsIpO5g",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=app.mfcapp.com"
-    },
-    {
-      "rank": 66,
-      "name": "Chassexam",
-      "developer": "Federation Nationale Des Chasseurs",
-      "icon": "https://play-lh.googleusercontent.com/MV3ISPYSDEijaiW8pPTorbPeAnVi6drRiyMICdWUfuGJSvTy1E771qFgkjyhM5kLz88mnXrc8lqcWoPuSQxtqw",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.fnc.permischasse"
-    },
-    {
-      "rank": 67,
-      "name": "Groupama Stadium",
-      "developer": "Olympique Lyonnais",
-      "icon": "https://play-lh.googleusercontent.com/7YvtHEoQFQS6p02-UxmZ8MlFVQS0eE3j_zT0R1Ekvjh_bD0sN0CZsqa86VQIfWAVrCpi0QFCeMRpifxNoIRX",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.olympiquelyonnais.android.parcol"
-    },
-    {
-      "rank": 68,
-      "name": "Sybelles.ski",
-      "developer": "Lumiplan",
-      "icon": "https://play-lh.googleusercontent.com/XKaqdOgvDnWRJML1jIShvm3zb-LnpxXid_hceJP7X_oeUDubX8oSeraeSiONH9M_Quq4ocaDY6Xk2V0r4cOPXr0",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.LesSybelles"
-    },
-    {
-      "rank": 69,
+      "rank": 62,
       "name": "Sportigo",
       "developer": "SPORTIGO",
       "icon": "https://play-lh.googleusercontent.com/1vKkZD5utxcK_jVlcBYdSgS1IQTdMYY2lLbkbTrPWJKemHXBxhz7I7vdFALC2UnIwg7UQ2L5BSVgSN7Gzd8ZbA",
@@ -1529,25 +1466,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.sportigoaccess"
     },
     {
-      "rank": 70,
-      "name": "Dartsmind",
-      "developer": "Zaglab Limited",
-      "icon": "https://play-lh.googleusercontent.com/CLsXXJAHagv_FFOlNPobavTKqDzuIdgGWLKtXKLIAAKj-it2Pw_1WttulCvbLR8BxpVnhkKPMfTnrUFBlnHU",
-      "rating": 4.7,
+      "rank": 63,
+      "name": "Chassexam",
+      "developer": "Federation Nationale Des Chasseurs",
+      "icon": "https://play-lh.googleusercontent.com/MV3ISPYSDEijaiW8pPTorbPeAnVi6drRiyMICdWUfuGJSvTy1E771qFgkjyhM5kLz88mnXrc8lqcWoPuSQxtqw",
+      "rating": 4.2,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.zaglab.dartsmind"
+      "url": "https://play.google.com/store/apps/details?id=com.fnc.permischasse"
     },
     {
-      "rank": 71,
-      "name": "Live Scores: Soccer Match",
-      "developer": "CHIP SEARCH",
-      "icon": "https://play-lh.googleusercontent.com/vw6dwtjUQdmGrHL1Ak4Ryp-HmzpEAZz8dX0Qoz82KGxsclFr4rlMN53cAuu-0DVqwigkfb3T7d6SsdCYyb1R",
-      "rating": null,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.livescore.soccer.goals.results.tracker"
-    },
-    {
-      "rank": 72,
+      "rank": 64,
       "name": "N’PY",
       "developer": "N'PY",
       "icon": "https://play-lh.googleusercontent.com/ZfgIJHJPsMh7zMlyYe_31eUsKfx8LxJbRECe875jlV7eIhmxKGQnIxQjt8K7X1Ast8XKXV7klPZgA2HeMjeH9g",
@@ -1556,34 +1484,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.skitudeservices.NPY"
     },
     {
-      "rank": 73,
-      "name": "Spond",
-      "developer": "Spond AS",
-      "icon": "https://play-lh.googleusercontent.com/NAwfIkef3XB2Pv8GFtdKSY_qIc1f5kp8dLxEGZE8u78bkpg9AwobYdbAP2E--4s0863fbQHRFf0UJbuO4uQ6xw",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.spond.spond"
-    },
-    {
-      "rank": 74,
-      "name": "بث مباشر | Yanis TV",
-      "developer": "MISS COIFFURE",
-      "icon": "https://play-lh.googleusercontent.com/s3Yn31qrJKE4B3YXhuN9QS4zt6B02a14U_G55q0nb6kCF1siS5D9IvwBIjT0_yaNuv09mV5hVt6yfD7SHbM6",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yacine.cupmondo"
-    },
-    {
-      "rank": 75,
-      "name": "Ski Tracker",
-      "developer": "Sport & Travel",
-      "icon": "https://play-lh.googleusercontent.com/F7sAxLH6RXkLiKGg514uMshasAi8Sx3LrGjQ5Cm9VM9MkbrPZZbz2FX0aHfBCEJV97KEC2Ah_YphO0xUlUtwLA",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.exatools.skitracker"
-    },
-    {
-      "rank": 76,
+      "rank": 65,
       "name": "HeitzFit 4",
       "developer": "Heitz System",
       "icon": "https://play-lh.googleusercontent.com/8Kx9XblY00o8VKB2UbUc8gl-pRU_vN3UvibvkbmHt267JQxLhQtatnudcz6yNSmcFqkIFBG3uN9EdxXgK2XWSA",
@@ -1592,25 +1493,79 @@
       "url": "https://play.google.com/store/apps/details?id=com.heitz.heitzfit4"
     },
     {
-      "rank": 77,
-      "name": "Serre Chevalier",
-      "developer": "Serre Chevalier",
-      "icon": "https://play-lh.googleusercontent.com/XMkQ-vBQx_-BasaPYJXM23EwbdOkxppBf_KGRjiPk5h6o-bD2IijvipDvCnU_ZFzUOw7qsyGQu7_kMr0hFjU",
+      "rank": 66,
+      "name": "Alpe d'Huez",
+      "developer": "SATA Group",
+      "icon": "https://play-lh.googleusercontent.com/79YnjodupmlPR6HAYcOlM4NTKMSMtz3-WLebGDVYB3dlM__MdqIKDRdXLxQU1-P4vOJti9hreEBciqXaG3Fc85E",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.alpedhuez"
+    },
+    {
+      "rank": 67,
+      "name": "Les 2 Alpes",
+      "developer": "Lumiplan Montagne",
+      "icon": "https://play-lh.googleusercontent.com/0_mNPt6oBTQuZnnr5rzE2_QaB_Lvt6V3D9oqPloP6mN88aKPljePdCJa10zy-1VHg0IU56wsQSXyoNLrYUTpLA",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.LesDeuxAlpes"
+    },
+    {
+      "rank": 68,
+      "name": "Grity - Sport & fitness",
+      "developer": "G&G SAS",
+      "icon": "https://play-lh.googleusercontent.com/YS8btJAzAwacPxxL_e2u4u6E658ZYjXT4Ri2qL0aifybGUmaGiIOdN7oQboKuCvWU2Y9PoeL-F4MW4HHsIpO5g",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=app.mfcapp.com"
+    },
+    {
+      "rank": 69,
+      "name": "Ski Tracker",
+      "developer": "Sport & Travel",
+      "icon": "https://play-lh.googleusercontent.com/F7sAxLH6RXkLiKGg514uMshasAi8Sx3LrGjQ5Cm9VM9MkbrPZZbz2FX0aHfBCEJV97KEC2Ah_YphO0xUlUtwLA",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.exatools.skitracker"
+    },
+    {
+      "rank": 70,
+      "name": "Stade Français Paris",
+      "developer": "Stade Français Paris",
+      "icon": "https://play-lh.googleusercontent.com/8CC3zXDDyUwOKVDSsQ3KQWF4CAtSsr25VJbTymSEC4sEBLY-B2fnO2TIi9Uw3WZiKJKjVFsWaVpixXysrHUSpoc",
+      "rating": 3.2,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bfansports.stadefrancais.prod"
+    },
+    {
+      "rank": 71,
+      "name": "Dartsmind",
+      "developer": "Zaglab Limited",
+      "icon": "https://play-lh.googleusercontent.com/CLsXXJAHagv_FFOlNPobavTKqDzuIdgGWLKtXKLIAAKj-it2Pw_1WttulCvbLR8BxpVnhkKPMfTnrUFBlnHU",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.SerreChevalier"
+      "url": "https://play.google.com/store/apps/details?id=com.zaglab.dartsmind"
     },
     {
-      "rank": 78,
-      "name": "PSG Official",
-      "developer": "Paris Saint-Germain",
-      "icon": "https://play-lh.googleusercontent.com/EIgJtx0P4GCMgVargntK7odGE7MyRx15qQSw0Hrf0Blrkxu2ICATih6edJQSior5X3Bjsfa3xKri7dWPlsyfV_0",
-      "rating": 4.5,
+      "rank": 72,
+      "name": "Spond",
+      "developer": "Spond AS",
+      "icon": "https://play-lh.googleusercontent.com/NAwfIkef3XB2Pv8GFtdKSY_qIc1f5kp8dLxEGZE8u78bkpg9AwobYdbAP2E--4s0863fbQHRFf0UJbuO4uQ6xw",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=fr.airweb.psg"
+      "url": "https://play.google.com/store/apps/details?id=com.spond.spond"
     },
     {
-      "rank": 79,
+      "rank": 73,
+      "name": "Sybelles.ski",
+      "developer": "Lumiplan",
+      "icon": "https://play-lh.googleusercontent.com/XKaqdOgvDnWRJML1jIShvm3zb-LnpxXid_hceJP7X_oeUDubX8oSeraeSiONH9M_Quq4ocaDY6Xk2V0r4cOPXr0",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.LesSybelles"
+    },
+    {
+      "rank": 74,
       "name": "TROT | All-in-one horse app",
       "developer": "Just Tech It",
       "icon": "https://play-lh.googleusercontent.com/eNGJEHeIak1_weBXIsDCYl_PMH3KRGruE-Vuz23k-bhtFER0w13lhpIlQQ64zPswgyMp1tkfh4j7due5-dCBgg",
@@ -1619,13 +1574,58 @@
       "url": "https://play.google.com/store/apps/details?id=mobile.apptrot.co"
     },
     {
-      "rank": 80,
-      "name": "FFHandball",
-      "developer": "FFHandball",
-      "icon": "https://play-lh.googleusercontent.com/16xykTx0FAdOMxpmAA4lzPbP2Qpf9BqDMsqxWobJSVdwdR5x_PvwZZh7UVkC2-ejkSAxJD0V3xPpVUXlATq9",
-      "rating": 4.8,
+      "rank": 75,
+      "name": "PSG Official",
+      "developer": "Paris Saint-Germain",
+      "icon": "https://play-lh.googleusercontent.com/EIgJtx0P4GCMgVargntK7odGE7MyRx15qQSw0Hrf0Blrkxu2ICATih6edJQSior5X3Bjsfa3xKri7dWPlsyfV_0",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=net.ffhandball.mobileapp"
+      "url": "https://play.google.com/store/apps/details?id=fr.airweb.psg"
+    },
+    {
+      "rank": 76,
+      "name": "RMC Sport – Live TV, Replay",
+      "developer": "SFR",
+      "icon": "https://play-lh.googleusercontent.com/z7JZVOtoqSDQgOGRiGaKViSYloUigm1CzPQ8VIlcCNtyEt5f3uFtSDauxyEV75WuhhQssgr3ccAInAqKKJAk",
+      "rating": 3.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.sfr.android.sfrsport"
+    },
+    {
+      "rank": 77,
+      "name": "Live Scores: Soccer Match",
+      "developer": "CHIP SEARCH",
+      "icon": "https://play-lh.googleusercontent.com/vw6dwtjUQdmGrHL1Ak4Ryp-HmzpEAZz8dX0Qoz82KGxsclFr4rlMN53cAuu-0DVqwigkfb3T7d6SsdCYyb1R",
+      "rating": null,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.livescore.soccer.goals.results.tracker"
+    },
+    {
+      "rank": 78,
+      "name": "Live Football Match Event",
+      "developer": "Style Of Me - VTN Global",
+      "icon": "https://play-lh.googleusercontent.com/6dDxHCITQFBFOhaHEu7SjxGak9oaY6FrnEklNG2WntGsDYS704TC79wP1oqggCFu7mdPVLiX--NKYveXgQf90Q",
+      "rating": null,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.soccer.scores.fixtures.standings.live"
+    },
+    {
+      "rank": 79,
+      "name": "LiveMatch: Football Live Score",
+      "developer": "HoangSi",
+      "icon": "https://play-lh.googleusercontent.com/tjkG156ZKEB5f9S1M82KZqNlqo27vvN5MMYVFWK4kq6Tg2ORp8L6RDYu4erFb11O_PmGA81YHgxq8Kl5ngbVRpg",
+      "rating": null,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.limatch.football.livescore.soccer"
+    },
+    {
+      "rank": 80,
+      "name": "bergfex: Hiking & Tracking",
+      "developer": "bergfex GmbH",
+      "icon": "https://play-lh.googleusercontent.com/68M3UL1rJCPD5CxSqydoHwB9SXKWxsJa3tc6uy0U_xWwiiyjrHssmL8jj9DHZ4tjVv_9jv_oWYPyS7JJ8LvCaHA",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bergfex.tour"
     },
     {
       "rank": 81,
@@ -1638,15 +1638,6 @@
     },
     {
       "rank": 82,
-      "name": "LiveMatch: Football Live Score",
-      "developer": "HoangSi",
-      "icon": "https://play-lh.googleusercontent.com/tjkG156ZKEB5f9S1M82KZqNlqo27vvN5MMYVFWK4kq6Tg2ORp8L6RDYu4erFb11O_PmGA81YHgxq8Kl5ngbVRpg",
-      "rating": null,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.limatch.football.livescore.soccer"
-    },
-    {
-      "rank": 83,
       "name": "TURF FR : Pronostic PMU Quinté",
       "developer": "TURF FR",
       "icon": "https://play-lh.googleusercontent.com/heiZ8oeSlf85m2pEj-4bqCFccZ_GxFKR4xigWQ_FV3OU_avoYTZzKGGdZv0ucwc7z-ywWjMqdQyB0PoXmnayRA",
@@ -1655,67 +1646,76 @@
       "url": "https://play.google.com/store/apps/details?id=com.turf_fr.www"
     },
     {
-      "rank": 84,
-      "name": "Football Live Score: Soccer",
-      "developer": "Galixo L.L.C-FZ",
-      "icon": "https://play-lh.googleusercontent.com/Q72YBsotMm1HeZkTWRHNHJa7t1G5kK7BLM32jPs_phA5fKdB-9S4tyoUpmHNIpwBkIrMRBKBGA6LneV6p0vREQ",
-      "rating": 4.2,
+      "rank": 83,
+      "name": "Serre Chevalier",
+      "developer": "Serre Chevalier",
+      "icon": "https://play-lh.googleusercontent.com/XMkQ-vBQx_-BasaPYJXM23EwbdOkxppBf_KGRjiPk5h6o-bD2IijvipDvCnU_ZFzUOw7qsyGQu7_kMr0hFjU",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.football.livescores.liveupdates"
+      "url": "https://play.google.com/store/apps/details?id=com.lumiplan.montagne.SerreChevalier"
+    },
+    {
+      "rank": 84,
+      "name": "BOMAYE : MMA & Boxe",
+      "developer": "Bomaye App",
+      "icon": "https://play-lh.googleusercontent.com/P9TrB2dpDIp4dDy70XMpCJcomsQt58M7bdVXht9SuRZtlOkhNyOD2RaRW6PhOnNVYglv4bVeqTWuCbBdWwPhpuk",
+      "rating": null,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bomaye.app"
     },
     {
       "rank": 85,
-      "name": "UEFA Champions League Official",
-      "developer": "UEFA",
-      "icon": "https://play-lh.googleusercontent.com/JZ5ZhN0QCs0uy18sbgquCWAAIzhvWHYAwZLbkdLqJ8FpqYW8q6bSDweRYpt79TF7RfHfcJhamWPIudf0lIz95Ek",
-      "rating": 4.7,
+      "name": "GOWOD – Mobility & Stretching",
+      "developer": "GOWOD",
+      "icon": "https://play-lh.googleusercontent.com/r32Vz-0D_KgVbCdeVST8z1rmu2dxMMJMrXen34eeGFnNRPX8pDxRsfLuJLjjUd8xViUjYrLGSjIIvD1nSht1",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.uefa.ucl"
+      "url": "https://play.google.com/store/apps/details?id=eu.gowod"
     },
     {
       "rank": 86,
-      "name": "Football Live Scores & News",
-      "developer": "Messier31",
-      "icon": "https://play-lh.googleusercontent.com/IxFcJogeU8x3VaahhBdTvDOiaelGheW1Jnt6265SYL1gIrh2xGhd23ogI2xEKnPWEOLjPOmKjsLeNtwpcdiNAQ",
-      "rating": 4.3,
+      "name": "بث مباشر | Yanis TV",
+      "developer": "MISS COIFFURE",
+      "icon": "https://play-lh.googleusercontent.com/s3Yn31qrJKE4B3YXhuN9QS4zt6B02a14U_G55q0nb6kCF1siS5D9IvwBIjT0_yaNuv09mV5hVt6yfD7SHbM6",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.soccer.football.livescores.news"
+      "url": "https://play.google.com/store/apps/details?id=com.yacine.cupmondo"
     },
     {
       "rank": 87,
-      "name": "All Football: Live Soccer News",
-      "developer": "All Football Inc.",
-      "icon": "https://play-lh.googleusercontent.com/9PdfDj-oJpgES2CGaG4qfDr1vl_B45Dy3Vulh4q_0NW9Ii6Tj16zaJkdzUq8rWAJKj8ofUcKZQQKJ3pc-pkcR4g",
-      "rating": 4.2,
+      "name": "FOOTSIDER",
+      "developer": "Footsider Dev",
+      "icon": "https://play-lh.googleusercontent.com/UwQXVfnG_G7KYDeTh5hOyhYyCjV16KYOq8bcd5nAguA8lT_ku2x0RIced1dXFfvdqVX5hwCFL3VusXCdzrA2_w",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.allfootball.news"
+      "url": "https://play.google.com/store/apps/details?id=com.footsider.footsider"
     },
     {
       "rank": 88,
-      "name": "HYROX Races Season 26/27",
-      "developer": "mika:timing GmbH",
-      "icon": "https://play-lh.googleusercontent.com/1qZBybGt1mt-DFMg--92bRgNQEovD74rPV5ierirNX_3LCf882E1lv2_w7ZSZdNrXV6UqzRhYi-hMCsVrPdS",
-      "rating": null,
+      "name": "FFHandball",
+      "developer": "FFHandball",
+      "icon": "https://play-lh.googleusercontent.com/16xykTx0FAdOMxpmAA4lzPbP2Qpf9BqDMsqxWobJSVdwdR5x_PvwZZh7UVkC2-ejkSAxJD0V3xPpVUXlATq9",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=de.mikatiming.hyrox"
+      "url": "https://play.google.com/store/apps/details?id=net.ffhandball.mobileapp"
     },
     {
       "rank": 89,
-      "name": "Val Cenis",
-      "developer": "Domaine skiable de Val Cenis",
-      "icon": "https://play-lh.googleusercontent.com/CyljnGaxzUoatV4NWviudEu4Hk8qsxQtK25aXRYfpzmtTA8LaCWi7TqglsOMxYZnCAYH4uG3y8_kDMaRDeRT",
-      "rating": 4.6,
+      "name": "Groupama Stadium",
+      "developer": "Olympique Lyonnais",
+      "icon": "https://play-lh.googleusercontent.com/7YvtHEoQFQS6p02-UxmZ8MlFVQS0eE3j_zT0R1Ekvjh_bD0sN0CZsqa86VQIfWAVrCpi0QFCeMRpifxNoIRX",
+      "rating": 4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.skitude.ValCenis"
+      "url": "https://play.google.com/store/apps/details?id=com.olympiquelyonnais.android.parcol"
     },
     {
       "rank": 90,
-      "name": "Live Football Match Event",
-      "developer": "Style Of Me - VTN Global",
-      "icon": "https://play-lh.googleusercontent.com/6dDxHCITQFBFOhaHEu7SjxGak9oaY6FrnEklNG2WntGsDYS704TC79wP1oqggCFu7mdPVLiX--NKYveXgQf90Q",
-      "rating": null,
+      "name": "FC27 Card Creator",
+      "developer": "Silver FANG",
+      "icon": "https://play-lh.googleusercontent.com/LUMBcg9jaUnEKzrV4XJeGMYzk6xnageUzk1reZ07-t6RXSw0kYIv3V4wKPP0AJwGogfgDzhEXQoIGDyCNZjN8A",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.soccer.scores.fixtures.standings.live"
+      "url": "https://play.google.com/store/apps/details?id=com.wagon.fccardcreator"
     },
     {
       "rank": 91,
@@ -1728,60 +1728,15 @@
     },
     {
       "rank": 92,
-      "name": "GOWOD – Mobility & Stretching",
-      "developer": "GOWOD",
-      "icon": "https://play-lh.googleusercontent.com/r32Vz-0D_KgVbCdeVST8z1rmu2dxMMJMrXen34eeGFnNRPX8pDxRsfLuJLjjUd8xViUjYrLGSjIIvD1nSht1",
-      "rating": 4.6,
+      "name": "UEFA Champions League Official",
+      "developer": "UEFA",
+      "icon": "https://play-lh.googleusercontent.com/JZ5ZhN0QCs0uy18sbgquCWAAIzhvWHYAwZLbkdLqJ8FpqYW8q6bSDweRYpt79TF7RfHfcJhamWPIudf0lIz95Ek",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=eu.gowod"
+      "url": "https://play.google.com/store/apps/details?id=com.uefa.ucl"
     },
     {
       "rank": 93,
-      "name": "Real Wrestling Rumble Fight",
-      "developer": "Fighting Gamerz",
-      "icon": "https://play-lh.googleusercontent.com/jiiFEzoLjjlmKJQrlJibsuufuiLaiQBn2HNnnF4-_RwihgjAB8zOuYNV_Zs432uDCMKPpoyYNIEHMEqjkxoWZg",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.miniclubstudio.mayhem.undefeated.WR3Dfree.wrestlingrevolution.wwewrestling.wrestlinggames"
-    },
-    {
-      "rank": 94,
-      "name": "Chamrousse",
-      "developer": "Office de Tourisme de Chamrousse",
-      "icon": "https://play-lh.googleusercontent.com/WtZx23VHPIhXtHScZVnyGBqomzgzXLM5w_TzoFze_NSM0Q8GZXncWyGmhBtw4rkgbbvVn5AbfIQCakM4gJtGjQ",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.skitude.Chamrousse"
-    },
-    {
-      "rank": 95,
-      "name": "Yalla Shoot - Live Scores",
-      "developer": "Yalla Group",
-      "icon": "https://play-lh.googleusercontent.com/BcFRs5ElwI45kqcA-dpisvSkRRiTFI1JbHkd1myQ9AKazlBNOeHQF9BBPEj3QSfUNj3ZjP3DrqAbHNTJZ885Gw",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yallagroup.yallashoot"
-    },
-    {
-      "rank": 96,
-      "name": "FOOTSIDER",
-      "developer": "Footsider Dev",
-      "icon": "https://play-lh.googleusercontent.com/UwQXVfnG_G7KYDeTh5hOyhYyCjV16KYOq8bcd5nAguA8lT_ku2x0RIced1dXFfvdqVX5hwCFL3VusXCdzrA2_w",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.footsider.footsider"
-    },
-    {
-      "rank": 97,
-      "name": "Shaply",
-      "developer": "Shaply_app",
-      "icon": "https://play-lh.googleusercontent.com/-4wb8ky0e6MBcdZZ5BoqeFQ_jTjBlmRTrDfvCk_5S83O6FmbBLY4fW59mibkcO9umkzXOPeQYuu824apJ9fl",
-      "rating": 3.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.nonoia.shaply"
-    },
-    {
-      "rank": 98,
       "name": "Fishing Points - Fishing App",
       "developer": "Fishing Points d.o.o.",
       "icon": "https://play-lh.googleusercontent.com/pF_Dtku6wCQdQpV0jpPdxnHuxqW4ks31qZfIQm6B2QYit7nEfsTbvP4_9-d-owcP7nAYlxnTyHPRDbu_H-tM5A",
@@ -1790,22 +1745,67 @@
       "url": "https://play.google.com/store/apps/details?id=com.gregacucnik.fishingpoints"
     },
     {
+      "rank": 94,
+      "name": "Darts Counter: X01 Scoreboard",
+      "developer": "FLAME Apps",
+      "icon": "https://play-lh.googleusercontent.com/oxvTLgQW2U8vTjnYDRIaeBfcOXQU8NRy6ILxYo2zg_GZ74XX6tIsmv7Spk6OP5S1lw3OyliOVr7MFkGSC4-7SAs",
+      "rating": 3.9,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=de.flame.dartcounter"
+    },
+    {
+      "rank": 95,
+      "name": "Autodarts: Darts Scorer",
+      "developer": "Autodarts GmbH",
+      "icon": "https://play-lh.googleusercontent.com/FXMsEiDEx0iVbo6hYAzyv1sh9-YlIaWwueao_MA6mcmuAHaSdWqfjKVfa6kYmqpA8ijdjNR5ux2D1CTR5Rq0qA",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.autodarts.play"
+    },
+    {
+      "rank": 96,
+      "name": "Skill: Ski Tracker & Snowboard",
+      "developer": "Skill.ski",
+      "icon": "https://play-lh.googleusercontent.com/fcb7hlGC2WCUqvh677tnuiQzZXwTHLsIrjLoqcNoBS2pUDWDKC8Xc8yaZ-r6lbaIAKiBSfy4smVfWtox9W7Rlg",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=co.getfullstack.skill"
+    },
+    {
+      "rank": 97,
+      "name": "Football Live Score: Soccer",
+      "developer": "Galixo L.L.C-FZ",
+      "icon": "https://play-lh.googleusercontent.com/Q72YBsotMm1HeZkTWRHNHJa7t1G5kK7BLM32jPs_phA5fKdB-9S4tyoUpmHNIpwBkIrMRBKBGA6LneV6p0vREQ",
+      "rating": 4.2,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.football.livescores.liveupdates"
+    },
+    {
+      "rank": 98,
+      "name": "Spash",
+      "developer": "Spash",
+      "icon": "https://play-lh.googleusercontent.com/LXTzD3sqD4K9iFd4ILBSacgTvyE_jJgzXT3nYboKjgzqeXqjG5vJ_g-EUQv9zlk8Px98js3clEGVgV5fZI8t_9g",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.spash.app"
+    },
+    {
       "rank": 99,
       "name": "Pista",
       "developer": "Pista Padel",
       "icon": "https://play-lh.googleusercontent.com/flN2TX3HewKDHK4uxlzS1wuZIjpCxjX94LL2ankcaDoZKnnxrQRDc9Z4ICgokRZkdD_ZDxSa7_maWbn8VBO7TA",
-      "rating": 4.7,
+      "rating": 4.6,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.pistapadel.app"
     },
     {
       "rank": 100,
-      "name": "ROUVY: Indoor Cycling Training",
-      "developer": "VirtualTraining s.r.o.",
-      "icon": "https://play-lh.googleusercontent.com/J0KJcIM1Y5f0sJes4vo2Ry7TG4zYNCI4j0_yBEFtgvWrkM7s5uJdWztB_e-EU73EBIAQTjaLZLUUaHltL49KdD8",
-      "rating": 3.8,
+      "name": "Chamrousse",
+      "developer": "Office de Tourisme de Chamrousse",
+      "icon": "https://play-lh.googleusercontent.com/WtZx23VHPIhXtHScZVnyGBqomzgzXLM5w_TzoFze_NSM0Q8GZXncWyGmhBtw4rkgbbvVn5AbfIQCakM4gJtGjQ",
+      "rating": 4.4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=eu.virtualtraining.rouvy.android"
+      "url": "https://play.google.com/store/apps/details?id=com.skitude.Chamrousse"
     }
   ]
 }
