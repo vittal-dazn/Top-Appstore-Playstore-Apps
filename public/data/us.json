@@ -3,7 +3,7 @@
   "name": "United States",
   "flag": "🇺🇸",
   "category": "Sports",
-  "generatedAt": "2026-12-29T14:42:48.320Z",
+  "generatedAt": "2026-12-30T13:50:25.295Z",
   "ios": [
     {
       "rank": 1,
@@ -25,15 +25,6 @@
     },
     {
       "rank": 3,
-      "name": "FanDuel Sportsbook & Casino",
-      "developer": "FanDuel, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/dc/db/a1dcdbe8-9ab7-ac72-7bf7-0452801dac73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/fanduel-sportsbook-casino/id1413721906?uo=2"
-    },
-    {
-      "rank": 4,
       "name": "My Epic: Skiing & Snowboarding",
       "developer": "The Vail Corporation",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a1/52/a9/a152a90b-06c5-1ac3-dde5-44dec920a9af/AppIcon-0-0-1x_U007emarketing-0-11-0-sRGB-85-220.png/100x100bb.png",
@@ -42,16 +33,16 @@
       "url": "https://apps.apple.com/us/app/my-epic-skiing-snowboarding/id395375487?uo=2"
     },
     {
-      "rank": 5,
-      "name": "ESPN: Live Sports & Scores",
-      "developer": "Disney",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3e/9d/6e3e9d19-6638-36ce-68da-7ad504179891/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
+      "rank": 4,
+      "name": "FanDuel Sportsbook & Casino",
+      "developer": "FanDuel, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/dc/db/a1dcdbe8-9ab7-ac72-7bf7-0452801dac73/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/espn-live-sports-scores/id317469184?uo=2"
+      "url": "https://apps.apple.com/us/app/fanduel-sportsbook-casino/id1413721906?uo=2"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Betr - Sports & Gaming",
       "developer": "Betr Holdings, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/e0/d0/99e0d007-3be5-2e61-e826-97d7cc07e522/AppIcon-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
@@ -60,13 +51,22 @@
       "url": "https://apps.apple.com/us/app/betr-sports-gaming/id1635215598?uo=2"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "NBA 2K HQ",
       "developer": "2K",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c0/66/cf/c066cf19-f275-de91-a2b0-dceb6ab87eee/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 2.8,
       "price": "Free",
       "url": "https://apps.apple.com/us/app/nba-2k-hq/id6745190566?uo=2"
+    },
+    {
+      "rank": 7,
+      "name": "NBA: Live Games & Scores",
+      "developer": "NBA MEDIA VENTURES, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/fc/95/c0fc955a-7b8f-b4e8-02ec-97ee8a4b0b32/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/nba-live-games-scores/id484672289?uo=2"
     },
     {
       "rank": 8,
@@ -88,12 +88,12 @@
     },
     {
       "rank": 10,
-      "name": "NFL",
-      "developer": "NFL Enterprises LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/28/95/212895b6-4a2f-6c91-7490-b4bb181ac97a/AppIcon-release-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.5,
+      "name": "ESPN: Live Sports & Scores",
+      "developer": "Disney",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6e/3e/9d/6e3e9d19-6638-36ce-68da-7ad504179891/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/nfl/id389781154?uo=2"
+      "url": "https://apps.apple.com/us/app/espn-live-sports-scores/id317469184?uo=2"
     },
     {
       "rank": 11,
@@ -106,30 +106,30 @@
     },
     {
       "rank": 12,
+      "name": "Real - Sports",
+      "developer": "Real Vault, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/6c/10/686c10af-1ee9-31c0-11ce-ed94bd749ad9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/real-sports/id1514546162?uo=2"
+    },
+    {
+      "rank": 13,
+      "name": "Slopes: Ski & Snowboard",
+      "developer": "Breakpoint Studio LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/c9/7f/fec97f4c-f54f-62aa-cfcc-63ef1840c837/AppIcon-release-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/slopes-ski-snowboard/id643351983?uo=2"
+    },
+    {
+      "rank": 14,
       "name": "Novig: Prediction Market",
       "developer": "Novig, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/60/03/bd/6003bd89-8373-3ab2-0888-3b7fb882acc8/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "rating": 4.6,
       "price": "Free",
       "url": "https://apps.apple.com/us/app/novig-prediction-market/id6443958997?uo=2"
-    },
-    {
-      "rank": 13,
-      "name": "CollX: Sports Card Scanner",
-      "developer": "CollX LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/4d/15/344d1516-c4de-0fbc-4718-959c6b7ee5e6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444?uo=2"
-    },
-    {
-      "rank": 14,
-      "name": "Slopes: Ski & Snowboard",
-      "developer": "Breakpoint Studio LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/43/cc/e843ccff-d9ca-e877-6b24-dad18cec5191/AppIcon-release-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-GLES2_U002c0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/slopes-ski-snowboard/id643351983?uo=2"
     },
     {
       "rank": 15,
@@ -142,69 +142,6 @@
     },
     {
       "rank": 16,
-      "name": "Real - Sports",
-      "developer": "Real Vault, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/68/6c/10/686c10af-1ee9-31c0-11ce-ed94bd749ad9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/real-sports/id1514546162?uo=2"
-    },
-    {
-      "rank": 17,
-      "name": "NBA: Live Games & Scores",
-      "developer": "NBA MEDIA VENTURES, LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c0/fc/95/c0fc955a-7b8f-b4e8-02ec-97ee8a4b0b32/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/nba-live-games-scores/id484672289?uo=2"
-    },
-    {
-      "rank": 18,
-      "name": "Courtside - Social Sportsbook",
-      "developer": "Courtside Games Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/52/d7/3f52d709-2283-f1ed-04b7-30e012e55ec9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/courtside-social-sportsbook/id6759112783?uo=2"
-    },
-    {
-      "rank": 19,
-      "name": "Hard Rock Bet Sportsbook",
-      "developer": "Seminole Hard Rock Digital, LLC.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/59/66/b55966a0-bdf3-1627-b24f-3443ae22c1f3/SportsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/hard-rock-bet-sportsbook/id1572525917?uo=2"
-    },
-    {
-      "rank": 20,
-      "name": "Ikon Pass",
-      "developer": "Alterra Mountain Company",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/30/54/d53054f2-43f6-019c-ad4e-58dcd2782d3d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/ikon-pass/id1482191120?uo=2"
-    },
-    {
-      "rank": 21,
-      "name": "HryFine",
-      "developer": "Shenzhen United Power Technology Co., Ltd.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ec/6c/63ec6ccc-40de-e53b-4f92-ca43ffcf8a22/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 2.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/hryfine/id1447215452?uo=2"
-    },
-    {
-      "rank": 22,
-      "name": "Sports Card Scanner - StarSnap",
-      "developer": "Next Vision Limited",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/a2/91/b2a29155-46c8-d3af-9747-9d824af5c03d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/sports-card-scanner-starsnap/id6752947519?uo=2"
-    },
-    {
-      "rank": 23,
       "name": "Hudl",
       "developer": "Hudl, Inc. (US)",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/39/fb/d439fb1d-4365-3724-4723-3b03f7ed57fb/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -213,16 +150,25 @@
       "url": "https://apps.apple.com/us/app/hudl/id412223222?uo=2"
     },
     {
-      "rank": 24,
-      "name": "Onyx - Sports Picks & Props",
-      "developer": "Onyx Games LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/45/05/c1450591-0c82-9c53-3e57-3ad0180202bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 17,
+      "name": "NFL",
+      "developer": "NFL Enterprises LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/21/28/95/212895b6-4a2f-6c91-7490-b4bb181ac97a/AppIcon-release-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/onyx-sports-picks-props/id6754047293?uo=2"
+      "url": "https://apps.apple.com/us/app/nfl/id389781154?uo=2"
     },
     {
-      "rank": 25,
+      "rank": 18,
+      "name": "CollX: Sports Card Scanner",
+      "developer": "CollX LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/34/4d/15/344d1516-c4de-0fbc-4718-959c6b7ee5e6/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/collx-sports-card-scanner/id1581164444?uo=2"
+    },
+    {
+      "rank": 19,
       "name": "DAZN: Stream Live Sports",
       "developer": "DAZN Limited",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/69/44/436944ba-2947-31e5-b718-8bcb702a3565/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/100x100bb.png",
@@ -231,25 +177,43 @@
       "url": "https://apps.apple.com/us/app/dazn-stream-live-sports/id1129523589?uo=2"
     },
     {
-      "rank": 26,
-      "name": "TeamSnap ONE",
-      "developer": "TeamSnap, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/98/b8/6598b8c8-30d6-880e-2aec-df5776e99995/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rank": 20,
+      "name": "Sports Card Scanner - StarSnap",
+      "developer": "Next Vision Limited",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/24/fc/d5/24fcd55b-6cfc-e349-e0c7-888019019503/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/sports-card-scanner-starsnap/id6752947519?uo=2"
+    },
+    {
+      "rank": 21,
+      "name": "Courtside - Social Sportsbook",
+      "developer": "Courtside Games Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/52/d7/3f52d709-2283-f1ed-04b7-30e012e55ec9/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "rating": 4.9,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/teamsnap-one/id6670517733?uo=2"
+      "url": "https://apps.apple.com/us/app/courtside-social-sportsbook/id6759112783?uo=2"
     },
     {
-      "rank": 27,
-      "name": "BetMGM - Sportsbook & Casino",
-      "developer": "BetMGM",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/f3/13/05f31340-0394-ca88-1919-080d5ac26c9c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 22,
+      "name": "Ikon Pass",
+      "developer": "Alterra Mountain Company",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d5/30/54/d53054f2-43f6-019c-ad4e-58dcd2782d3d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/betmgm-sportsbook-casino/id1430875409?uo=2"
+      "url": "https://apps.apple.com/us/app/ikon-pass/id1482191120?uo=2"
     },
     {
-      "rank": 28,
+      "rank": 23,
+      "name": "Hard Rock Bet Sportsbook",
+      "developer": "Seminole Hard Rock Digital, LLC.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/59/66/b55966a0-bdf3-1627-b24f-3443ae22c1f3/SportsAppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/hard-rock-bet-sportsbook/id1572525917?uo=2"
+    },
+    {
+      "rank": 24,
       "name": "FloSports: Watch Live Sports",
       "developer": "FloSports Inc",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/9c/2c/ba9c2cf0-cc2d-77f3-5863-116eb3c61289/app_icon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
@@ -258,43 +222,43 @@
       "url": "https://apps.apple.com/us/app/flosports-watch-live-sports/id1149210891?uo=2"
     },
     {
-      "rank": 29,
-      "name": "Detroit Lions Mobile",
-      "developer": "Detroit Lions",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/4e/55/bf4e55d3-42ee-f10b-a996-714002333277/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 25,
+      "name": "HryFine",
+      "developer": "Shenzhen United Power Technology Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/63/ec/6c/63ec6ccc-40de-e53b-4f92-ca43ffcf8a22/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 2.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/hryfine/id1447215452?uo=2"
+    },
+    {
+      "rank": 26,
+      "name": "B1G+: Watch College Sports",
+      "developer": "Big Ten Network",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/91/5f/84/915f84ce-4ffa-387d-12df-982a67b15597/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/b1g-watch-college-sports/id474679690?uo=2"
+    },
+    {
+      "rank": 27,
+      "name": "Onyx - Sports Picks & Props",
+      "developer": "Onyx Games LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/45/05/c1450591-0c82-9c53-3e57-3ad0180202bb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/detroit-lions-mobile/id560557323?uo=2"
+      "url": "https://apps.apple.com/us/app/onyx-sports-picks-props/id6754047293?uo=2"
     },
     {
-      "rank": 30,
-      "name": "Chalkboard: Sports & Games",
-      "developer": "Taild Sports Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/39/cd/b239cd91-8fc2-f0cd-702d-c1aed121a491/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/chalkboard-sports-games/id1489084813?uo=2"
-    },
-    {
-      "rank": 31,
-      "name": "ESPN Fantasy Sports & More",
-      "developer": "Disney",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/8e/7a/548e7af0-b114-b24c-6ee4-9e10a8f0a99d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/espn-fantasy-sports-more/id555376968?uo=2"
-    },
-    {
-      "rank": 32,
+      "rank": 28,
       "name": "Fantasy Hall of Fame",
       "developer": "Fantasy Hall of Fame",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d4/50/29/d4502932-b9d7-9b39-f238-20491b793e79/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/57/b0/9e/57b09e40-2a3f-9613-6424-6c768a699205/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
       "url": "https://apps.apple.com/us/app/fantasy-hall-of-fame/id6817881720?uo=2"
     },
     {
-      "rank": 33,
+      "rank": 29,
       "name": "Linemate: Find Your Next Bet",
       "developer": "Linemate Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6f/02/07/6f02077e-2fe4-74fa-a133-0369bb0ec317/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
@@ -303,70 +267,61 @@
       "url": "https://apps.apple.com/us/app/linemate-find-your-next-bet/id1635246793?uo=2"
     },
     {
-      "rank": 34,
-      "name": "Sleeper - Fantasy Sports",
-      "developer": "Blitz Studios",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/47/69/e74769a4-522b-62de-f677-114c844f9384/AppIcon-Christmas-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rank": 30,
+      "name": "BetMGM - Sportsbook & Casino",
+      "developer": "BetMGM",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/05/f3/13/05f31340-0394-ca88-1919-080d5ac26c9c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/betmgm-sportsbook-casino/id1430875409?uo=2"
+    },
+    {
+      "rank": 31,
+      "name": "TeamSnap ONE",
+      "developer": "TeamSnap, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/65/98/b8/6598b8c8-30d6-880e-2aec-df5776e99995/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/teamsnap-one/id6670517733?uo=2"
+    },
+    {
+      "rank": 32,
+      "name": "Chalkboard: Sports & Games",
+      "developer": "Taild Sports Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b2/39/cd/b239cd91-8fc2-f0cd-702d-c1aed121a491/AppIcon-0-0-1x_U007emarketing-0-6-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/sleeper-fantasy-sports/id987367543?uo=2"
+      "url": "https://apps.apple.com/us/app/chalkboard-sports-games/id1489084813?uo=2"
+    },
+    {
+      "rank": 33,
+      "name": "NFHS Network",
+      "developer": "NFHS Network",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/12/cf/5012cf52-b2f5-503e-39ba-89028d68a201/nfhs-glass-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/nfhs-network/id1116186798?uo=2"
+    },
+    {
+      "rank": 34,
+      "name": "MaxPreps: High School Sports",
+      "developer": "MaxPreps Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/95/03/5495033f-b235-3e25-2454-71ed15c84931/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/maxpreps-high-school-sports/id980665604?uo=2"
     },
     {
       "rank": 35,
-      "name": "Caesars Sportsbook & Casino",
-      "developer": "Computerized Bookmaking Systems, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/16/44/3f1644a6-bd32-d7fb-1d49-5874b3fab736/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
+      "name": "1v1Me - Esports Staking",
+      "developer": "1v1Me, Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f6/7d/8b/f67d8b93-d8a4-472d-c2cb-a69f8882604e/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/caesars-sportsbook-casino/id1413099571?uo=2"
+      "url": "https://apps.apple.com/us/app/1v1me-esports-staking/id1522405338?uo=2"
     },
     {
       "rank": 36,
-      "name": "LA Clippers + Intuit Dome",
-      "developer": "LaClippers",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/f4/43/caf44321-5347-2b36-eb3b-0b03a141b6d2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/la-clippers-intuit-dome/id6476565235?uo=2"
-    },
-    {
-      "rank": 37,
-      "name": "ReBet: Social Sports & Casino",
-      "developer": "Rebet, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/72/a2/cc72a2b2-f720-c302-0b1b-f98a2052da54/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/rebet-social-sports-casino/id6468762763?uo=2"
-    },
-    {
-      "rank": 38,
-      "name": "Fishbrain - Fishing App",
-      "developer": "FishBrain",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/d2/f4/37d2f4e3-d28c-a833-82ab-638db4a22c58/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=2"
-    },
-    {
-      "rank": 39,
-      "name": "Peach Bowl, Inc.",
-      "developer": "Peach Bowl, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/0a/e5/6c0ae541-8516-25d5-c31f-4bf8ad8ec54c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 2.3,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/peach-bowl-inc/id1485772030?uo=2"
-    },
-    {
-      "rank": 40,
-      "name": "Garmin Golf",
-      "developer": "Garmin",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/34/5e/a5345ede-e5ee-8c91-8693-7249cf95c02c/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/garmin-golf/id1192480582?uo=2"
-    },
-    {
-      "rank": 41,
       "name": "Card Ladder",
       "developer": "Ladder Studios, Inc",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/f9/77/4bf9773c-d1b4-5ec9-bfc3-f5d97af19063/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
@@ -375,31 +330,76 @@
       "url": "https://apps.apple.com/us/app/card-ladder/id1541535971?uo=2"
     },
     {
-      "rank": 42,
-      "name": "1v1Me - Esports Staking",
-      "developer": "1v1Me, Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c1/a6/7e/c1a67e4c-b105-c97e-7c6d-56272dfe797b/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/100x100bb.png",
+      "rank": 37,
+      "name": "Sleeper - Fantasy Sports",
+      "developer": "Blitz Studios",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e7/47/69/e74769a4-522b-62de-f677-114c844f9384/AppIcon-Christmas-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/sleeper-fantasy-sports/id987367543?uo=2"
+    },
+    {
+      "rank": 38,
+      "name": "ReBet: Social Sports & Casino",
+      "developer": "Rebet, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/72/a2/cc72a2b2-f720-c302-0b1b-f98a2052da54/AppIcon-0-0-1x_U007ephone-0-1-85-220.jpeg/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/rebet-social-sports-casino/id6468762763?uo=2"
+    },
+    {
+      "rank": 39,
+      "name": "ESPN Fantasy Sports & More",
+      "developer": "Disney",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/8e/7a/548e7af0-b114-b24c-6ee4-9e10a8f0a99d/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/1v1me-esports-staking/id1522405338?uo=2"
+      "url": "https://apps.apple.com/us/app/espn-fantasy-sports-more/id555376968?uo=2"
     },
     {
-      "rank": 43,
-      "name": "Moultrie",
-      "developer": "PRADCO Outdoor Brands",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/dc/0a/27dc0a88-fdd4-9f12-f740-14585e03e81d/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/moultrie/id1099295160?uo=2"
-    },
-    {
-      "rank": 44,
+      "rank": 40,
       "name": "sportsYou",
       "developer": "sportsYou",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/db/e3/0fdbe380-4efa-c8df-1a78-e1bea0b6393c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
       "url": "https://apps.apple.com/us/app/sportsyou/id1186906455?uo=2"
+    },
+    {
+      "rank": 41,
+      "name": "Fishbrain - Fishing App",
+      "developer": "FishBrain",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3b/dd/69/3bdd69ed-cb47-2d7b-aaa4-0430529412d9/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/fishbrain-fishing-app/id477967747?uo=2"
+    },
+    {
+      "rank": 42,
+      "name": "TeamReach – Your Team App",
+      "developer": "TeamReach",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/73/c4/3373c47d-4317-9158-89f7-b2de6351523f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/teamreach-your-team-app/id1101253705?uo=2"
+    },
+    {
+      "rank": 43,
+      "name": "LUDEX Sports Card Scanner +TCG",
+      "developer": "Ludex, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/0a/ea/a20aea58-b79c-105a-727f-8550ba2fd8c1/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/ludex-sports-card-scanner-tcg/id1616691213?uo=2"
+    },
+    {
+      "rank": 44,
+      "name": "Trackman Golf",
+      "developer": "TrackMan A/S",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/4e/9d/724e9ddb-61e2-1ee1-bf5a-3e54ae6dc25c/app_icon-0-0-1x_U007epad-0-0-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/trackman-golf/id1245413916?uo=2"
     },
     {
       "rank": 45,
@@ -412,51 +412,6 @@
     },
     {
       "rank": 46,
-      "name": "NFHS Network",
-      "developer": "NFHS Network",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/12/cf/5012cf52-b2f5-503e-39ba-89028d68a201/nfhs-glass-0-0-1x_U007epad-0-1-P3-85-220.png/100x100bb.png",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/nfhs-network/id1116186798?uo=2"
-    },
-    {
-      "rank": 47,
-      "name": "LUDEX Sports Card Scanner +TCG",
-      "developer": "Ludex, LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a2/0a/ea/a20aea58-b79c-105a-727f-8550ba2fd8c1/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/ludex-sports-card-scanner-tcg/id1616691213?uo=2"
-    },
-    {
-      "rank": 48,
-      "name": "MaxPreps: High School Sports",
-      "developer": "MaxPreps Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/54/95/03/5495033f-b235-3e25-2454-71ed15c84931/AppIcon-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/maxpreps-high-school-sports/id980665604?uo=2"
-    },
-    {
-      "rank": 49,
-      "name": "BRAWLER- Future of Boxing",
-      "developer": "Brawler LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/0b/c9/b50bc981-97e3-b10a-145c-3815045714c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/brawler-future-of-boxing/id6760366949?uo=2"
-    },
-    {
-      "rank": 50,
-      "name": "TeamReach – Your Team App",
-      "developer": "TeamReach",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/73/c4/3373c47d-4317-9158-89f7-b2de6351523f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/teamreach-your-team-app/id1101253705?uo=2"
-    },
-    {
-      "rank": 51,
       "name": "Sports Card Scanner - Cardora",
       "developer": "Troodon",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ec/40/6e/ec406e6b-5c04-64b9-66fd-8b1531bb87c9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
@@ -465,34 +420,16 @@
       "url": "https://apps.apple.com/us/app/sports-card-scanner-cardora/id6762001564?uo=2"
     },
     {
-      "rank": 52,
-      "name": "Dallas Cowboys",
-      "developer": "Dallas Cowboys Football Club, Ltd.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c3/3c/92/c33c9220-9f44-387e-1a8e-30c9365815b3/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/dallas-cowboys/id548528027?uo=2"
-    },
-    {
-      "rank": 53,
-      "name": "Fanatics Collect",
-      "developer": "Fanatics Collectibles AD, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/86/ae/2a86ae23-9423-08f5-0191-d05b5fedde98/AppIcon-Production-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rank": 47,
+      "name": "Caesars Sportsbook & Casino",
+      "developer": "Computerized Bookmaking Systems, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/16/44/3f1644a6-bd32-d7fb-1d49-5874b3fab736/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-0-85-220.png/100x100bb.png",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/fanatics-collect/id1546059696?uo=2"
+      "url": "https://apps.apple.com/us/app/caesars-sportsbook-casino/id1413099571?uo=2"
     },
     {
-      "rank": 54,
-      "name": "Trackman Golf",
-      "developer": "TrackMan A/S",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/72/4e/9d/724e9ddb-61e2-1ee1-bf5a-3e54ae6dc25c/app_icon-0-0-1x_U007epad-0-0-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/trackman-golf/id1245413916?uo=2"
-    },
-    {
-      "rank": 55,
+      "rank": 48,
       "name": "GameChanger",
       "developer": "GameChanger Media, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8c/59/f2/8c59f2ce-6035-d9c6-22f6-642110aea138/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
@@ -501,61 +438,16 @@
       "url": "https://apps.apple.com/us/app/gamechanger/id1308415878?uo=2"
     },
     {
-      "rank": 56,
-      "name": "Pick6 DraftKings Sports Picks",
-      "developer": "DraftKings",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/a9/59/efa959d1-308d-51d2-58f1-8a3a694b2d2e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 49,
+      "name": "Fanatics Collect",
+      "developer": "Fanatics Collectibles AD, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2a/86/ae/2a86ae23-9423-08f5-0191-d05b5fedde98/AppIcon-Production-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/pick6-draftkings-sports-picks/id6469419630?uo=2"
+      "url": "https://apps.apple.com/us/app/fanatics-collect/id1546059696?uo=2"
     },
     {
-      "rank": 57,
-      "name": "Texas Hunt & Fish",
-      "developer": "Texas Parks & Wildlife",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/b3/5d/fcb35dca-9dae-ac80-80ef-0942905c02bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 2.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/texas-hunt-fish/id873238098?uo=2"
-    },
-    {
-      "rank": 58,
-      "name": "SportsEngine - Team management",
-      "developer": "SportsEngine, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/6f/93/126f9346-d9a9-a492-0551-e5d90b16084f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/sportsengine-team-management/id499597400?uo=2"
-    },
-    {
-      "rank": 59,
-      "name": "Fliff - Sportsbook & Casino",
-      "developer": "Fliff Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/73/5e/1a735eac-8851-1849-e113-df4761d4f790/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/fliff-sportsbook-casino/id1489145500?uo=2"
-    },
-    {
-      "rank": 60,
-      "name": "Ball AI - Basketball Training",
-      "developer": "Automatic AI, LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7c/a8/c2/7ca8c27c-206d-7d0e-cba3-d507f4af32d8/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/ball-ai-basketball-training/id6450125219?uo=2"
-    },
-    {
-      "rank": 61,
-      "name": "SnowPal - Ski and Snowboard",
-      "developer": "TalkUp LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/cb/d6/5acbd693-5e2c-f1bc-d30b-9803ab3106e4/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/snowpal-ski-and-snowboard/id6821205678?uo=2"
-    },
-    {
-      "rank": 62,
+      "rank": 50,
       "name": "PlayMetrics",
       "developer": "ReverbNation",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/e5/58/6ae558bd-51b7-1659-4dae-50d1e3d48dce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
@@ -564,133 +456,61 @@
       "url": "https://apps.apple.com/us/app/playmetrics/id1450640824?uo=2"
     },
     {
-      "rank": 63,
-      "name": "Tailgate: Call the Shots",
-      "developer": "OverHerd",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/83/41/8c8341c0-190a-915e-8244-08796418a641/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.5,
+      "rank": 51,
+      "name": "SnowPal - Ski and Snowboard",
+      "developer": "TalkUp LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5a/cb/d6/5acbd693-5e2c-f1bc-d30b-9803ab3106e4/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.4,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/tailgate-call-the-shots/id6757574302?uo=2"
+      "url": "https://apps.apple.com/us/app/snowpal-ski-and-snowboard/id6821205678?uo=2"
     },
     {
-      "rank": 64,
-      "name": "Sports Card Scanner: SPcard",
-      "developer": "Core AI",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/c2/0a/ccc20abf-f472-4c86-90f6-e1ce30122e54/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.7,
+      "rank": 52,
+      "name": "LA Clippers + Intuit Dome",
+      "developer": "LaClippers",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ca/f4/43/caf44321-5347-2b36-eb3b-0b03a141b6d2/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/sports-card-scanner-spcard/id6757358549?uo=2"
+      "url": "https://apps.apple.com/us/app/la-clippers-intuit-dome/id6476565235?uo=2"
     },
     {
-      "rank": 65,
-      "name": "CourtReserve",
-      "developer": "CourtReserve",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/c2/35/1dc235b4-14ae-c5f7-5312-2a30ee318cc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 2.8,
+      "rank": 53,
+      "name": "Garmin Golf",
+      "developer": "Garmin",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/34/5e/a5345ede-e5ee-8c91-8693-7249cf95c02c/AppIcon-0-0-1x_U007ephone-0-1-0-0-sRGB-85-220.png/100x100bb.png",
+      "rating": 4.6,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/courtreserve/id1392556575?uo=2"
+      "url": "https://apps.apple.com/us/app/garmin-golf/id1192480582?uo=2"
     },
     {
-      "rank": 66,
-      "name": "Chicago Bears Official App",
-      "developer": "Chicago Bears Football Club, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/bf/45/8cbf457e-6755-a6df-43e2-229bb1c6a5b9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rank": 54,
+      "name": "Moultrie",
+      "developer": "PRADCO Outdoor Brands",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/dc/0a/27dc0a88-fdd4-9f12-f740-14585e03e81d/appicon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/moultrie/id1099295160?uo=2"
+    },
+    {
+      "rank": 55,
+      "name": "SportsEngine - Team management",
+      "developer": "SportsEngine, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/12/6f/93/126f9346-d9a9-a492-0551-e5d90b16084f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/chicago-bears-official-app/id484385600?uo=2"
+      "url": "https://apps.apple.com/us/app/sportsengine-team-management/id499597400?uo=2"
     },
     {
-      "rank": 67,
-      "name": "The Athletic: All Sports News",
-      "developer": "The New York Times Company",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/90/fc/9990fc80-7219-c210-8c77-e4c393d70be1/AthleticRelease-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "rank": 56,
+      "name": "BRAWLER- Future of Boxing",
+      "developer": "Brawler LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b5/0b/c9/b50bc981-97e3-b10a-145c-3815045714c3/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/the-athletic-all-sports-news/id1135216317?uo=2"
+      "url": "https://apps.apple.com/us/app/brawler-future-of-boxing/id6760366949?uo=2"
     },
     {
-      "rank": 68,
-      "name": "GoalPulse: Live Football",
-      "developer": "Vu Thi Hanh",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/28/bf/d628bf82-5f47-1d26-f4aa-dec371da5435/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 3.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/goalpulse-live-football/id6760445381?uo=2"
-    },
-    {
-      "rank": 69,
-      "name": "NBC Sports",
-      "developer": "NBCUniversal Media, LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d4/50/0ad4501a-2527-1079-5813-e1e7f29907bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/nbc-sports/id542511686?uo=2"
-    },
-    {
-      "rank": 70,
-      "name": "Spalding TF DNA",
-      "developer": "SportIQ",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/9c/d3/7e9cd3f1-72b3-8621-8a34-563dbe5397d1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/spalding-tf-dna/id6532600994?uo=2"
-    },
-    {
-      "rank": 71,
-      "name": "Fish | Hunt FL",
-      "developer": "Florida Fish and Wildlife",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/d7/d8/ddd7d842-0157-0bf3-645c-7d418af6b61f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 3.4,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/fish-hunt-fl/id942550677?uo=2"
-    },
-    {
-      "rank": 72,
-      "name": "Nifty - Meet Crews & Chat",
-      "developer": "Chinaza Celestina Ofoma",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/76/ec/5f76ecfe-3591-f09d-0a33-792aa41c1fb4/AppIcon-0-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/nifty-meet-crews-chat/id6817630701?uo=2"
-    },
-    {
-      "rank": 73,
-      "name": "得物 - 得到美好事物",
-      "developer": "Shanghai Dewu Information Group Co., Ltd.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c5/5b/b6c55b2d-0117-3ad9-6b66-25c827738983/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328?uo=2"
-    },
-    {
-      "rank": 74,
-      "name": "Boom – Sports Picks & Games",
-      "developer": "Boom Shakalaka",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/2d/90/c42d90f3-78fc-f6aa-68d1-55b91b743612/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/boom-sports-picks-games/id1047007072?uo=2"
-    },
-    {
-      "rank": 75,
-      "name": "Pikkit: Sports Betting Tracker",
-      "developer": "Pikkit, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/25/24/162524a8-b74a-f416-43be-ade426b9612b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/pikkit-sports-betting-tracker/id1586567110?uo=2"
-    },
-    {
-      "rank": 76,
-      "name": "LeagueApps",
-      "developer": "LeagueApps",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/fc/5c/e5fc5c34-8119-5392-aae2-5bd067ffcf77/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/leagueapps/id1534160239?uo=2"
-    },
-    {
-      "rank": 77,
+      "rank": 57,
       "name": "NHL",
       "developer": "NHL Interactive Cyberenterprises, LLC",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/dd/af/66ddaff7-f2ae-4830-836b-7752a155ffc9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
@@ -699,61 +519,151 @@
       "url": "https://apps.apple.com/us/app/nhl/id465092669?uo=2"
     },
     {
-      "rank": 78,
-      "name": "Bushnell Golf Mobile",
-      "developer": "Bushnell Outdoor Products",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/f5/37/17f5375f-617e-5945-8a69-33e5d14d2f64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rank": 58,
+      "name": "Fliff - Sportsbook & Casino",
+      "developer": "Fliff Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/73/5e/1a735eac-8851-1849-e113-df4761d4f790/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/bushnell-golf-mobile/id1537613198?uo=2"
+      "url": "https://apps.apple.com/us/app/fliff-sportsbook-casino/id1489145500?uo=2"
     },
     {
-      "rank": 79,
-      "name": "Newroz SC",
-      "developer": "DREEXLE",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f9/c9/bb/f9c9bb70-2f33-110d-9822-c81d2421156f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 59,
+      "name": "Nifty - Meet Crews & Chat",
+      "developer": "Chinaza Celestina Ofoma",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5f/76/ec/5f76ecfe-3591-f09d-0a33-792aa41c1fb4/AppIcon-0-1x_U007ephone-0-1-0-85-220-0.png/100x100bb.png",
+      "rating": 4.9,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/newroz-sc/id6748417469?uo=2"
+      "url": "https://apps.apple.com/us/app/nifty-meet-crews-chat/id6817630701?uo=2"
     },
     {
-      "rank": 80,
-      "name": "Next Level Sports",
-      "developer": "Next Level Sports",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/31/0a/d2310ac0-2ab6-c1c2-364c-9fde0dd470b0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 3.6,
+      "rank": 60,
+      "name": "Texas Hunt & Fish",
+      "developer": "Texas Parks & Wildlife",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/fc/b3/5d/fcb35dca-9dae-ac80-80ef-0942905c02bc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 2.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/next-level-sports/id1611213371?uo=2"
+      "url": "https://apps.apple.com/us/app/texas-hunt-fish/id873238098?uo=2"
     },
     {
-      "rank": 81,
-      "name": "ParlayPlay - Picks & Packs",
-      "developer": "ParlayPlay Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f3/3a/16f33a33-1bb7-2adc-5ede-d0325cb4fe6d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/parlayplay-picks-packs/id1634803703?uo=2"
-    },
-    {
-      "rank": 82,
-      "name": "Redo TV",
-      "developer": "Blairad Barretter",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/13/24/ab/1324aba5-e6c3-fe29-c64b-268f25ac3430/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/redo-tv/id6847360324?uo=2"
-    },
-    {
-      "rank": 83,
+      "rank": 61,
       "name": "Momento: Live Events",
       "developer": "Momento Market, Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2a/4b/3d/2a4b3d91-1a29-dffd-df61-48036a44e671/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/10/6f/99106f5e-1dee-1426-5e07-fcc0b787acd9/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
       "rating": 4.8,
       "price": "Free",
       "url": "https://apps.apple.com/us/app/momento-live-events/id1598957582?uo=2"
     },
     {
-      "rank": 84,
+      "rank": 62,
+      "name": "Sports Card Scanner: SPcard",
+      "developer": "Core AI",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cc/c2/0a/ccc20abf-f472-4c86-90f6-e1ce30122e54/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/sports-card-scanner-spcard/id6757358549?uo=2"
+    },
+    {
+      "rank": 63,
+      "name": "Peach Bowl, Inc.",
+      "developer": "Peach Bowl, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/0a/e5/6c0ae541-8516-25d5-c31f-4bf8ad8ec54c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 2.3,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/peach-bowl-inc/id1485772030?uo=2"
+    },
+    {
+      "rank": 64,
+      "name": "CourtReserve",
+      "developer": "CourtReserve",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1d/c2/35/1dc235b4-14ae-c5f7-5312-2a30ee318cc6/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 2.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/courtreserve/id1392556575?uo=2"
+    },
+    {
+      "rank": 65,
+      "name": "Ball AI - Basketball Training",
+      "developer": "Automatic AI, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0d/57/fb/0d57fb28-dc37-d825-f4e0-ea46aef4f59b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/ball-ai-basketball-training/id6450125219?uo=2"
+    },
+    {
+      "rank": 66,
+      "name": "LeagueApps",
+      "developer": "LeagueApps",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e5/fc/5c/e5fc5c34-8119-5392-aae2-5bd067ffcf77/AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/leagueapps/id1534160239?uo=2"
+    },
+    {
+      "rank": 67,
+      "name": "Tailgate: Call the Shots",
+      "developer": "OverHerd",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/83/41/8c8341c0-190a-915e-8244-08796418a641/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/tailgate-call-the-shots/id6757574302?uo=2"
+    },
+    {
+      "rank": 68,
+      "name": "Pick6 DraftKings Sports Picks",
+      "developer": "DraftKings",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ef/a9/59/efa959d1-308d-51d2-58f1-8a3a694b2d2e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/pick6-draftkings-sports-picks/id6469419630?uo=2"
+    },
+    {
+      "rank": 69,
+      "name": "GoalPulse: Live Football",
+      "developer": "Vu Thi Hanh",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/28/bf/d628bf82-5f47-1d26-f4aa-dec371da5435/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 3.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/goalpulse-live-football/id6760445381?uo=2"
+    },
+    {
+      "rank": 70,
+      "name": "得物 - 得到美好事物",
+      "developer": "Shanghai Dewu Information Group Co., Ltd.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b6/c5/5b/b6c55b2d-0117-3ad9-6b66-25c827738983/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/%E5%BE%97%E7%89%A9-%E5%BE%97%E5%88%B0%E7%BE%8E%E5%A5%BD%E4%BA%8B%E7%89%A9/id1012871328?uo=2"
+    },
+    {
+      "rank": 71,
+      "name": "Boom – Sports Picks & Games",
+      "developer": "Boom Shakalaka",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/2d/90/c42d90f3-78fc-f6aa-68d1-55b91b743612/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/boom-sports-picks-games/id1047007072?uo=2"
+    },
+    {
+      "rank": 72,
+      "name": "NBC Sports",
+      "developer": "NBCUniversal Media, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/d4/50/0ad4501a-2527-1079-5813-e1e7f29907bb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/nbc-sports/id542511686?uo=2"
+    },
+    {
+      "rank": 73,
+      "name": "The Athletic: All Sports News",
+      "developer": "The New York Times Company",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/90/fc/9990fc80-7219-c210-8c77-e4c393d70be1/AthleticRelease-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/the-athletic-all-sports-news/id1135216317?uo=2"
+    },
+    {
+      "rank": 74,
       "name": "FotMob - Soccer Live Scores",
       "developer": "FotMob AS",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/d3/82/07d3822b-3f27-cb04-2a16-c707ee99581e/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/100x100bb.png",
@@ -762,34 +672,16 @@
       "url": "https://apps.apple.com/us/app/fotmob-soccer-live-scores/id488575683?uo=2"
     },
     {
-      "rank": 85,
-      "name": "DraftKings Fantasy Sports",
-      "developer": "DraftKings",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/a4/5b/a5a45b56-abec-8126-f677-0dc28537cb17/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "rank": 75,
+      "name": "Fish | Hunt FL",
+      "developer": "Florida Fish and Wildlife",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/dd/d7/d8/ddd7d842-0157-0bf3-645c-7d418af6b61f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 3.4,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/draftkings-fantasy-sports/id710535379?uo=2"
+      "url": "https://apps.apple.com/us/app/fish-hunt-fl/id942550677?uo=2"
     },
     {
-      "rank": 86,
-      "name": "GolfNow Book TeeTimes Golf GPS",
-      "developer": "GolfNow.com",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/3a/fc/f43afc36-20f1-e19c-7a96-eb2688c77096/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/golfnow-book-teetimes-golf-gps/id411930498?uo=2"
-    },
-    {
-      "rank": 87,
-      "name": "Blue Tees GAME: AI Golf GPS",
-      "developer": "Blue Tees Golf",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ba/f7/a2/baf7a219-19a1-badb-b690-c72711203c2d/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
-      "price": "Free",
-      "url": "https://apps.apple.com/us/app/blue-tees-game-ai-golf-gps/id6448720121?uo=2"
-    },
-    {
-      "rank": 88,
+      "rank": 76,
       "name": "TeamSnap",
       "developer": "TeamSnap, Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/f4/b5/7bf4b5c5-f68d-c4d7-57fb-1b7ddcf24e11/AppIcon-0-0-1x_U007emarketing-0-0-0-8-0-0-85-220.png/100x100bb.png",
@@ -798,16 +690,70 @@
       "url": "https://apps.apple.com/us/app/teamsnap/id393048976?uo=2"
     },
     {
-      "rank": 89,
-      "name": "theScore Bet Sportsbook Casino",
-      "developer": "Score Media and Gaming Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/c0/4f/74c04fb4-8501-8baf-0aea-7827203f1b5e/theScoreUS-AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "rank": 77,
+      "name": "Hudl Fan: Find. Watch. Follow.",
+      "developer": "Hudl, Inc. (US)",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/7b/62/4d7b6222-84fe-a644-122c-f0f67b1cf610/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 2.5,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/thescore-bet-sportsbook-casino/id6463805689?uo=2"
+      "url": "https://apps.apple.com/us/app/hudl-fan-find-watch-follow/id6449098724?uo=2"
     },
     {
-      "rank": 90,
+      "rank": 78,
+      "name": "Pikkit: Sports Betting Tracker",
+      "developer": "Pikkit, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/16/25/24/162524a8-b74a-f416-43be-ade426b9612b/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/pikkit-sports-betting-tracker/id1586567110?uo=2"
+    },
+    {
+      "rank": 79,
+      "name": "ParlayPlay - Picks & Packs",
+      "developer": "ParlayPlay Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/16/f3/3a/16f33a33-1bb7-2adc-5ede-d0325cb4fe6d/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/parlayplay-picks-packs/id1634803703?uo=2"
+    },
+    {
+      "rank": 80,
+      "name": "GolfNow Book TeeTimes Golf GPS",
+      "developer": "GolfNow.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f4/3a/fc/f43afc36-20f1-e19c-7a96-eb2688c77096/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/golfnow-book-teetimes-golf-gps/id411930498?uo=2"
+    },
+    {
+      "rank": 81,
+      "name": "Spalding TF DNA",
+      "developer": "SportIQ",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/9c/d3/7e9cd3f1-72b3-8621-8a34-563dbe5397d1/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/spalding-tf-dna/id6532600994?uo=2"
+    },
+    {
+      "rank": 82,
+      "name": "Portland Trail Blazers",
+      "developer": "Portland Trail Blazers",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/98/75/e298754e-5514-4fae-4ffa-68445dba9185/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/portland-trail-blazers/id573576267?uo=2"
+    },
+    {
+      "rank": 83,
+      "name": "Detroit Lions Mobile",
+      "developer": "Detroit Lions",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/4e/55/bf4e55d3-42ee-f10b-a996-714002333277/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/detroit-lions-mobile/id560557323?uo=2"
+    },
+    {
+      "rank": 84,
       "name": "theScore: Sports News & Scores",
       "developer": "Score Media and Gaming Inc.",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/a1/33/75a1331d-e3ad-89d3-0034-ee8bedd1e84e/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
@@ -816,13 +762,67 @@
       "url": "https://apps.apple.com/us/app/thescore-sports-news-scores/id285692706?uo=2"
     },
     {
-      "rank": 91,
-      "name": "CBS Sports: Live Scores & News",
-      "developer": "CBS Interactive",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2b/a6/ee/2ba6ee95-d594-3232-063a-b118945a45af/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.png",
-      "rating": 4.7,
+      "rank": 85,
+      "name": "Cardstock: Sports Card Scanner",
+      "developer": "Open Brace",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/90/3a/59903a97-330e-4472-8bf9-6edc94da5f97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/cbs-sports-live-scores-news/id307184892?uo=2"
+      "url": "https://apps.apple.com/us/app/cardstock-sports-card-scanner/id1508888618?uo=2"
+    },
+    {
+      "rank": 86,
+      "name": "Chicago Bears Official App",
+      "developer": "Chicago Bears Football Club, Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/bf/45/8cbf457e-6755-a6df-43e2-229bb1c6a5b9/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/chicago-bears-official-app/id484385600?uo=2"
+    },
+    {
+      "rank": 87,
+      "name": "Sofascore: Live Sports Scores",
+      "developer": "Sofascore",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/97/cc/7097cc1a-ff65-7e81-c6ce-0ec206baa18a/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/sofascore-live-sports-scores/id1176147574?uo=2"
+    },
+    {
+      "rank": 88,
+      "name": "Bushnell Golf Mobile",
+      "developer": "Bushnell Outdoor Products",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/17/f5/37/17f5375f-617e-5945-8a69-33e5d14d2f64/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/bushnell-golf-mobile/id1537613198?uo=2"
+    },
+    {
+      "rank": 89,
+      "name": "Toptracer Range",
+      "developer": "Topgolf Sweden AB",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c3/ac/81/c3ac8120-736b-7fe0-fd4c-fea09f812979/Toptracer-0-0-1x_U007epad-0-1-0-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/toptracer-range/id1336223555?uo=2"
+    },
+    {
+      "rank": 90,
+      "name": "Flashscore: Live Scores & News",
+      "developer": "Livesport s.r.o.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/99/91/a0/9991a080-f0d3-2104-d82f-36c80307b39c/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/flashscore-live-scores-news/id766443283?uo=2"
+    },
+    {
+      "rank": 91,
+      "name": "Teamworks",
+      "developer": "Teamworks Innovations Inc",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/95/31/289531b2-18f8-a6b9-867d-0313b3c25260/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://apps.apple.com/us/app/teamworks/id6742016186?uo=2"
     },
     {
       "rank": 92,
@@ -835,95 +835,95 @@
     },
     {
       "rank": 93,
-      "name": "TrickUp - Skate & BMX",
-      "developer": "EZ RECURRING LLC",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f1/83/8f/f1838f94-758b-4556-c415-7b14c763bbf6/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 0,
+      "name": "theScore Bet Sportsbook Casino",
+      "developer": "Score Media and Gaming Inc.",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/74/c0/4f/74c04fb4-8501-8baf-0aea-7827203f1b5e/theScoreUS-AppIcon-0-0-1x_U007ephone-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/trickup-skate-bmx/id6794722120?uo=2"
+      "url": "https://apps.apple.com/us/app/thescore-bet-sportsbook-casino/id6463805689?uo=2"
     },
     {
       "rank": 94,
-      "name": "Juice Reel: Sports Bet Tracker",
-      "developer": "Juice Integration, INC.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/8c/cc/1b8cccd6-bac5-a518-b8e0-0b3c988db322/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.png",
-      "rating": 4.8,
+      "name": "DraftKings Fantasy Sports",
+      "developer": "DraftKings",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a5/a4/5b/a5a45b56-abec-8126-f677-0dc28537cb17/AppIcon-0-0-1x_U007emarketing-0-9-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/juice-reel-sports-bet-tracker/id1527960097?uo=2"
+      "url": "https://apps.apple.com/us/app/draftkings-fantasy-sports/id710535379?uo=2"
     },
     {
       "rank": 95,
-      "name": "Teamworks",
-      "developer": "Teamworks Innovations Inc",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/28/95/31/289531b2-18f8-a6b9-867d-0313b3c25260/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 3.7,
+      "name": "The Picklr",
+      "developer": "PBC Labs",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/62/52/f262521b-e5f0-1d0a-b56a-3249b0ee9fee/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.3,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/teamworks/id6742016186?uo=2"
+      "url": "https://apps.apple.com/us/app/the-picklr/id1663342732?uo=2"
     },
     {
       "rank": 96,
-      "name": "Cardstock: Sports Card Scanner",
-      "developer": "Open Brace",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/59/90/3a/59903a97-330e-4472-8bf9-6edc94da5f97/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
-      "rating": 4.5,
+      "name": "Blue Tees GAME: AI Golf GPS",
+      "developer": "Blue Tees Golf",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/5d/ce/9e5dceaa-5e4c-daa2-0915-d8de26ebc3b2/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/100x100bb.png",
+      "rating": 4.9,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/cardstock-sports-card-scanner/id1508888618?uo=2"
+      "url": "https://apps.apple.com/us/app/blue-tees-game-ai-golf-gps/id6448720121?uo=2"
     },
     {
       "rank": 97,
-      "name": "Rally: Volleyball",
-      "developer": "Andrew Joseph dela Cruz",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a6/90/ec/a690ece0-17a0-41fc-1e20-5cc110a2173e/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
-      "rating": 5,
+      "name": "Seattle Kraken",
+      "developer": "Seattle Hockey Partners, LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/22/5c/5d/225c5df9-897c-a7fe-95d8-af0f83cb8216/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/rally-volleyball/id6849802824?uo=2"
+      "url": "https://apps.apple.com/us/app/seattle-kraken/id1513036398?uo=2"
     },
     {
       "rank": 98,
-      "name": "Sofascore: Live Sports Scores",
-      "developer": "Sofascore",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/97/cc/7097cc1a-ff65-7e81-c6ce-0ec206baa18a/AppIcon-0-0-1x_U007epad-0-9-0-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "name": "Next Level Sports",
+      "developer": "Next Level Sports",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d2/31/0a/d2310ac0-2ab6-c1c2-364c-9fde0dd470b0/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.png",
+      "rating": 3.6,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/sofascore-live-sports-scores/id1176147574?uo=2"
+      "url": "https://apps.apple.com/us/app/next-level-sports/id1611213371?uo=2"
     },
     {
       "rank": 99,
-      "name": "DraftKings Predictions",
-      "developer": "DraftKings",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b6/d5/c2/b6d5c283-086a-2640-f61e-eebc5adfffe3/AppIconPredict-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "name": "San Antonio Spurs",
+      "developer": "San Antonio Spurs LLC",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/33/d2/a3/33d2a307-9085-27c7-dbb9-6aaded53231e/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/draftkings-predictions/id6747457568?uo=2"
+      "url": "https://apps.apple.com/us/app/san-antonio-spurs/id775446770?uo=2"
     },
     {
       "rank": 100,
-      "name": "HOF: Sports Stats & Data",
-      "developer": "Hall of Fame Bets Inc.",
-      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4c/0a/93/4c0a933a-4643-e47f-57b8-e169fa05da63/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
-      "rating": 4.9,
+      "name": "Winible: Expert Sports Picks",
+      "developer": "Winible",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/46/09/e9/4609e9fe-a2b0-d811-9ac7-7bb57511b9ca/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.png",
+      "rating": 4.8,
       "price": "Free",
-      "url": "https://apps.apple.com/us/app/hof-sports-stats-data/id6449443337?uo=2"
+      "url": "https://apps.apple.com/us/app/winible-expert-sports-picks/id6748405452?uo=2"
     }
   ],
   "android": [
     {
       "rank": 1,
-      "name": "Da Fit",
-      "developer": "MO YOUNG LIMITED",
-      "icon": "https://play-lh.googleusercontent.com/HFEhzf1QglVQqA8rw9MnVuAHt_5M2GSOOXSxWUKfEzs-Ry204ZadoAkz3fhCM73a3YE0XlfPnSWdZ3vHAolfXQ",
-      "rating": 3.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.crrepa.band.dafit"
-    },
-    {
-      "rank": 2,
       "name": "Ninja Stream",
       "developer": "Sigma Sum",
       "icon": "https://play-lh.googleusercontent.com/D7Kopss1uc__RqaPtj0KQfc1_dW1wpfdu0Uo_wAErfPkD78ccx5cIPNZGyyWU4GjvoKgir4FP6evHh2U7KfMBA",
       "rating": 4.2,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.therazgames.ninjastream"
+    },
+    {
+      "rank": 2,
+      "name": "Da Fit",
+      "developer": "MO YOUNG LIMITED",
+      "icon": "https://play-lh.googleusercontent.com/HFEhzf1QglVQqA8rw9MnVuAHt_5M2GSOOXSxWUKfEzs-Ry204ZadoAkz3fhCM73a3YE0XlfPnSWdZ3vHAolfXQ",
+      "rating": 3.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.crrepa.band.dafit"
     },
     {
       "rank": 3,
@@ -954,21 +954,21 @@
     },
     {
       "rank": 6,
-      "name": "FanDuel Sportsbook & Casino",
-      "developer": "FanDuel",
-      "icon": "https://play-lh.googleusercontent.com/dg5hlupv1IDaHY2ibnZH1OJNCsw4dEac6jfeFxcVPpxs8rViIRgycCzduFTfiRS9HSNCJRVEBJMZ8YJAJw_T6vk",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.fanduel.sportsbook"
-    },
-    {
-      "rank": 7,
       "name": "PrizePicks: Sports and Packs",
       "developer": "PrizePicks",
       "icon": "https://play-lh.googleusercontent.com/G8v-QNkzXOhTf5aaHi0C6pe4od4yupAlTLr30mRzfvZO35LFoP3su5YqMmkEzBgZDavFHT8T8TbZJJMOB9zK",
       "rating": 4.5,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.myprizepicks.myprizepicks"
+    },
+    {
+      "rank": 7,
+      "name": "FanDuel Sportsbook & Casino",
+      "developer": "FanDuel",
+      "icon": "https://play-lh.googleusercontent.com/dg5hlupv1IDaHY2ibnZH1OJNCsw4dEac6jfeFxcVPpxs8rViIRgycCzduFTfiRS9HSNCJRVEBJMZ8YJAJw_T6vk",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.fanduel.sportsbook"
     },
     {
       "rank": 8,
@@ -981,12 +981,12 @@
     },
     {
       "rank": 9,
-      "name": "Zepp",
-      "developer": "Zepp, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/pZcZu4czlvMK8Du5CAUOUVM8KuZtEQh3k62W3JxKw8oYJdF_UYjaJxqlWfB3eqELitHwftwvcZ4jIOtdAOXXsQ",
-      "rating": 4.4,
+      "name": "Fanatics Sports & Casino",
+      "developer": "Fanatics Betting and Gaming",
+      "icon": "https://play-lh.googleusercontent.com/pm_qBmim56-C53cazRBSZg53CzglDeVTRBtfgJRR6aatViPdefTaVbROzO8m7oAd_VXhXxHq9OUll17bt1Gpkw",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.huami.watch.hmwatchmanager"
+      "url": "https://play.google.com/store/apps/details?id=com.betfanatics.sportsbook.android"
     },
     {
       "rank": 10,
@@ -999,21 +999,21 @@
     },
     {
       "rank": 11,
-      "name": "Fanatics Sports & Casino",
-      "developer": "Fanatics Betting and Gaming",
-      "icon": "https://play-lh.googleusercontent.com/pm_qBmim56-C53cazRBSZg53CzglDeVTRBtfgJRR6aatViPdefTaVbROzO8m7oAd_VXhXxHq9OUll17bt1Gpkw",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.betfanatics.sportsbook.android"
-    },
-    {
-      "rank": 12,
       "name": "Linemate",
       "developer": "Linemate Inc.",
       "icon": "https://play-lh.googleusercontent.com/DPPcJI6n2bCNZEYpUCYaA4EUoL7NoLFObuJsRQ6BI7NsUAVI7tchXfQvWK_Ats0Wqdkq1N3UCMcaiUh8re28",
       "rating": 4.6,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.linemate"
+    },
+    {
+      "rank": 12,
+      "name": "Zepp",
+      "developer": "Zepp, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/pZcZu4czlvMK8Du5CAUOUVM8KuZtEQh3k62W3JxKw8oYJdF_UYjaJxqlWfB3eqELitHwftwvcZ4jIOtdAOXXsQ",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.huami.watch.hmwatchmanager"
     },
     {
       "rank": 13,
@@ -1035,15 +1035,6 @@
     },
     {
       "rank": 15,
-      "name": "DAZN - Watch Live Sports",
-      "developer": "DAZN",
-      "icon": "https://play-lh.googleusercontent.com/2m6bTc0_zIgzimPNQo_ZfZkhGHEjBXJIPbIs3_wliCXm4VTNkLW31yMMUqmB7Vpn51Fed62sUv91YtC1kRcZAQ",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.dazn"
-    },
-    {
-      "rank": 16,
       "name": "CollX: Sports Card Scanner",
       "developer": "CollX",
       "icon": "https://play-lh.googleusercontent.com/ZG62S-CRut8-ijqQ5VLIc2ONHx8vDVoLrs4U_TYXw86MljWMCtCbL8ozcWJXxnkn7nO_995Ht0MS-iKJ9FZO",
@@ -1052,7 +1043,7 @@
       "url": "https://play.google.com/store/apps/details?id=app.collx.android"
     },
     {
-      "rank": 17,
+      "rank": 16,
       "name": "bet365 - Sportsbook & Casino",
       "developer": "Hillside Technology Limited",
       "icon": "https://play-lh.googleusercontent.com/dTRpxN3LUgYKRzyBoFh_w5qPA9LTbRH2OBDdwV6ypLdiheRUr5DyX_OUiUiwi-nsyWK49Qw2d7jwF5gRyeg",
@@ -1061,13 +1052,22 @@
       "url": "https://play.google.com/store/apps/details?id=com.bet365SportsNJ.Bet365_ApplicationNJ"
     },
     {
-      "rank": 18,
+      "rank": 17,
       "name": "onX Fish: Midwest Fishing Maps",
       "developer": "onXmaps",
       "icon": "https://play-lh.googleusercontent.com/_1uhT_FfY3q3ce61lnMxeS62JtKe3Igk0f_dwn5iJG1rUbYUNwXRc7FXpvGv9tD_pDwClRaMVZyo605mvFZB",
       "rating": 4.8,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=onxmaps.fish"
+    },
+    {
+      "rank": 18,
+      "name": "DAZN - Watch Live Sports",
+      "developer": "DAZN",
+      "icon": "https://play-lh.googleusercontent.com/2m6bTc0_zIgzimPNQo_ZfZkhGHEjBXJIPbIs3_wliCXm4VTNkLW31yMMUqmB7Vpn51Fed62sUv91YtC1kRcZAQ",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.dazn"
     },
     {
       "rank": 19,
@@ -1089,87 +1089,6 @@
     },
     {
       "rank": 21,
-      "name": "Onyx - Sports Picks & Props",
-      "developer": "Onyx Odds",
-      "icon": "https://play-lh.googleusercontent.com/Eey8Znyrdrdts-qYi5ssmxu9SVlMtz15k7KFxaFGgU__LTkDYNmV7aoiaF1YiKOkjgJTLymvR44IdtzfMvgFPA",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.onyxodds.onyxodds"
-    },
-    {
-      "rank": 22,
-      "name": "Dofu Live Sports",
-      "developer": "NEXSOLVE",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZcg_fkYz-SE3_pO8AgvDdY-v7uImaGSgZcGdCQXNlfqxNvrEw5DLcCWTpxUXATDsF-3wHgREGocjUe9jS1wax_Uy3eqT9h",
-      "rating": 2.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.mygamebyme.nexora.race.car"
-    },
-    {
-      "rank": 23,
-      "name": "Novig: Prediction Market",
-      "developer": "Novig Labs",
-      "icon": "https://play-lh.googleusercontent.com/q65mzlKmwoQiqMqwpamDZ12bgt1YpOc_nTH_N0waJ-6oOd1tUdMT8YGSdYsmEaTeIkdhTNC7hFDqq8T5OvAwi1I",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=us.novig.app"
-    },
-    {
-      "rank": 24,
-      "name": "Globe Soccer",
-      "developer": "Globe Soccer",
-      "icon": "https://play-lh.googleusercontent.com/6ii7xOlbUCG3fbXEyNKKItMyKmOOCcL3Sv9h10tp21pj6VW-GqWcywwf5NOIzH_JBbiuuJ8ly7PeLUTDYUpS5Q",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bendonicom.globesoccer"
-    },
-    {
-      "rank": 25,
-      "name": "My Epic: Skiing & Snowboarding",
-      "developer": "The Vail Corporation",
-      "icon": "https://play-lh.googleusercontent.com/m8ETuV4BTYipe--_z-AT2m8Wtag83K147iLjOwa3DpeBDygZhvJmCW3akBAuDRIYzcIL6ifDqj_w_USbrt3b",
-      "rating": 4.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.vailresorts.epicmix"
-    },
-    {
-      "rank": 26,
-      "name": "FOX Sports: Watch Live Games",
-      "developer": "Fox Digital Services, LLC",
-      "icon": "https://play-lh.googleusercontent.com/C_ysTxhdwPTr-tI_kw8grmXWkU_HJ0nB5UREiSXcpy3-JrhTg1An8YIAy2eFYJe8b8OCvYUXpYRS06ERnejs",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.foxsports.android"
-    },
-    {
-      "rank": 27,
-      "name": "Command",
-      "developer": "GSM Outdoors",
-      "icon": "https://play-lh.googleusercontent.com/9ppK_-Wn8HNb3aXcRk85anPJc3u7Imq4mx8frZvgVFQASLnTMcf7xzB8rJynzgTkc_sfIOKgm1sx7uf9Zo-D",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.command2020"
-    },
-    {
-      "rank": 28,
-      "name": "Benchmark Golf",
-      "developer": "Benchmark Games",
-      "icon": "https://play-lh.googleusercontent.com/nEomcojiMw3eN70_yyew7UPuZC-phpXidmVPosT4Lbt3VA6v8QgL7e7azjWNt1-Ji-XJwOVSU3qNX8ZEYdkD",
-      "rating": 3.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.benchmarkgolf.app"
-    },
-    {
-      "rank": 29,
-      "name": "Pick6 DraftKings Sports Picks",
-      "developer": "DraftKings, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/Q7iJ1jqDgwQmxFEi-LDX0xRKn2sDh_zKVg6JHCG3YokY62GUZo8B74vHF1xze_YVT_jBr1N113keNmhg6tPK6g",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.draftkings.picksix"
-    },
-    {
-      "rank": 30,
       "name": "FloSports: Watch Live Sports",
       "developer": "FloSports",
       "icon": "https://play-lh.googleusercontent.com/n2K4CvDDF2giVEbxur9v5u41OQE8QvtzFXHNm97kQ_pswzfSKLTgLRDoRlwF99FwCqaglg5jNgqkyPrvRIVV4A",
@@ -1178,25 +1097,52 @@
       "url": "https://play.google.com/store/apps/details?id=tv.flosports"
     },
     {
-      "rank": 31,
-      "name": "BetMGM - Online Sports Betting",
-      "developer": "BetMGM",
-      "icon": "https://play-lh.googleusercontent.com/IJa2WiTwjLjNxxeHBx3mwx96o9-Aps5IxSgBOQZUzRZtd-20hE-VQQ9lNyXrXda0DGlGmUm1Vc9bdTcdF9IqO_U",
-      "rating": 3.9,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.playmgm.nj.sports"
-    },
-    {
-      "rank": 32,
-      "name": "Moultrie",
-      "developer": "PRADCO Outdoor Brands",
-      "icon": "https://play-lh.googleusercontent.com/WxPrAepB7PTCTuANBQJW-AAX89jk1ojvctt-KqBq2kpF1Tvn2jIUQkmV10EFlkb2fviZUcrlfrBOEHRBhaE6_A",
+      "rank": 22,
+      "name": "Onyx - Sports Picks & Props",
+      "developer": "Onyx Odds",
+      "icon": "https://play-lh.googleusercontent.com/Eey8Znyrdrdts-qYi5ssmxu9SVlMtz15k7KFxaFGgU__LTkDYNmV7aoiaF1YiKOkjgJTLymvR44IdtzfMvgFPA",
       "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.moutriemobile.android.tyche"
+      "url": "https://play.google.com/store/apps/details?id=com.onyxodds.onyxodds"
     },
     {
-      "rank": 33,
+      "rank": 23,
+      "name": "My Epic: Skiing & Snowboarding",
+      "developer": "The Vail Corporation",
+      "icon": "https://play-lh.googleusercontent.com/m8ETuV4BTYipe--_z-AT2m8Wtag83K147iLjOwa3DpeBDygZhvJmCW3akBAuDRIYzcIL6ifDqj_w_USbrt3b",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.vailresorts.epicmix"
+    },
+    {
+      "rank": 24,
+      "name": "Novig: Prediction Market",
+      "developer": "Novig Labs",
+      "icon": "https://play-lh.googleusercontent.com/q65mzlKmwoQiqMqwpamDZ12bgt1YpOc_nTH_N0waJ-6oOd1tUdMT8YGSdYsmEaTeIkdhTNC7hFDqq8T5OvAwi1I",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=us.novig.app"
+    },
+    {
+      "rank": 25,
+      "name": "Dofu Live Sports",
+      "developer": "NEXSOLVE",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphZcg_fkYz-SE3_pO8AgvDdY-v7uImaGSgZcGdCQXNlfqxNvrEw5DLcCWTpxUXATDsF-3wHgREGocjUe9jS1wax_Uy3eqT9h",
+      "rating": 3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.mygamebyme.nexora.race.car"
+    },
+    {
+      "rank": 26,
+      "name": "Globe Soccer",
+      "developer": "Globe Soccer",
+      "icon": "https://play-lh.googleusercontent.com/6ii7xOlbUCG3fbXEyNKKItMyKmOOCcL3Sv9h10tp21pj6VW-GqWcywwf5NOIzH_JBbiuuJ8ly7PeLUTDYUpS5Q",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bendonicom.globesoccer"
+    },
+    {
+      "rank": 27,
       "name": "Topgolf",
       "developer": "Topgolf",
       "icon": "https://play-lh.googleusercontent.com/I5xJLGiGfMuqG7nhexoFWxkPH0glxOsGe36Dgjhxk12iUZWZWRweOd3vkkHKdu5HV7E9k_rKGmsZFN02ozX3lg",
@@ -1205,13 +1151,67 @@
       "url": "https://play.google.com/store/apps/details?id=com.topgolf.mobile"
     },
     {
-      "rank": 34,
+      "rank": 28,
+      "name": "Pick6 DraftKings Sports Picks",
+      "developer": "DraftKings, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/Q7iJ1jqDgwQmxFEi-LDX0xRKn2sDh_zKVg6JHCG3YokY62GUZo8B74vHF1xze_YVT_jBr1N113keNmhg6tPK6g",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.draftkings.picksix"
+    },
+    {
+      "rank": 29,
+      "name": "FOX Sports: Watch Live Games",
+      "developer": "Fox Digital Services, LLC",
+      "icon": "https://play-lh.googleusercontent.com/C_ysTxhdwPTr-tI_kw8grmXWkU_HJ0nB5UREiSXcpy3-JrhTg1An8YIAy2eFYJe8b8OCvYUXpYRS06ERnejs",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.foxsports.android"
+    },
+    {
+      "rank": 30,
+      "name": "BetMGM - Online Sports Betting",
+      "developer": "BetMGM",
+      "icon": "https://play-lh.googleusercontent.com/IJa2WiTwjLjNxxeHBx3mwx96o9-Aps5IxSgBOQZUzRZtd-20hE-VQQ9lNyXrXda0DGlGmUm1Vc9bdTcdF9IqO_U",
+      "rating": 3.9,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.playmgm.nj.sports"
+    },
+    {
+      "rank": 31,
+      "name": "Command",
+      "developer": "GSM Outdoors",
+      "icon": "https://play-lh.googleusercontent.com/9ppK_-Wn8HNb3aXcRk85anPJc3u7Imq4mx8frZvgVFQASLnTMcf7xzB8rJynzgTkc_sfIOKgm1sx7uf9Zo-D",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.command2020"
+    },
+    {
+      "rank": 32,
       "name": "SC Esport",
       "developer": "SC Esport",
       "icon": "https://play-lh.googleusercontent.com/2iEKO6Yfqu0f_XzO11LfzuFk3ktJwrmNlgPJcpdgO2TN6DjTWd9gbb2RJrk28hMUeFW_ZGJvFgNw_obRhPD2wQ",
       "rating": 4.1,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.scesport.mobile"
+    },
+    {
+      "rank": 33,
+      "name": "Moultrie",
+      "developer": "PRADCO Outdoor Brands",
+      "icon": "https://play-lh.googleusercontent.com/WxPrAepB7PTCTuANBQJW-AAX89jk1ojvctt-KqBq2kpF1Tvn2jIUQkmV10EFlkb2fviZUcrlfrBOEHRBhaE6_A",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.moutriemobile.android.tyche"
+    },
+    {
+      "rank": 34,
+      "name": "Benchmark Golf",
+      "developer": "Benchmark Games",
+      "icon": "https://play-lh.googleusercontent.com/nEomcojiMw3eN70_yyew7UPuZC-phpXidmVPosT4Lbt3VA6v8QgL7e7azjWNt1-Ji-XJwOVSU3qNX8ZEYdkD",
+      "rating": 3.2,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.benchmarkgolf.app"
     },
     {
       "rank": 35,
@@ -1224,24 +1224,6 @@
     },
     {
       "rank": 36,
-      "name": "LUDEX Sports Card Scanner +TCG",
-      "developer": "Ludex AI",
-      "icon": "https://play-lh.googleusercontent.com/5K6OR4aichWRghIIX1VyO5fz1vyE-z3xOopu-AMlpDnCiGGV_ung5Xto4K6ZaxDCOXjjLAP7-UvdtWmobDYg",
-      "rating": 4.5,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.ludexmobile"
-    },
-    {
-      "rank": 37,
-      "name": "National Football Live Streams",
-      "developer": "Email-Host",
-      "icon": "https://play-lh.googleusercontent.com/ryGnokk6dU1yKWO1QhyIpAM9Ki8akxJHqniztAZ2xKTiv_LLW0p8WCHZYvdTuMC4C3xkSnGonu0JOvLElM-Gig",
-      "rating": 3.5,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.stats.nfl"
-    },
-    {
-      "rank": 38,
       "name": "Slopes: Ski & Snowboard",
       "developer": "Breakpoint Studio LLC",
       "icon": "https://play-lh.googleusercontent.com/DeEfQ2t1MT_FKQQERWNi5nxQrqKTHJDGIhmC6WK6qK_k2jvxtnTK_T-LeqnfXYfeb-Ym8xyYBWtUj45hmJFn",
@@ -1250,7 +1232,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.consumedbycode.slopes"
     },
     {
-      "rank": 39,
+      "rank": 37,
+      "name": "LUDEX Sports Card Scanner +TCG",
+      "developer": "Ludex AI",
+      "icon": "https://play-lh.googleusercontent.com/5K6OR4aichWRghIIX1VyO5fz1vyE-z3xOopu-AMlpDnCiGGV_ung5Xto4K6ZaxDCOXjjLAP7-UvdtWmobDYg",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.ludexmobile"
+    },
+    {
+      "rank": 38,
       "name": "Caesars Sportsbook & Casino",
       "developer": "Caesars Digital",
       "icon": "https://play-lh.googleusercontent.com/WUkIr7V_j2qbGp6GXBduQUyJOCYcE8DvPYsgNAz3L2IS4NiAZzWxJx7ZLphgDKb4TF7uO-Db9projshNuiqgDPw",
@@ -1259,25 +1250,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.williamhill.us.nj.sports"
     },
     {
+      "rank": 39,
+      "name": "National Football Live Streams",
+      "developer": "Email-Host",
+      "icon": "https://play-lh.googleusercontent.com/ryGnokk6dU1yKWO1QhyIpAM9Ki8akxJHqniztAZ2xKTiv_LLW0p8WCHZYvdTuMC4C3xkSnGonu0JOvLElM-Gig",
+      "rating": 3.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.stats.nfl"
+    },
+    {
       "rank": 40,
-      "name": "Garmin Golf",
-      "developer": "Garmin",
-      "icon": "https://play-lh.googleusercontent.com/gUZP0JQSK3CQ4EiiRbJHArXpZ0GQzgK1OyMXnJ7tzmNZDwN0P90G6ygh8xXLqKABMBY5oD7sulgDlG4UC7axaQ",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.garmin.android.apps.golf"
-    },
-    {
-      "rank": 41,
-      "name": "NBC Sports",
-      "developer": "NBCUniversal Media, LLC",
-      "icon": "https://play-lh.googleusercontent.com/h4qaPbrHyp1oj1JhopM-rjQTari86wAE7fm3pZMjp2Tnwhp9VEfvcl1hZuvnNiu5sLydLn7R5_T-NZxO1gVy",
-      "rating": 3.1,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.nbcsports.apps.tv"
-    },
-    {
-      "rank": 42,
       "name": "Bleacher Report: Sports News",
       "developer": "Bleacher Report Inc.",
       "icon": "https://play-lh.googleusercontent.com/81XAI8SWD0cr6PuvDdiG94ZtGi6zyuIl_JsLqob20aoOpZo6XV10o8hF-bN2rCVjOHFhVppe76vURhQro8SjAg",
@@ -1286,16 +1268,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.bleacherreport.android.teamstream"
     },
     {
-      "rank": 43,
-      "name": "CBS Sports: Watch Live",
-      "developer": "CBS Interactive, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/BXgSjOd8a04_W7Bu-CNrwsUhN6_nz7PCLfVvkZjPO9Gmj0z2zHm3J9-1yA8G-XbnOVTPafcaln0LbHwFxTALlA",
-      "rating": 2.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.handmark.sportscaster.androidtv"
-    },
-    {
-      "rank": 44,
+      "rank": 41,
       "name": "onX Backcountry Trail Maps GPS",
       "developer": "onXmaps",
       "icon": "https://play-lh.googleusercontent.com/JDJXYJ6x6L1UilEPfrtWMaFoaBRa6S0M7LNYK2iZbPuzdTpLv8nDReOfQB8pW8qQw_Bnm3wsbLkj-26COpxhtw",
@@ -1304,16 +1277,25 @@
       "url": "https://play.google.com/store/apps/details?id=onxmaps.backcountry"
     },
     {
-      "rank": 45,
-      "name": "Versy Live: Sports Scores",
-      "developer": "ScorePulse",
-      "icon": "https://play-lh.googleusercontent.com/PuZhqyOgGbGRDIpOmwk0lN3ATTuSn_Br_rp1VYsxDZrT39k821pynUMeMrdUlmhFBxtqXRigZSIMtOyf_XQF_Q",
-      "rating": 4.6,
+      "rank": 42,
+      "name": "CBS Sports: Watch Live",
+      "developer": "CBS Interactive, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/BXgSjOd8a04_W7Bu-CNrwsUhN6_nz7PCLfVvkZjPO9Gmj0z2zHm3J9-1yA8G-XbnOVTPafcaln0LbHwFxTALlA",
+      "rating": 2.6,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.puzzle.escape.labg.save"
+      "url": "https://play.google.com/store/apps/details?id=com.handmark.sportscaster.androidtv"
     },
     {
-      "rank": 46,
+      "rank": 43,
+      "name": "NBC Sports",
+      "developer": "NBCUniversal Media, LLC",
+      "icon": "https://play-lh.googleusercontent.com/h4qaPbrHyp1oj1JhopM-rjQTari86wAE7fm3pZMjp2Tnwhp9VEfvcl1hZuvnNiu5sLydLn7R5_T-NZxO1gVy",
+      "rating": 3.1,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.nbcsports.apps.tv"
+    },
+    {
+      "rank": 44,
       "name": "DraftKings Fantasy Sports",
       "developer": "DraftKings, Inc.",
       "icon": "https://play-lh.googleusercontent.com/f7g81z0MOivQnRWD3GwvKuWF1jvShRlrASew_Y-IM2-f3fWVIw8XDEBLNeVZFjCRKRN9-QCfaq3GbC_ibiOasA",
@@ -1322,16 +1304,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.draftkings.dknativermgGP"
     },
     {
-      "rank": 47,
-      "name": "SPYPOINT",
-      "developer": "SPYPOINT",
-      "icon": "https://play-lh.googleusercontent.com/m9PRAD5aUdC-feqirggNwp-vZJl8DqhF4_hq8HXYTbkLB_eJKaYs3bSFf5bKRpzR3eqDNPEN-_iWGxNLAQQ5UA",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.spypoint.spypointApp"
-    },
-    {
-      "rank": 48,
+      "rank": 45,
       "name": "Fishbrain - Fishing App",
       "developer": "Fishbrain",
       "icon": "https://play-lh.googleusercontent.com/Ze2dVzLqqE2F2bq17bilHfCxnijiQDHcRmcoxLa84QDEcyvfPal9QwKyuF-nLnnucYQAmbBlfhDDrz0xcJDd",
@@ -1340,7 +1313,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.fishbrain.app"
     },
     {
-      "rank": 49,
+      "rank": 46,
+      "name": "Hudl",
+      "developer": "Hudl, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/bYU8gHod3LT6vgQab7hYGd6ymmDq-1XqLdhRz3E7k_wBdTvh9e-6GPkcDbPwV74X-0_mJPh4cvBHbMCFnlmU1JE",
+      "rating": 3.2,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.hudl.hudroid"
+    },
+    {
+      "rank": 47,
       "name": "Chalkboard: Sports & Games",
       "developer": "Chalkboard Fantasy Sports",
       "icon": "https://play-lh.googleusercontent.com/pNq_o11o8lpjojgX5TiIflLUIpcptoRTbXG0Vi1hFKspuKRF6lBTNCOzxCVC_aCIDGRDsCV5AMMrgyVPMSiKoA",
@@ -1349,13 +1331,31 @@
       "url": "https://play.google.com/store/apps/details?id=com.taild"
     },
     {
-      "rank": 50,
-      "name": "Real - Sports",
-      "developer": "Real Vault",
-      "icon": "https://play-lh.googleusercontent.com/NPlvkTrMt-iiNNTp13UM3Gzu6kx1z97jwdmXmwiyYCUDE2yaMUu8rRjXPBlb-wGiGK6V5uqHAixVPYlL3shf_g",
-      "rating": 4.4,
+      "rank": 48,
+      "name": "Garmin Golf",
+      "developer": "Garmin",
+      "icon": "https://play-lh.googleusercontent.com/gUZP0JQSK3CQ4EiiRbJHArXpZ0GQzgK1OyMXnJ7tzmNZDwN0P90G6ygh8xXLqKABMBY5oD7sulgDlG4UC7axaQ",
+      "rating": 4.7,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=vg.real"
+      "url": "https://play.google.com/store/apps/details?id=com.garmin.android.apps.golf"
+    },
+    {
+      "rank": 49,
+      "name": "Detroit Lions Mobile",
+      "developer": "YinzCam, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/CBnEqQSYmTUuNgjjPAnLwH7g3C-Kn87-tod_JzcY5N73JAOYSY96Fky4SSaR1fJuVIB4_X2wtdyPUBGnvWVxQQ",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.lions"
+    },
+    {
+      "rank": 50,
+      "name": "Versy Live: Sports Scores",
+      "developer": "ScorePulse",
+      "icon": "https://play-lh.googleusercontent.com/PuZhqyOgGbGRDIpOmwk0lN3ATTuSn_Br_rp1VYsxDZrT39k821pynUMeMrdUlmhFBxtqXRigZSIMtOyf_XQF_Q",
+      "rating": 4.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.puzzle.escape.labg.save"
     },
     {
       "rank": 51,
@@ -1368,6 +1368,15 @@
     },
     {
       "rank": 52,
+      "name": "Real - Sports",
+      "developer": "Real Vault",
+      "icon": "https://play-lh.googleusercontent.com/NPlvkTrMt-iiNNTp13UM3Gzu6kx1z97jwdmXmwiyYCUDE2yaMUu8rRjXPBlb-wGiGK6V5uqHAixVPYlL3shf_g",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=vg.real"
+    },
+    {
+      "rank": 53,
       "name": "FotMob - Soccer Live Scores",
       "developer": "FotMob AS",
       "icon": "https://play-lh.googleusercontent.com/uA97ujyyS5PtfLsJviTN7tW1vcSQgRoN_wM0IMEO3tzn_JUAJGGMv66YxSzPF5uiP2Ysjh_F9YZzknOwKrSS",
@@ -1376,7 +1385,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.mobilefootie.wc2010"
     },
     {
-      "rank": 53,
+      "rank": 54,
       "name": "theScore: Sports News & Scores",
       "developer": "Score Media and Gaming Inc.",
       "icon": "https://play-lh.googleusercontent.com/Hd7sHZfeEzMUHDED2Cnwm0_MhdEm1nfk1xBhSbe_UhPK0BGnFHAZLEQupfUn1M9M2qa1rrd0hSOs7zeYSVZ5",
@@ -1385,40 +1394,31 @@
       "url": "https://play.google.com/store/apps/details?id=com.fivemobile.thescore"
     },
     {
-      "rank": 54,
-      "name": "Kansas City Chiefs & Arrowhead",
-      "developer": "YinzCam, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/V-JjN7n7oa7H9zfIQ7mmVicuv5IF9mycCes6WEMwUJPziv0zq2lhNYVfTftYU5r23UAFOH-crj5V4IXOTA5kWw",
-      "rating": 3.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.chiefs"
-    },
-    {
       "rank": 55,
-      "name": "MLB",
-      "developer": "MLB Advanced Media, L.P.",
-      "icon": "https://play-lh.googleusercontent.com/RYGN6NpWoVnfgzFkganzw91uBa5VLTr0JRrkXrD8wjbRZtaMNgTobwKUqZ72sjzZhIUWfkrzumokFrMcK18F",
-      "rating": 4.4,
+      "name": "TeamReach - Your Team App",
+      "developer": "TeamReach",
+      "icon": "https://play-lh.googleusercontent.com/xNVSGeT1K3sFBAbryjpCupURXEr2ZyMlasqsuhwnWnRpEdKY-pEeqNSB6et9BWw08LTaHFOAAGWADKZUvgnMhwQ",
+      "rating": 3.3,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bamnetworks.mobile.android.gameday.atbat"
+      "url": "https://play.google.com/store/apps/details?id=com.teamreach.app"
     },
     {
       "rank": 56,
-      "name": "BeSoccer: Soccer Live Score",
-      "developer": "BeSoccer apps",
-      "icon": "https://play-lh.googleusercontent.com/fClhuAHQj9QNrtJfE3XL_qjkMQrAUJQ8PCnYYmDPJ5kEvVOrqX7Yj3m9zW5at26bTiAaJHlxXr1a4tiULdJi",
+      "name": "SPYPOINT",
+      "developer": "SPYPOINT",
+      "icon": "https://play-lh.googleusercontent.com/m9PRAD5aUdC-feqirggNwp-vZJl8DqhF4_hq8HXYTbkLB_eJKaYs3bSFf5bKRpzR3eqDNPEN-_iWGxNLAQQ5UA",
       "rating": 4.4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.resultadosfutbol.mobile"
+      "url": "https://play.google.com/store/apps/details?id=com.spypoint.spypointApp"
     },
     {
       "rank": 57,
-      "name": "Spalding TF DNA",
-      "developer": "SportIQ",
-      "icon": "https://play-lh.googleusercontent.com/W8UWo1zJVwRSsSvjn4ZfYfeswsz3VggjKM314qpxP-TyN94-1oqJfBGO2htEX07t15JYFqdj4Qz3rJghT00Bgw",
+      "name": "TeamSnap ONE",
+      "developer": "TeamSnap, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/c5NNHzEyoY0OpSnFpzuaPTWq_Q_S0k2AW_a0SHuYxp215aFELcQQRLQ--llTWgjOB73ckgFurxrBE9ERaJHYQw",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.sstatzz.sapp"
+      "url": "https://play.google.com/store/apps/details?id=com.teamsnap.android.fusion"
     },
     {
       "rank": 58,
@@ -1431,24 +1431,51 @@
     },
     {
       "rank": 59,
-      "name": "The Dofu-Live us sports",
-      "developer": "Alex Devos",
-      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbfGZb1L2JJMP8i5Y-nwWqoNKc9YaMY8zdiA74Q_FK8hdA8hJcost0LWy9c9rzfgpOn6UdSIipoowwa7DMFucThjOO9EjY",
-      "rating": 3.4,
+      "name": "Covers: Scores, Picks and Odds",
+      "developer": "CS Media LTD",
+      "icon": "https://play-lh.googleusercontent.com/hwZao9reULi1rUOiwRV3x3jIS8j4yCaGkz8TT2qGEtHN8eyHNAL64akvi9UiqCtyQHxfZ-tl3-a-eGcxx8Wg",
+      "rating": 4.3,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.italian_brainrot_ardraw.sketch_cartoon"
+      "url": "https://play.google.com/store/apps/details?id=com.coverssports.app"
     },
     {
       "rank": 60,
-      "name": "The Athletic: All Sports News",
-      "developer": "The New York Times Company",
-      "icon": "https://play-lh.googleusercontent.com/nW0aGxUwhfR988FFvGPsOJ0b1vgEafyfSXlrsR3gs8PZF85J_puVoa7qMOH720CoeslLzMWOlvhctlmOU1nK_vg",
-      "rating": 4.5,
+      "name": "GameChanger",
+      "developer": "GameChanger Media",
+      "icon": "https://play-lh.googleusercontent.com/1FK0TLjmEtlaIxmh1JlY5hqbDQIh_VRKjbqX7XdQg49RP2XTRKZdJqTqGjUugT1j3u2f3CZiVmO444t2bzMvvg",
+      "rating": 4.4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.theathletic"
+      "url": "https://play.google.com/store/apps/details?id=com.gc.teammanager"
     },
     {
       "rank": 61,
+      "name": "BeSoccer: Soccer Live Score",
+      "developer": "BeSoccer apps",
+      "icon": "https://play-lh.googleusercontent.com/fClhuAHQj9QNrtJfE3XL_qjkMQrAUJQ8PCnYYmDPJ5kEvVOrqX7Yj3m9zW5at26bTiAaJHlxXr1a4tiULdJi",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.resultadosfutbol.mobile"
+    },
+    {
+      "rank": 62,
+      "name": "MLB",
+      "developer": "MLB Advanced Media, L.P.",
+      "icon": "https://play-lh.googleusercontent.com/RYGN6NpWoVnfgzFkganzw91uBa5VLTr0JRrkXrD8wjbRZtaMNgTobwKUqZ72sjzZhIUWfkrzumokFrMcK18F",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.bamnetworks.mobile.android.gameday.atbat"
+    },
+    {
+      "rank": 63,
+      "name": "Kansas City Chiefs & Arrowhead",
+      "developer": "YinzCam, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/V-JjN7n7oa7H9zfIQ7mmVicuv5IF9mycCes6WEMwUJPziv0zq2lhNYVfTftYU5r23UAFOH-crj5V4IXOTA5kWw",
+      "rating": 3.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.chiefs"
+    },
+    {
+      "rank": 64,
       "name": "18Birdies Golf GPS Rangefinder",
       "developer": "18Birdies LLC",
       "icon": "https://play-lh.googleusercontent.com/EgsfkAJfuUTDP5Zx7qGRiHAk3e2VP9TogOI0atF-9kTKU6rR9Q0a9iMwehcv0tG7LRnJ3XyS5IW_ECwaDxcSJY0",
@@ -1457,25 +1484,16 @@
       "url": "https://play.google.com/store/apps/details?id=com.squarevalley.i8birdies"
     },
     {
-      "rank": 62,
-      "name": "Hudl",
-      "developer": "Hudl, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/bYU8gHod3LT6vgQab7hYGd6ymmDq-1XqLdhRz3E7k_wBdTvh9e-6GPkcDbPwV74X-0_mJPh4cvBHbMCFnlmU1JE",
-      "rating": 3.2,
+      "rank": 65,
+      "name": "The Athletic: All Sports News",
+      "developer": "The New York Times Company",
+      "icon": "https://play-lh.googleusercontent.com/nW0aGxUwhfR988FFvGPsOJ0b1vgEafyfSXlrsR3gs8PZF85J_puVoa7qMOH720CoeslLzMWOlvhctlmOU1nK_vg",
+      "rating": 4.5,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.hudl.hudroid"
+      "url": "https://play.google.com/store/apps/details?id=com.theathletic"
     },
     {
-      "rank": 63,
-      "name": "NBC Sports",
-      "developer": "NBCUniversal Media, LLC",
-      "icon": "https://play-lh.googleusercontent.com/En3Wq2_TtcnCXsI3MMsc0zfkAgNJAzathiPKAYWXJNandr3Xl3nH_tw-RmKpUJ67S6PyJ0yS_V8_ymFtNvb5DA8",
-      "rating": 3.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=air.com.nbcuni.com.nbcsports.liveextra"
-    },
-    {
-      "rank": 64,
+      "rank": 66,
       "name": "Sleeper - Fantasy Sports",
       "developer": "Blitz Studios, Inc.",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphYBC3sB_JjyGgfS4NmBwBZSAkmU19g4MeAWfGz6qlyrcM7g_rbyKZYYReDvboo0ASvZmvAWQISbXwkBsZFm983_FJ51HkMI",
@@ -1484,31 +1502,13 @@
       "url": "https://play.google.com/store/apps/details?id=com.sleeperbot"
     },
     {
-      "rank": 65,
-      "name": "TeamReach - Your Team App",
-      "developer": "TeamReach",
-      "icon": "https://play-lh.googleusercontent.com/xNVSGeT1K3sFBAbryjpCupURXEr2ZyMlasqsuhwnWnRpEdKY-pEeqNSB6et9BWw08LTaHFOAAGWADKZUvgnMhwQ",
-      "rating": 3.3,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.teamreach.app"
-    },
-    {
-      "rank": 66,
-      "name": "Bushnell Golf Mobile",
-      "developer": "Foresight Sports!",
-      "icon": "https://play-lh.googleusercontent.com/8-8Yv5p7PIZYIKfyfSFBA4pRaISY5mXIRUs6No-opBSWbmzYU9-tBVgtq3O356ULFWyTzHPE-B23w5_bkziLdw",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bushnell.golf"
-    },
-    {
       "rank": 67,
-      "name": "GameChanger",
-      "developer": "GameChanger Media",
-      "icon": "https://play-lh.googleusercontent.com/1FK0TLjmEtlaIxmh1JlY5hqbDQIh_VRKjbqX7XdQg49RP2XTRKZdJqTqGjUugT1j3u2f3CZiVmO444t2bzMvvg",
-      "rating": 4.4,
+      "name": "The Dofu-Live us sports",
+      "developer": "Alex Devos",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphbfGZb1L2JJMP8i5Y-nwWqoNKc9YaMY8zdiA74Q_FK8hdA8hJcost0LWy9c9rzfgpOn6UdSIipoowwa7DMFucThjOO9EjY",
+      "rating": 3.4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.gc.teammanager"
+      "url": "https://play.google.com/store/apps/details?id=com.italian_brainrot_ardraw.sketch_cartoon"
     },
     {
       "rank": 68,
@@ -1521,30 +1521,30 @@
     },
     {
       "rank": 69,
-      "name": "Covers: Scores, Picks and Odds",
-      "developer": "CS Media LTD",
-      "icon": "https://play-lh.googleusercontent.com/hwZao9reULi1rUOiwRV3x3jIS8j4yCaGkz8TT2qGEtHN8eyHNAL64akvi9UiqCtyQHxfZ-tl3-a-eGcxx8Wg",
-      "rating": 4.4,
+      "name": "Real Wrestling Rumble Fight",
+      "developer": "Fighting Gamerz",
+      "icon": "https://play-lh.googleusercontent.com/jiiFEzoLjjlmKJQrlJibsuufuiLaiQBn2HNnnF4-_RwihgjAB8zOuYNV_Zs432uDCMKPpoyYNIEHMEqjkxoWZg",
+      "rating": 3.6,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.coverssports.app"
+      "url": "https://play.google.com/store/apps/details?id=com.miniclubstudio.mayhem.undefeated.WR3Dfree.wrestlingrevolution.wwewrestling.wrestlinggames"
     },
     {
       "rank": 70,
+      "name": "NBC Sports",
+      "developer": "NBCUniversal Media, LLC",
+      "icon": "https://play-lh.googleusercontent.com/En3Wq2_TtcnCXsI3MMsc0zfkAgNJAzathiPKAYWXJNandr3Xl3nH_tw-RmKpUJ67S6PyJ0yS_V8_ymFtNvb5DA8",
+      "rating": 3.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=air.com.nbcuni.com.nbcsports.liveextra"
+    },
+    {
+      "rank": 71,
       "name": "Texas Hunt & Fish",
       "developer": "Texas Parks and Wildlife Department",
       "icon": "https://play-lh.googleusercontent.com/kJyTeAQQjueZ9jDVNUGzpRWUNqzFB8IZDXUx1q-ROHoV4b5RNKLaHTdoLLPVOI8VYEfQw_gDq35_TFMwQQ4d",
       "rating": 2.9,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=gov.texas.tpwd.whs"
-    },
-    {
-      "rank": 71,
-      "name": "Trophium: Hunting & Fishing",
-      "developer": "Trophium",
-      "icon": "https://play-lh.googleusercontent.com/_NVagz_4Z2pwJTrSmzrQ6SbrFPhMWA_b9xCtMo3rODJTej45U70MIiiE-I_BvBBPhIDBrmi61nDpH0uJCR2Z",
-      "rating": 4.1,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.trophium"
     },
     {
       "rank": 72,
@@ -1557,12 +1557,12 @@
     },
     {
       "rank": 73,
-      "name": "Yacine TV",
-      "developer": "Yacine TV LLC",
-      "icon": "https://play-lh.googleusercontent.com/zBstrz6Sf5bERmayFezyqYejCuzMJ9fcNGjZGRFFq5oohMNwlJT6Uf5zFDiBfUN1GoZOSLSAGcgP16gCOH-xcw",
-      "rating": 3.8,
+      "name": "ProphetX Prediction Market",
+      "developer": "ProphetX",
+      "icon": "https://play-lh.googleusercontent.com/hTHaLhkWQyxrV-xnb965BstyQOSLnzeL9qWNUlutr7vLmd0IM_8JvMZBxChAvkcU8siGMj4CC2VJsa7Y6x02nA",
+      "rating": 4.2,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yacinetvllc.yacinetv.livescores"
+      "url": "https://play.google.com/store/apps/details?id=com.prophetxsweepstake"
     },
     {
       "rank": 74,
@@ -1575,15 +1575,42 @@
     },
     {
       "rank": 75,
-      "name": "TeamSnap ONE",
-      "developer": "TeamSnap, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/c5NNHzEyoY0OpSnFpzuaPTWq_Q_S0k2AW_a0SHuYxp215aFELcQQRLQ--llTWgjOB73ckgFurxrBE9ERaJHYQw",
+      "name": "Spalding TF DNA",
+      "developer": "SportIQ",
+      "icon": "https://play-lh.googleusercontent.com/W8UWo1zJVwRSsSvjn4ZfYfeswsz3VggjKM314qpxP-TyN94-1oqJfBGO2htEX07t15JYFqdj4Qz3rJghT00Bgw",
       "rating": 4.8,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.teamsnap.android.fusion"
+      "url": "https://play.google.com/store/apps/details?id=com.sstatzz.sapp"
     },
     {
       "rank": 76,
+      "name": "Yacine TV",
+      "developer": "Yacine TV LLC",
+      "icon": "https://play-lh.googleusercontent.com/zBstrz6Sf5bERmayFezyqYejCuzMJ9fcNGjZGRFFq5oohMNwlJT6Uf5zFDiBfUN1GoZOSLSAGcgP16gCOH-xcw",
+      "rating": 3.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.yacinetvllc.yacinetv.livescores"
+    },
+    {
+      "rank": 77,
+      "name": "Trackman Golf",
+      "developer": "TrackMan",
+      "icon": "https://play-lh.googleusercontent.com/gBlLBYHbU8Pqw4aGoPZTIT3Tvdrj8PpsrqXVFaERN58fXYa-cRWItycvQIGPXMtapwu69FTLrsMTmcKq9At4Aw",
+      "rating": 4.7,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=dk.TrackMan.Range"
+    },
+    {
+      "rank": 78,
+      "name": "GolfFix AI Golf Swing Analyzer",
+      "developer": "MOAIS, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/ZSQ1JHhmbYBJRf-mDxp9JBGWcRz72YiHBgILCFkrbqeCLha3RfVm5yMIeKZXN5oPelluI5zJgNQtTn9At7y_Uw",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=kr.co.moais.golffix"
+    },
+    {
+      "rank": 79,
       "name": "NFL Live Stream - HD Streaming",
       "developer": "A&R TIRE SHOP LLC",
       "icon": "https://play-lh.googleusercontent.com/pcsb/AEecphaVBnHqOBmN_nV3Ua_3FP4RacSrAL-S804mcwLHwHDpXs2fgBfQkHcXDplPkSzu2WrlLFteZGmFBtJK6NBQVPXzSZIg8g",
@@ -1592,61 +1619,25 @@
       "url": "https://play.google.com/store/apps/details?id=com.sportsnflcricketbasketallsports.hdstreamingsportsnfl"
     },
     {
-      "rank": 77,
-      "name": "GolfFix AI Golf Swing Analyzer",
-      "developer": "MOAIS, Inc.",
-      "icon": "https://play-lh.googleusercontent.com/ZSQ1JHhmbYBJRf-mDxp9JBGWcRz72YiHBgILCFkrbqeCLha3RfVm5yMIeKZXN5oPelluI5zJgNQtTn9At7y_Uw",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=kr.co.moais.golffix"
-    },
-    {
-      "rank": 78,
-      "name": "Football Live Score Tracker",
-      "developer": "SPIRITUAL CAPITAL INC",
-      "icon": "https://play-lh.googleusercontent.com/mgAelgfbRjwltQxMzoOaY97en9V7jCUQc40ytKZrqJnfzPmswixDReirj3DcXkmIwaBwdIuQl93C8iCNnDeLuA",
+      "rank": 80,
+      "name": "NFHS Network",
+      "developer": "NFHS Network",
+      "icon": "https://play-lh.googleusercontent.com/_H9SUeHPSnTrWHwWrDOYyUvZF6Hl8xAz8MXxkdVIgoQ2Kqylocbd3UDEd9-ersZAOl1rGd3J7zsQ0GfIe0CF",
       "rating": 4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.livescore.football.match.results.updates"
-    },
-    {
-      "rank": 79,
-      "name": "ProphetX Prediction Market",
-      "developer": "ProphetX",
-      "icon": "https://play-lh.googleusercontent.com/hTHaLhkWQyxrV-xnb965BstyQOSLnzeL9qWNUlutr7vLmd0IM_8JvMZBxChAvkcU8siGMj4CC2VJsa7Y6x02nA",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.prophetxsweepstake"
-    },
-    {
-      "rank": 80,
-      "name": "Blue Tees GAME: AI Golf GPS",
-      "developer": "Blue Tees Golf",
-      "icon": "https://play-lh.googleusercontent.com/Lh8oO58pgaQBfRiZn6_UpNLrZiaxVPzY66zg9uBfvl88q4KO-3L_Da2Lyuix8V3f-fo45T5QAhf2Wh2-TsnF5A",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bluetees"
+      "url": "https://play.google.com/store/apps/details?id=com.playon.nfhslive"
     },
     {
       "rank": 81,
-      "name": "Real Wrestling Rumble Fight",
-      "developer": "Fighting Gamerz",
-      "icon": "https://play-lh.googleusercontent.com/jiiFEzoLjjlmKJQrlJibsuufuiLaiQBn2HNnnF4-_RwihgjAB8zOuYNV_Zs432uDCMKPpoyYNIEHMEqjkxoWZg",
-      "rating": 3.6,
+      "name": "Bushnell Golf Mobile",
+      "developer": "Foresight Sports!",
+      "icon": "https://play-lh.googleusercontent.com/8-8Yv5p7PIZYIKfyfSFBA4pRaISY5mXIRUs6No-opBSWbmzYU9-tBVgtq3O356ULFWyTzHPE-B23w5_bkziLdw",
+      "rating": 4.4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.miniclubstudio.mayhem.undefeated.WR3Dfree.wrestlingrevolution.wwewrestling.wrestlinggames"
+      "url": "https://play.google.com/store/apps/details?id=com.bushnell.golf"
     },
     {
       "rank": 82,
-      "name": "Mantis Laser Academy",
-      "developer": "MantisTech",
-      "icon": "https://play-lh.googleusercontent.com/16LhRKm7I4nAgsdY6hvv-eobjMTyy9k44XiHH7JkfLgGRpfJo-a3_gOCXxJ7UELmi9DoDxz3gOoW3bRrZ9H8ERY",
-      "rating": 4.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.bookoo.mantis.lasertrainer"
-    },
-    {
-      "rank": 83,
       "name": "Flashscore: Scores & News",
       "developer": "Flashscore",
       "icon": "https://play-lh.googleusercontent.com/dvC0DLo0UT3t8tsDpaBZkHCNnEZbY4l6_zvrQdOc1t68HqMgdVtuYfIbqXOVTJTJugbaNONgchwjzfM0U-_Z2w",
@@ -1655,22 +1646,31 @@
       "url": "https://play.google.com/store/apps/details?id=eu.livesport.flashscoreusa_com"
     },
     {
+      "rank": 83,
+      "name": "Hudl Fan: Find, Watch, Follow.",
+      "developer": "Hudl, Inc.",
+      "icon": "https://play-lh.googleusercontent.com/lkcxxgMM__VV9i98SdPcjl_PRy7nxm-40u1xTF4-2S8CtTOWYik8yhX26Wj84oVN7D1sqle7i_5Lpcml0cnW",
+      "rating": 2.6,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.hudl.fanexperience"
+    },
+    {
       "rank": 84,
+      "name": "Spond",
+      "developer": "Spond AS",
+      "icon": "https://play-lh.googleusercontent.com/NAwfIkef3XB2Pv8GFtdKSY_qIc1f5kp8dLxEGZE8u78bkpg9AwobYdbAP2E--4s0863fbQHRFf0UJbuO4uQ6xw",
+      "rating": 4.8,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.spond.spond"
+    },
+    {
+      "rank": 85,
       "name": "theScore Bet Sportsbook Casino",
       "developer": "Score Media and Gaming Inc.",
       "icon": "https://play-lh.googleusercontent.com/6F-FaTtBXOxH54dAmxFlfOe7SIpl9aZS1KniHfXxKuhtD5QYyrxk6KSt49RQ6_rwvkQuXIk7K2zuflzQ3SM",
       "rating": 4.4,
       "price": "Free",
       "url": "https://play.google.com/store/apps/details?id=com.espn.bet"
-    },
-    {
-      "rank": 85,
-      "name": "BeisbolPlay",
-      "developer": "Ole Interactive LLC",
-      "icon": "https://play-lh.googleusercontent.com/mHFHa3ELsDX89GWUF025kb06VpheCXIbg-sj9Z9x1vV3woAPTylVVcQMrHtnAr_sK_tX8Tc0AoQVTlX1kQLE5bY",
-      "rating": 3.2,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.beisbolplay"
     },
     {
       "rank": 86,
@@ -1683,33 +1683,15 @@
     },
     {
       "rank": 87,
-      "name": "Minnesota Vikings",
-      "developer": "Minnesota Vikings",
-      "icon": "https://play-lh.googleusercontent.com/hnHby1uenAKh8A39jeyKuemu3JM7U7gMmZqeAqXncHMBe8wiJOuv2ptrNhi4sqtscXNfIo3iHgD3wFvF_SLbjg",
-      "rating": 4,
+      "name": "Trophium: Hunting & Fishing",
+      "developer": "Trophium",
+      "icon": "https://play-lh.googleusercontent.com/_NVagz_4Z2pwJTrSmzrQ6SbrFPhMWA_b9xCtMo3rODJTej45U70MIiiE-I_BvBBPhIDBrmi61nDpH0uJCR2Z",
+      "rating": 4.1,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.vikings"
+      "url": "https://play.google.com/store/apps/details?id=com.trophium"
     },
     {
       "rank": 88,
-      "name": "Spond",
-      "developer": "Spond AS",
-      "icon": "https://play-lh.googleusercontent.com/NAwfIkef3XB2Pv8GFtdKSY_qIc1f5kp8dLxEGZE8u78bkpg9AwobYdbAP2E--4s0863fbQHRFf0UJbuO4uQ6xw",
-      "rating": 4.8,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.spond.spond"
-    },
-    {
-      "rank": 89,
-      "name": "MantisX - Pistol/Rifle",
-      "developer": "MantisTech",
-      "icon": "https://play-lh.googleusercontent.com/sF8D942TxWbpKfi4ZBGPjlxSiJRVNNsBHMz-m6N5L9T66ymG32GnanO7NLIk8Z9EY3oGvsiDuxY_bWXygDjVOA",
-      "rating": 4.6,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.roberts.croberts.mantis"
-    },
-    {
-      "rank": 90,
       "name": "HOF: Sports Stats & Data",
       "developer": "HOF: Sports Stats & Data",
       "icon": "https://play-lh.googleusercontent.com/z4XCkXc-10qgetW75-Gdy3DhzrCuWC2n6rHcLU2fpvzhJCiEka0NqY1MvTw_sWup8bsF1PHgg9valyRmOa19WA",
@@ -1718,25 +1700,7 @@
       "url": "https://play.google.com/store/apps/details?id=com.HOFBet.hofbet"
     },
     {
-      "rank": 91,
-      "name": "Trackman Golf",
-      "developer": "TrackMan",
-      "icon": "https://play-lh.googleusercontent.com/gBlLBYHbU8Pqw4aGoPZTIT3Tvdrj8PpsrqXVFaERN58fXYa-cRWItycvQIGPXMtapwu69FTLrsMTmcKq9At4Aw",
-      "rating": 4.7,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=dk.TrackMan.Range"
-    },
-    {
-      "rank": 92,
-      "name": "HuntSmart: The Trail Cam App",
-      "developer": "GSM Outdoors",
-      "icon": "https://play-lh.googleusercontent.com/U_4fGhWgjZscRL0Guk8dH8qB5wNCAHNBWJBUnrUOzRlhhp7jipWyD_QpQxWD_oLPRfoMqOBNLUG5-FgTTp8qtA",
-      "rating": 4.4,
-      "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.planosynergy.wgi.base_camp"
-    },
-    {
-      "rank": 93,
+      "rank": 89,
       "name": "HuntWise: A Better Hunting App",
       "developer": "Sportsman Tracker, Inc.",
       "icon": "https://play-lh.googleusercontent.com/6TFjt4XOiVGu972k_i75Jk8GwA0_bk4pvn4ao0ConUQ4343y8ugPCerWth4HilypxdWmKNz1PKxIeY15xXx-2g",
@@ -1745,7 +1709,25 @@
       "url": "https://play.google.com/store/apps/details?id=com.buoy76.huntpredictor"
     },
     {
-      "rank": 94,
+      "rank": 90,
+      "name": "SportsEngine – Team Management",
+      "developer": "SportsEngine, LLC",
+      "icon": "https://play-lh.googleusercontent.com/T9XJQFLa9sM_1dqN4SKOpicg75MMzj56LpxFD4Qji_SoT3qJszS-VhxGVhYm2rKfW3U5Fc5hcb-n7VIYbfXppcg",
+      "rating": 4.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.sportngin.android"
+    },
+    {
+      "rank": 91,
+      "name": "GHIN: Handicap Index® & GPS",
+      "developer": "Golf Handicap and Information Network",
+      "icon": "https://play-lh.googleusercontent.com/_Ow8BxYJqFDTKCJbf8lsdlf78fbSW1tMUyAE3FilKBeItWzRWr1YT5RnW_D0DVVT_z5gG9L6MWJkoDTBowhp",
+      "rating": 3.5,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.advancedmobile.android.ghin"
+    },
+    {
+      "rank": 92,
       "name": "beIN",
       "developer": "beIN MEDIA GROUP",
       "icon": "https://play-lh.googleusercontent.com/i4DW37vlHEef9NLJnkIkyIYtxkGGzO6_hJ3BcYQs7jnwKXDySbvqc5zBWfju-pUIEhCExdMBymH0Cjva7VYkhg",
@@ -1754,13 +1736,31 @@
       "url": "https://play.google.com/store/apps/details?id=com.bein.beIN"
     },
     {
+      "rank": 93,
+      "name": "Fishing Points - Fishing App",
+      "developer": "Fishing Points d.o.o.",
+      "icon": "https://play-lh.googleusercontent.com/pF_Dtku6wCQdQpV0jpPdxnHuxqW4ks31qZfIQm6B2QYit7nEfsTbvP4_9-d-owcP7nAYlxnTyHPRDbu_H-tM5A",
+      "rating": 4.4,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=com.gregacucnik.fishingpoints"
+    },
+    {
+      "rank": 94,
+      "name": "SnapGoal: Soccer Live Scores",
+      "developer": "SnapGoal",
+      "icon": "https://play-lh.googleusercontent.com/pcsb/AEecpha_QlMm7jW_8s0ElQ1M7P9qQpZLWjS2ny6mZPWjBIqx_hzaArM2TY0TWJSmbn6__s7PHCFa1Szt_AvsRDDRrEmMvdinYIOO",
+      "rating": 4.3,
+      "price": "Free",
+      "url": "https://play.google.com/store/apps/details?id=scorebuzz.soccerlivescore.livesports.footballscore"
+    },
+    {
       "rank": 95,
-      "name": "Raiders + Allegiant Stadium",
-      "developer": "Raiders Football Club, LLC",
-      "icon": "https://play-lh.googleusercontent.com/xiBahMb5VFTUR0YB45Dk3nOpYI41DvupRROdeOs03MTwhJfLua7sh1bkZ1r3QObrPjNSDC96xdQbHEJDEUrEvw",
+      "name": "Football Live Score Tracker",
+      "developer": "SPIRITUAL CAPITAL INC",
+      "icon": "https://play-lh.googleusercontent.com/mgAelgfbRjwltQxMzoOaY97en9V7jCUQc40ytKZrqJnfzPmswixDReirj3DcXkmIwaBwdIuQl93C8iCNnDeLuA",
       "rating": 4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.raiders"
+      "url": "https://play.google.com/store/apps/details?id=com.livescore.football.match.results.updates"
     },
     {
       "rank": 96,
@@ -1773,12 +1773,12 @@
     },
     {
       "rank": 97,
-      "name": "Bowlski: Bowling Score Keeper",
-      "developer": "Bowlski",
-      "icon": "https://play-lh.googleusercontent.com/OmWGmkioTaKrvCLNHQZ0BQwRXOuyptQNNe32ddMmF4GNZcImCLdloECl3OpwPjXIX3p4nrjWmZueYDaGZk_U",
-      "rating": 4.5,
+      "name": "PlayMetrics",
+      "developer": "PlayMetrics",
+      "icon": "https://play-lh.googleusercontent.com/0D4QJ1difj7u8EkMvDT6oIlGQhx4NsgOjQIi-RCxOUWihjqxGOcPnKJDb7wLHziL9TXq_3gw6adklsuB8sP86A",
+      "rating": 3.5,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.aidantwamley.bowlski"
+      "url": "https://play.google.com/store/apps/details?id=com.playmetrics"
     },
     {
       "rank": 98,
@@ -1791,21 +1791,21 @@
     },
     {
       "rank": 99,
-      "name": "GIBBON Balance App",
-      "developer": "GIBBON Slacklines",
-      "icon": "https://play-lh.googleusercontent.com/uByINb7e5byVP4xx3VI5-O1QJ17Dm6vxS6X9QiIiG6Pt_mwKk1azWhEe95C5IHuBu2A1bD81P7G1lAnawZKDew",
-      "rating": 4.4,
+      "name": "Raiders + Allegiant Stadium",
+      "developer": "Raiders Football Club, LLC",
+      "icon": "https://play-lh.googleusercontent.com/xiBahMb5VFTUR0YB45Dk3nOpYI41DvupRROdeOs03MTwhJfLua7sh1bkZ1r3QObrPjNSDC96xdQbHEJDEUrEvw",
+      "rating": 4,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.gibbonapp"
+      "url": "https://play.google.com/store/apps/details?id=com.yinzcam.nfl.raiders"
     },
     {
       "rank": 100,
-      "name": "Fishing Points - Fishing App",
-      "developer": "Fishing Points d.o.o.",
-      "icon": "https://play-lh.googleusercontent.com/pF_Dtku6wCQdQpV0jpPdxnHuxqW4ks31qZfIQm6B2QYit7nEfsTbvP4_9-d-owcP7nAYlxnTyHPRDbu_H-tM5A",
-      "rating": 4.4,
+      "name": "Live Scores: Soccer Match",
+      "developer": "CHIP SEARCH",
+      "icon": "https://play-lh.googleusercontent.com/vw6dwtjUQdmGrHL1Ak4Ryp-HmzpEAZz8dX0Qoz82KGxsclFr4rlMN53cAuu-0DVqwigkfb3T7d6SsdCYyb1R",
+      "rating": null,
       "price": "Free",
-      "url": "https://play.google.com/store/apps/details?id=com.gregacucnik.fishingpoints"
+      "url": "https://play.google.com/store/apps/details?id=com.livescore.soccer.goals.results.tracker"
     }
   ]
 }
